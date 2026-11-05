@@ -16,7 +16,7 @@ import { config } from '../../utils/config';
 import { CHANGELOG_MAX_LENGTH, DESCRIPTION_MAX_LENGTH, TEXT_MAX_LENGTH } from '../../utils/limits';
 import { Ratings } from '../review/constants';
 import { serializeRatings } from './methods';
-import { Architecture, Channel, AppType, DEFAULT_CHANNEL, ChannelArchitecture, PackageType, SourceStore } from './types';
+import { Architecture, Channel, AppType, DEFAULT_CHANNEL, ChannelArchitecture, PackageType, SourceStore, AiUse } from './types';
 
 describe('Package', () => {
   after(async () => {
@@ -363,6 +363,7 @@ describe('Package', () => {
           updated_date: now,
           package_type: 'click',
           source_store: 'openstore',
+          ai_use: 'not_reported',
           ratings: {
             BUGGY: 0,
             HAPPY: 0,
@@ -438,6 +439,7 @@ describe('Package', () => {
           updated_date: now,
           package_type: PackageType.CLICK,
           source_store: SourceStore.OPENSTORE,
+          ai_use: AiUse.NOT_REPORTED,
           snap_data: {
             base: undefined,
             channels: [],

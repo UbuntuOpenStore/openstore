@@ -25,6 +25,18 @@ export enum SourceStore {
   OS = 'os',
 }
 
+export enum AiUse {
+  CONTAINS = 'contains',
+  DOES_NOT_CONTAIN = 'does_not_contain',
+  NOT_REPORTED = 'not_reported',
+}
+
+/** The AI use values that can be selected by anyone. */
+export const AI_USE_VALUES: AiUse[] = [AiUse.CONTAINS, AiUse.DOES_NOT_CONTAIN];
+
+/** All valid AI use values, including the ones that are only available to admins. */
+export const ALL_AI_USE_VALUES: AiUse[] = [...AI_USE_VALUES, AiUse.NOT_REPORTED];
+
 export enum Channel {
   XENIAL = 'xenial',
   FOCAL = 'focal',
@@ -212,6 +224,7 @@ export type SerializedPackage = {
   desktop_names?: string[];
   snap_data?: SerializedPackageSnapData;
   content_rating?: ContentRating;
+  ai_use: AiUse;
 };
 
 export type SerializedPackageSlim = {
@@ -236,6 +249,7 @@ export type SerializedPackageSlim = {
   package_type?: PackageType;
   source_store?: SourceStore;
   ratings?: SerializedRatings;
+  ai_use?: AiUse;
 };
 
 export type SerializedDiscoverApp = {
@@ -333,6 +347,7 @@ export interface IPackage {
   rating_counts: Types.DocumentArray<HydratedRatingCount>;
   calculated_rating?: number;
   lomiri_compatible: boolean;
+  ai_use: AiUse;
 }
 
 export interface BodyUpdate {
@@ -358,6 +373,7 @@ export interface BodyUpdate {
   type_override?: AppType;
   desktop_names_override?: string[] | string;
   maintainer?: string;
+  ai_use?: AiUse;
 }
 
 export interface IPackageMethods {

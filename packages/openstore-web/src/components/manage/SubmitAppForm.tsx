@@ -6,6 +6,7 @@ import SvgClose from "../icons/Close";
 import { getClientApiKey, getRelativeLocaleUrl } from "@/lib/utils";
 import { LICENSES } from "@/lib/constants";
 import { apiUrl } from "@/lib/api-url";
+import { AiUse } from "@/lib/schema";
 
 const SubmitAppForm = ({
   currentLocale,
@@ -23,6 +24,9 @@ const SubmitAppForm = ({
     failedToUpdateApp: string;
     mustBeLoggedIn: string;
     unknownError: string;
+    aiUse: string;
+    aiUseContains: string;
+    aiUseDoesNotContain: string;
   };
 }) => {
   const [saving, setSaving] = useState(false);
@@ -57,6 +61,7 @@ const SubmitAppForm = ({
           name: formData.get("name"),
           license: formData.get("license"),
           source: formData.get("source"),
+          ai_use: formData.get("ai_use"),
         }),
         headers: {
           "Content-Type": "application/json",
@@ -141,6 +146,19 @@ const SubmitAppForm = ({
             {messages.sourceUrl}
           </label>
           <input id="source" name="source" type="url" required={requiresSource} class="form-input" />
+        </div>
+
+        <div class="form-group">
+          <label for="ai_use" class="form-label">
+            {messages.aiUse}
+          </label>
+          <select id="ai_use" name="ai_use" required class="form-input" defaultValue="">
+            <option value="" disabled>
+              {messages.aiUse}
+            </option>
+            <option value={AiUse.CONTAINS}>{messages.aiUseContains}</option>
+            <option value={AiUse.DOES_NOT_CONTAIN}>{messages.aiUseDoesNotContain}</option>
+          </select>
         </div>
       </section>
 

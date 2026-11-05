@@ -55,6 +55,7 @@ import {
   type HydratedPackage,
   type HydratedRevision,
   type ContentRating,
+  AiUse,
   PackageType,
 } from './types';
 
@@ -541,6 +542,10 @@ export function setupMethods(packageSchema: Schema<IPackage, PackageModel, IPack
       this.nsfw = body.nsfw === 'true' || body.nsfw === 'on' || body.nsfw === true;
     }
 
+    if (body.ai_use !== undefined) {
+      this.ai_use = body.ai_use;
+    }
+
     if (body.type_override !== undefined) {
       this.type_override = body.type_override;
 
@@ -714,6 +719,7 @@ export function setupMethods(packageSchema: Schema<IPackage, PackageModel, IPack
       ratings: this.serializeRatings(),
       package_type: this.package_type,
       source_store: this.source_store,
+      ai_use: this.ai_use || AiUse.NOT_REPORTED,
 
       // Deprecated, remove in the next major version
       framework: '',
@@ -904,6 +910,7 @@ export function setupMethods(packageSchema: Schema<IPackage, PackageModel, IPack
         desktop_names: desktopNames,
         package_type: this.package_type,
         source_store: this.source_store,
+        ai_use: this.ai_use || AiUse.NOT_REPORTED,
         snap_data: this.snap_data
           ? {
               channels: this.snap_data.channels,

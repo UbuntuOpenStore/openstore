@@ -12,6 +12,8 @@ import {
   type IRevision,
   type IPackageMethods,
   type IPackage,
+  ALL_AI_USE_VALUES,
+  AiUse,
   PackageType,
   SourceStore,
 } from './types';
@@ -76,6 +78,7 @@ const packageSchema = new Schema<IPackage, PackageModel, IPackageMethods>({
   category: String,
   keywords: [String],
   nsfw: Boolean,
+  ai_use: { type: String, enum: ALL_AI_USE_VALUES, default: AiUse.NOT_REPORTED },
 
   // Info
   license: String,

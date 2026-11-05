@@ -35,6 +35,18 @@ export enum PackageType {
 
 export const PACKAGE_TYPES = Object.values(PackageType) as PackageType[];
 
+export enum AiUse {
+  CONTAINS = 'contains',
+  DOES_NOT_CONTAIN = 'does_not_contain',
+  NOT_REPORTED = 'not_reported',
+}
+
+/** The AI use values that can be selected by anyone. */
+export const AI_USE_VALUES = [AiUse.CONTAINS, AiUse.DOES_NOT_CONTAIN];
+
+/** All valid AI use values, including the ones that are only available to admins. */
+export const ALL_AI_USE_VALUES = [...AI_USE_VALUES, AiUse.NOT_REPORTED];
+
 export const Channels = Object.values(Channel) as Channel[];
 export const DEFAULT_CHANNEL = Channel.FOCAL;
 
@@ -99,6 +111,7 @@ export const AppSchema = z.object({
   permissions: z.array(z.string()),
   read_paths: z.array(z.string()),
   write_paths: z.array(z.string()),
+  ai_use: z.enum(AiUse).default(AiUse.NOT_REPORTED),
   content_rating: z.object({
     type: z.string().optional(),
     content_attributes: z.array(z.object({

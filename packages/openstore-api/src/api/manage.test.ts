@@ -9,7 +9,7 @@ import { type App } from 'supertest/types';
 import * as api from '.';
 import { Package } from '../db/package';
 import { packageSearchInstance } from '../db/package/search-factory';
-import { PackageType, SourceStore, SnapChannel, SnapConfinement } from '../db/package/types';
+import { AiUse, PackageType, SourceStore, SnapChannel, SnapConfinement } from '../db/package/types';
 import factory, { type TestUser, type TestPackage, type TestReservedNamespace } from '../tests/factory';
 import { cleanMongoose, closeMongoose, waitForMongoose } from '../tests/utils';
 import * as messages from '../utils/error-messages';
@@ -324,38 +324,118 @@ describe('Manage', () => {
       await request(app).post('/api/v4/manage/').expect(401);
     });
 
+    describe('ai_use', () => {
+      beforeEach(async () => {
+        user.role = 'community';
+        await user.save();
+      });
+
+      test('fails when ai_use is not provided', async () => {
+        const res = await request(app).post(route).send({ id: 'app.no.ai.use', name: 'App Dev' }).expect(400);
+
+        assert.equal(res.body.success, false);
+        assert.equal(res.body.message, messages.NO_AI_USE_SPECIFIED);
+
+        assert.equal(await Package.findOneByFilters('app.no.ai.use'), null);
+      });
+
+      test('fails when ai_use is empty', async () => {
+        const res = await request(app).post(route).send({ id: 'app.empty.ai.use', name: 'App Dev', ai_use: '' }).expect(400);
+
+        assert.equal(res.body.success, false);
+        assert.equal(res.body.message, messages.NO_AI_USE_SPECIFIED);
+      });
+
+      test('fails when ai_use is unknown', async () => {
+        const res = await request(app).post(route).send({ id: 'app.bad.ai.use', name: 'App Dev', ai_use: 'not-a-real-value' }).expect(400);
+
+        assert.equal(res.body.success, false);
+        assert.equal(res.body.message, messages.INVALID_AI_USE);
+      });
+
+      test('fails when a non admin reports that the ai use is not reported', async () => {
+        const res = await request(app)
+          .post(route)
+          .send({ id: 'app.not.reported.ai.use', name: 'App Dev', ai_use: AiUse.NOT_REPORTED })
+          .expect(400);
+
+        assert.equal(res.body.success, false);
+        assert.equal(res.body.message, messages.INVALID_AI_USE);
+      });
+
+      test('creates a package that contains ai generated content', async () => {
+        const res = await request(app).post(route).send({ id: 'app.contains.ai.use', name: 'App Dev', ai_use: AiUse.CONTAINS }).expect(200);
+
+        assert.ok(res.body.success);
+        assert.equal(res.body.data.ai_use, AiUse.CONTAINS);
+
+        const pkg = await Package.findOneByFilters('app.contains.ai.use');
+        assert.ok(pkg);
+        assert.equal(pkg.ai_use, AiUse.CONTAINS);
+      });
+    });
+
     describe('admin user', () => {
       beforeEach(async () => {
         user.role = 'admin';
         await user.save();
       });
 
+      test('allows an admin to report that the ai use is not reported', async () => {
+        const res = await request(app)
+          .post(route)
+          .send({ id: 'app.admin.not.reported', name: 'App Dev', ai_use: AiUse.NOT_REPORTED })
+          .expect(200);
+
+        assert.ok(res.body.success);
+        assert.equal(res.body.data.ai_use, AiUse.NOT_REPORTED);
+
+        const pkg = await Package.findOneByFilters('app.admin.not.reported');
+        assert.ok(pkg);
+        assert.equal(pkg.ai_use, AiUse.NOT_REPORTED);
+      });
+
       test('succeeds with a com.ubuntu id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'com.ubuntu.app', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'com.ubuntu.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
       });
 
       test('succeeds with a com.canonical id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'com.canonical.app', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'com.canonical.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
       });
 
       test('succeeds with a ubports id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'ubports.app', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'ubports.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
       });
 
       test('succeeds with a openstore id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'OpenStore.app', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'OpenStore.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
       });
 
       test('succeeds with a lomiri id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'lomiri.app', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'lomiri.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
       });
@@ -374,7 +454,7 @@ describe('Manage', () => {
       test('succeeds with an exact reserved namespace id', async () => {
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: exactReservedNamespace.namespace, name: 'Reserved Exact App' })
+          .send({ license: 'GNU GPL v3', id: exactReservedNamespace.namespace, name: 'Reserved Exact App', ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -385,7 +465,7 @@ describe('Manage', () => {
         const packageId = `app.${wildcardReservedNamespace.namespace.substring(2)}`;
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: packageId, name: 'Reserved Wildcard App' })
+          .send({ license: 'GNU GPL v3', id: packageId, name: 'Reserved Wildcard App', ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -396,7 +476,13 @@ describe('Manage', () => {
         test('creates a packagekit package with the expected defaults', async () => {
           const res = await request(app)
             .post(route)
-            .send({ license: 'GNU GPL v3', id: 'packagekit.app', name: 'App Packagekit', package_type: PackageType.PACKAGEKIT })
+            .send({
+              license: 'GNU GPL v3',
+              id: 'packagekit.app',
+              name: 'App Packagekit',
+              package_type: PackageType.PACKAGEKIT,
+              ai_use: AiUse.DOES_NOT_CONTAIN,
+            })
             .expect(200);
 
           assert.ok(res.body.success);
@@ -415,7 +501,13 @@ describe('Manage', () => {
         test('fails without a packagekit. id prefix', async () => {
           const res = await request(app)
             .post(route)
-            .send({ license: 'GNU GPL v3', id: 'app.packagekit', name: 'App Packagekit', package_type: PackageType.PACKAGEKIT })
+            .send({
+              license: 'GNU GPL v3',
+              id: 'app.packagekit',
+              name: 'App Packagekit',
+              package_type: PackageType.PACKAGEKIT,
+              ai_use: AiUse.DOES_NOT_CONTAIN,
+            })
             .expect(400);
 
           assert.equal(res.body.success, false);
@@ -425,7 +517,13 @@ describe('Manage', () => {
         test('fails without a snap. id prefix', async () => {
           const res = await request(app)
             .post(route)
-            .send({ license: 'GNU GPL v3', id: 'app.snap', name: 'App Snap', package_type: PackageType.SNAP })
+            .send({
+              license: 'GNU GPL v3',
+              id: 'app.snap',
+              name: 'App Snap',
+              package_type: PackageType.SNAP,
+              ai_use: AiUse.DOES_NOT_CONTAIN,
+            })
             .expect(400);
 
           assert.equal(res.body.success, false);
@@ -433,7 +531,10 @@ describe('Manage', () => {
         });
 
         test('defaults to a click package when package_type is not provided', async () => {
-          const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'app.default', name: 'App Default' }).expect(200);
+          const res = await request(app)
+            .post(route)
+            .send({ license: 'GNU GPL v3', id: 'app.default', name: 'App Default', ai_use: AiUse.DOES_NOT_CONTAIN })
+            .expect(200);
 
           assert.ok(res.body.success);
           assert.equal(res.body.data.package_type, PackageType.CLICK);
@@ -444,7 +545,13 @@ describe('Manage', () => {
         test('can explicitly create a click package', async () => {
           const res = await request(app)
             .post(route)
-            .send({ license: 'GNU GPL v3', id: 'app.explicit.click', name: 'App Explicit Click', package_type: PackageType.CLICK })
+            .send({
+              license: 'GNU GPL v3',
+              id: 'app.explicit.click',
+              name: 'App Explicit Click',
+              package_type: PackageType.CLICK,
+              ai_use: AiUse.DOES_NOT_CONTAIN,
+            })
             .expect(200);
 
           assert.ok(res.body.success);
@@ -455,7 +562,13 @@ describe('Manage', () => {
         test('lowercases click ids', async () => {
           const res = await request(app)
             .post(route)
-            .send({ license: 'GNU GPL v3', id: 'App.Mixed.Case', name: 'App Mixed Case', package_type: PackageType.CLICK })
+            .send({
+              license: 'GNU GPL v3',
+              id: 'App.Mixed.Case',
+              name: 'App Mixed Case',
+              package_type: PackageType.CLICK,
+              ai_use: AiUse.DOES_NOT_CONTAIN,
+            })
             .expect(200);
 
           assert.ok(res.body.success);
@@ -466,7 +579,13 @@ describe('Manage', () => {
         test('preserves the case of packagekit ids', async () => {
           const res = await request(app)
             .post(route)
-            .send({ license: 'GNU GPL v3', id: 'packagekit.MixedCase', name: 'App Mixed Case', package_type: PackageType.PACKAGEKIT })
+            .send({
+              license: 'GNU GPL v3',
+              id: 'packagekit.MixedCase',
+              name: 'App Mixed Case',
+              package_type: PackageType.PACKAGEKIT,
+              ai_use: AiUse.DOES_NOT_CONTAIN,
+            })
             .expect(200);
 
           assert.ok(res.body.success);
@@ -477,12 +596,24 @@ describe('Manage', () => {
         test('fails with an id that differs only in case from an existing package', async () => {
           await request(app)
             .post(route)
-            .send({ license: 'GNU GPL v3', id: 'packagekit.org.wesnoth.wesnoth', name: 'Wesnoth', package_type: PackageType.PACKAGEKIT })
+            .send({
+              license: 'GNU GPL v3',
+              id: 'packagekit.org.wesnoth.wesnoth',
+              name: 'Wesnoth',
+              package_type: PackageType.PACKAGEKIT,
+              ai_use: AiUse.DOES_NOT_CONTAIN,
+            })
             .expect(200);
 
           const res = await request(app)
             .post(route)
-            .send({ license: 'GNU GPL v3', id: 'packagekit.org.wesnoth.Wesnoth', name: 'Wesnoth', package_type: PackageType.PACKAGEKIT })
+            .send({
+              license: 'GNU GPL v3',
+              id: 'packagekit.org.wesnoth.Wesnoth',
+              name: 'Wesnoth',
+              package_type: PackageType.PACKAGEKIT,
+              ai_use: AiUse.DOES_NOT_CONTAIN,
+            })
             .expect(400);
 
           assert.equal(res.body.success, false);
@@ -494,7 +625,13 @@ describe('Manage', () => {
 
           await request(app)
             .post(route)
-            .send({ license: 'GNU GPL v3', id: 'packagekit.app.unindexed', name: 'App Unindexed', package_type: PackageType.PACKAGEKIT })
+            .send({
+              license: 'GNU GPL v3',
+              id: 'packagekit.app.unindexed',
+              name: 'App Unindexed',
+              package_type: PackageType.PACKAGEKIT,
+              ai_use: AiUse.DOES_NOT_CONTAIN,
+            })
             .expect(200);
 
           assert.equal(upsertSpy.mock.callCount(), 0);
@@ -503,7 +640,13 @@ describe('Manage', () => {
         test('fails with an unknown package_type', async () => {
           const res = await request(app)
             .post(route)
-            .send({ license: 'GNU GPL v3', id: 'app.bad.type', name: 'App Bad Type', package_type: 'not-a-real-type' })
+            .send({
+              license: 'GNU GPL v3',
+              id: 'app.bad.type',
+              name: 'App Bad Type',
+              package_type: 'not-a-real-type',
+              ai_use: AiUse.DOES_NOT_CONTAIN,
+            })
             .expect(400);
 
           assert.equal(res.body.success, false);
@@ -519,31 +662,46 @@ describe('Manage', () => {
       });
 
       test('succeeds with a com.ubuntu id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'com.ubuntu.app', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'com.ubuntu.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
       });
 
       test('succeeds with a com.canonical id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'com.canonical.app', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'com.canonical.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
       });
 
       test('succeeds with a ubports id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'ubports.app', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'ubports.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
       });
 
       test('succeeds with a openstore id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'OpenStore.app', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'OpenStore.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
       });
 
       test('succeeds with a lomiri id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'lomiri.app', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'lomiri.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
       });
@@ -551,7 +709,13 @@ describe('Manage', () => {
       test('ignores a package_type and creates a click package', async () => {
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: 'app.trusted.packagekit', name: 'App Dev', package_type: PackageType.PACKAGEKIT })
+          .send({
+            license: 'GNU GPL v3',
+            id: 'app.trusted.packagekit',
+            name: 'App Dev',
+            package_type: PackageType.PACKAGEKIT,
+            ai_use: AiUse.DOES_NOT_CONTAIN,
+          })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -575,7 +739,10 @@ describe('Manage', () => {
       });
 
       test('fails with no name', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'app.dev' }).expect(400);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'app.dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.NO_APP_TITLE);
@@ -609,49 +776,70 @@ describe('Manage', () => {
       });
 
       test('fails with spaces in the id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'app dev', name: 'App Dev' }).expect(400);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'app dev', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.NO_SPACES_NAME);
       });
 
       test('fails with a duplicate id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: package1.id, name: 'App Dev' }).expect(400);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: package1.id, name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.DUPLICATE_PACKAGE);
       });
 
       test('fails with a com.ubuntu id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'com.ubuntu.app', name: 'App Dev' }).expect(400);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'com.ubuntu.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.BAD_NAMESPACE);
       });
 
       test('fails with a com.canonical id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'com.canonical.app', name: 'App Dev' }).expect(400);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'com.canonical.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.BAD_NAMESPACE);
       });
 
       test('fails with a ubports id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'ubports.app', name: 'App Dev' }).expect(400);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'ubports.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.BAD_NAMESPACE);
       });
 
       test('fails with a openstore id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'OpenStore.app', name: 'App Dev' }).expect(400);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'OpenStore.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.BAD_NAMESPACE);
       });
 
       test('fails with a lomiri id', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'lomiri.app', name: 'App Dev' }).expect(400);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'lomiri.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.BAD_NAMESPACE);
@@ -660,7 +848,7 @@ describe('Manage', () => {
       test('succeeds with a com.ubuntu.developer id', async () => {
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: 'com.ubuntu.developer.app', name: 'App Dev' })
+          .send({ license: 'GNU GPL v3', id: 'com.ubuntu.developer.app', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -669,7 +857,7 @@ describe('Manage', () => {
       test('fails with an exact reserved namespace id', async () => {
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: exactReservedNamespace.namespace, name: 'Reserved Exact App' })
+          .send({ license: 'GNU GPL v3', id: exactReservedNamespace.namespace, name: 'Reserved Exact App', ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(403);
 
         assert.equal(res.body.success, false);
@@ -680,7 +868,7 @@ describe('Manage', () => {
         const packageId = `app.${wildcardReservedNamespace.namespace.substring(2)}`;
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: packageId, name: 'Reserved Wildcard App' })
+          .send({ license: 'GNU GPL v3', id: packageId, name: 'Reserved Wildcard App', ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(403);
 
         assert.equal(res.body.success, false);
@@ -696,7 +884,7 @@ describe('Manage', () => {
 
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: 'reserved.case.test', name: 'Reserved Case App' })
+          .send({ license: 'GNU GPL v3', id: 'reserved.case.test', name: 'Reserved Case App', ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(403);
 
         assert.equal(res.body.success, false);
@@ -712,7 +900,7 @@ describe('Manage', () => {
 
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: 'app.reserved.case.wildcard', name: 'Reserved Case App' })
+          .send({ license: 'GNU GPL v3', id: 'app.reserved.case.wildcard', name: 'Reserved Case App', ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(403);
 
         assert.equal(res.body.success, false);
@@ -729,7 +917,7 @@ describe('Manage', () => {
 
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: userOwnedNamespace.namespace, name: 'User Owned App' })
+          .send({ license: 'GNU GPL v3', id: userOwnedNamespace.namespace, name: 'User Owned App', ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -745,14 +933,20 @@ describe('Manage', () => {
         });
 
         const packageId = 'app.user.wildcard';
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: packageId, name: 'User Wildcard App' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: packageId, name: 'User Wildcard App', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.id, packageId);
       });
 
       test('creates a new package', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'app.dev', name: 'App Dev' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'app.dev', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.id, 'app.dev');
@@ -791,7 +985,7 @@ describe('Manage', () => {
       test('lowercases click ids', async () => {
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: 'App.Mixed.Case', name: 'App Mixed Case' })
+          .send({ license: 'GNU GPL v3', id: 'App.Mixed.Case', name: 'App Mixed Case', ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -802,7 +996,13 @@ describe('Manage', () => {
       test('ignores a package_type and creates a click package', async () => {
         const res = await request(app)
           .post(route)
-          .send({ license: 'GNU GPL v3', id: 'app.community.packagekit', name: 'App Dev', package_type: PackageType.PACKAGEKIT })
+          .send({
+            license: 'GNU GPL v3',
+            id: 'app.community.packagekit',
+            name: 'App Dev',
+            package_type: PackageType.PACKAGEKIT,
+            ai_use: AiUse.DOES_NOT_CONTAIN,
+          })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -820,7 +1020,10 @@ describe('Manage', () => {
           throw new Error();
         });
 
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'app.dev', name: 'App Dev' }).expect(500);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'app.dev', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(500);
 
         assert.equal(res.body.success, false);
         assert.equal(findMock.mock.callCount(), 1);
@@ -834,7 +1037,10 @@ describe('Manage', () => {
       });
 
       test('blocks access for a disabled user', async () => {
-        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'app.dev', name: 'App Dev' }).expect(403);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'app.dev', name: 'App Dev', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(403);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.ACCOUNT_DISABLED);
@@ -863,10 +1069,61 @@ describe('Manage', () => {
       await request(app).put(`/api/v4/manage/${package1.id}`).expect(401);
     });
 
+    describe('ai_use', () => {
+      beforeEach(async () => {
+        user.role = 'community';
+        await user.save();
+      });
+
+      test('fails when ai_use is not provided', async () => {
+        const res = await request(app).put(route).send({ name: 'Foo Bar' }).expect(400);
+
+        assert.equal(res.body.success, false);
+        assert.equal(res.body.message, messages.NO_AI_USE_SPECIFIED);
+
+        const pkg = await Package.findOneByFilters(package1.id);
+        assert.equal(pkg?.ai_use, AiUse.NOT_REPORTED);
+      });
+
+      test('fails when ai_use is unknown', async () => {
+        const res = await request(app).put(route).send({ ai_use: 'not-a-real-value' }).expect(400);
+
+        assert.equal(res.body.success, false);
+        assert.equal(res.body.message, messages.INVALID_AI_USE);
+      });
+
+      test('fails when a non admin reports that the ai use is not reported', async () => {
+        const res = await request(app).put(route).send({ ai_use: AiUse.NOT_REPORTED }).expect(400);
+
+        assert.equal(res.body.success, false);
+        assert.equal(res.body.message, messages.INVALID_AI_USE);
+      });
+
+      test('updates the ai use of a package', async () => {
+        const res = await request(app).put(route).send({ ai_use: AiUse.CONTAINS }).expect(200);
+
+        assert.ok(res.body.success);
+        assert.equal(res.body.data.ai_use, AiUse.CONTAINS);
+
+        const pkg = await Package.findOneByFilters(package1.id);
+        assert.equal(pkg?.ai_use, AiUse.CONTAINS);
+      });
+    });
+
     describe('admin user', () => {
       beforeEach(async () => {
         user.role = 'admin';
         await user.save();
+      });
+
+      test('allows an admin to report that the ai use is not reported', async () => {
+        const res = await request(app).put(route).send({ ai_use: AiUse.NOT_REPORTED }).expect(200);
+
+        assert.ok(res.body.success);
+        assert.equal(res.body.data.ai_use, AiUse.NOT_REPORTED);
+
+        const pkg = await Package.findOneByFilters(package1.id);
+        assert.equal(pkg?.ai_use, AiUse.NOT_REPORTED);
       });
 
       test('allows changing admin only fields', async (t) => {
@@ -876,7 +1133,7 @@ describe('Manage', () => {
 
         const res = await request(app)
           .put(route)
-          .send({ license: 'GNU GPL v3', maintainer: user2._id, type_override: 'webapp', locked: true })
+          .send({ license: 'GNU GPL v3', maintainer: user2._id, type_override: 'webapp', locked: true, ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -912,7 +1169,10 @@ describe('Manage', () => {
       test('can update any package', async (t) => {
         const removeSpy = t.mock.method(packageSearchInstance, 'remove', mockSearchMethod);
 
-        const res = await request(app).put(route2).send({ license: 'GNU GPL v3', name: 'Foo Bar' }).expect(200);
+        const res = await request(app)
+          .put(route2)
+          .send({ license: 'GNU GPL v3', name: 'Foo Bar', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.name, 'Foo Bar');
@@ -929,7 +1189,10 @@ describe('Manage', () => {
         package2.locked = true;
         await package2.save();
 
-        const res = await request(app).put(route2).send({ license: 'GNU GPL v3', name: 'Foo Bar' }).expect(200);
+        const res = await request(app)
+          .put(route2)
+          .send({ license: 'GNU GPL v3', name: 'Foo Bar', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.name, 'Foo Bar');
@@ -956,7 +1219,10 @@ describe('Manage', () => {
       });
 
       test('does not allow publishing without revisions', async () => {
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', published: true }).expect(400);
+        const res = await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', published: true, ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.NO_REVISIONS);
@@ -967,7 +1233,7 @@ describe('Manage', () => {
 
         const res = await request(app)
           .put(route)
-          .send({ license: 'GNU GPL v3', maintainer: 'foo', type_override: 'webapp', locked: true })
+          .send({ license: 'GNU GPL v3', maintainer: 'foo', type_override: 'webapp', locked: true, ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -1030,7 +1296,10 @@ describe('Manage', () => {
       test('updates successfully', async (t) => {
         const removeSpy = t.mock.method(packageSearchInstance, 'remove', mockSearchMethod);
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', name: 'Foo Bar' }).expect(200);
+        const res = await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', name: 'Foo Bar', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.name, 'Foo Bar');
@@ -1085,7 +1354,7 @@ describe('Manage', () => {
 
         const description = 'a'.repeat(3072);
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', description }).expect(200);
+        const res = await request(app).put(route).send({ license: 'GNU GPL v3', description, ai_use: AiUse.DOES_NOT_CONTAIN }).expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.description, description);
@@ -1098,7 +1367,10 @@ describe('Manage', () => {
       test('rejects a description that exceeds the 3072 character limit', async () => {
         const longDescription = 'a'.repeat(3073);
 
-        await request(app).put(route).send({ license: 'GNU GPL v3', description: longDescription }).expect(400);
+        await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', description: longDescription, ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(400);
 
         const pkg = await Package.findOneByFilters(package1.id);
         assert.ok(pkg);
@@ -1110,7 +1382,7 @@ describe('Manage', () => {
 
         const name = 'a'.repeat(1024);
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', name }).expect(200);
+        const res = await request(app).put(route).send({ license: 'GNU GPL v3', name, ai_use: AiUse.DOES_NOT_CONTAIN }).expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.name, name);
@@ -1123,7 +1395,7 @@ describe('Manage', () => {
       test('rejects a title that exceeds the 1024 character limit', async () => {
         const longName = 'a'.repeat(1025);
 
-        await request(app).put(route).send({ license: 'GNU GPL v3', name: longName }).expect(400);
+        await request(app).put(route).send({ license: 'GNU GPL v3', name: longName, ai_use: AiUse.DOES_NOT_CONTAIN }).expect(400);
 
         const pkg = await Package.findOneByFilters(package1.id);
         assert.ok(pkg);
@@ -1135,7 +1407,7 @@ describe('Manage', () => {
 
         const tagline = 'a'.repeat(1024);
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', tagline }).expect(200);
+        const res = await request(app).put(route).send({ license: 'GNU GPL v3', tagline, ai_use: AiUse.DOES_NOT_CONTAIN }).expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.tagline, tagline);
@@ -1145,7 +1417,7 @@ describe('Manage', () => {
       test('rejects a tag line that exceeds the 1024 character limit', async () => {
         const longTagline = 'a'.repeat(1025);
 
-        await request(app).put(route).send({ license: 'GNU GPL v3', tagline: longTagline }).expect(400);
+        await request(app).put(route).send({ license: 'GNU GPL v3', tagline: longTagline, ai_use: AiUse.DOES_NOT_CONTAIN }).expect(400);
       });
 
       test('accepts keywords at the 1024 character limit', async (t) => {
@@ -1153,7 +1425,7 @@ describe('Manage', () => {
 
         const keywords = 'a'.repeat(1024);
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', keywords }).expect(200);
+        const res = await request(app).put(route).send({ license: 'GNU GPL v3', keywords, ai_use: AiUse.DOES_NOT_CONTAIN }).expect(200);
 
         assert.ok(res.body.success);
         assert.equal(removeSpy.mock.callCount(), 1);
@@ -1165,7 +1437,7 @@ describe('Manage', () => {
       test('rejects keywords that exceed the 1024 character limit', async () => {
         const longKeywords = 'a'.repeat(1025);
 
-        await request(app).put(route).send({ license: 'GNU GPL v3', keywords: longKeywords }).expect(400);
+        await request(app).put(route).send({ license: 'GNU GPL v3', keywords: longKeywords, ai_use: AiUse.DOES_NOT_CONTAIN }).expect(400);
       });
 
       test('accepts up to 10 keywords', async (t) => {
@@ -1175,7 +1447,7 @@ describe('Manage', () => {
 
         const res = await request(app)
           .put(route)
-          .send({ license: 'GNU GPL v3', keywords: keywordList.join(',') })
+          .send({ license: 'GNU GPL v3', keywords: keywordList.join(','), ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -1190,7 +1462,7 @@ describe('Manage', () => {
 
         await request(app)
           .put(route)
-          .send({ license: 'GNU GPL v3', keywords: keywordList.join(',') })
+          .send({ license: 'GNU GPL v3', keywords: keywordList.join(','), ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(400);
 
         const pkg = await Package.findOneByFilters(package1.id);
@@ -1204,7 +1476,7 @@ describe('Manage', () => {
 
         const res = await request(app)
           .put(route)
-          .send({ license: 'GNU GPL v3', version_changelogs: [{ version: '1.0.0', changelog }] })
+          .send({ license: 'GNU GPL v3', version_changelogs: [{ version: '1.0.0', changelog }], ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -1219,7 +1491,11 @@ describe('Manage', () => {
 
         await request(app)
           .put(route)
-          .send({ license: 'GNU GPL v3', version_changelogs: [{ version: '1.0.0', changelog: longChangelog }] })
+          .send({
+            license: 'GNU GPL v3',
+            version_changelogs: [{ version: '1.0.0', changelog: longChangelog }],
+            ai_use: AiUse.DOES_NOT_CONTAIN,
+          })
           .expect(400);
       });
 
@@ -1228,7 +1504,10 @@ describe('Manage', () => {
 
         const supportUrl = `https://example.com/${'a'.repeat(1024 - 'https://example.com/'.length)}`;
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', support_url: supportUrl }).expect(200);
+        const res = await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', support_url: supportUrl, ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(removeSpy.mock.callCount(), 1);
@@ -1240,7 +1519,7 @@ describe('Manage', () => {
       test('rejects a url that exceeds the 1024 character limit', async () => {
         const longUrl = `https://example.com/${'a'.repeat(1025 - 'https://example.com/'.length)}`;
 
-        await request(app).put(route).send({ license: 'GNU GPL v3', support_url: longUrl }).expect(400);
+        await request(app).put(route).send({ license: 'GNU GPL v3', support_url: longUrl, ai_use: AiUse.DOES_NOT_CONTAIN }).expect(400);
       });
 
       test('publishes the package', async (t) => {
@@ -1249,7 +1528,10 @@ describe('Manage', () => {
         package1.revisions.push({});
         await package1.save();
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', published: true }).expect(200);
+        const res = await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', published: true, ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(upsertSpy.mock.callCount(), 1);
@@ -1265,7 +1547,10 @@ describe('Manage', () => {
 
         const removeSpy = t.mock.method(packageSearchInstance, 'remove', mockSearchMethod);
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', published: false }).expect(200);
+        const res = await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', published: false, ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(removeSpy.mock.callCount(), 1);
@@ -1290,7 +1575,10 @@ describe('Manage', () => {
         package1.locked = true;
         await package1.save();
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', published: true, locked: false }).expect(403);
+        const res = await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', published: true, locked: false, ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(403);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.APP_LOCKED);
@@ -1312,6 +1600,7 @@ describe('Manage', () => {
           .attach('screenshot_files', screenshot2)
           .attach('screenshot_files', screenshot1)
           .attach('screenshot_files', screenshot2)
+          .field('ai_use', AiUse.DOES_NOT_CONTAIN)
           .expect(200);
 
         assert.ok(res.body.success);
@@ -1331,6 +1620,7 @@ describe('Manage', () => {
           .field('license', 'GNU GPL v3')
           .attach('screenshot_files', screenshot1)
           .attach('screenshot_files', notAScreenshot)
+          .field('ai_use', AiUse.DOES_NOT_CONTAIN)
           .expect(400);
 
         assert.equal(res.body.success, false);
@@ -1350,12 +1640,16 @@ describe('Manage', () => {
           .field('license', 'GNU GPL v3')
           .attach('screenshot_files', screenshot1)
           .attach('screenshot_files', screenshot2)
+          .field('ai_use', AiUse.DOES_NOT_CONTAIN)
           .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.screenshots.length, 2);
 
-        const res2 = await request(app).put(route).send({ license: 'GNU GPL v3', screenshots: [] }).expect(200);
+        const res2 = await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', screenshots: [], ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res2.body.success);
         assert.equal(res2.body.data.screenshots.length, 0);
@@ -1374,6 +1668,7 @@ describe('Manage', () => {
           .field('license', 'GNU GPL v3')
           .attach('screenshot_files', screenshot1)
           .attach('screenshot_files', screenshot2)
+          .field('ai_use', AiUse.DOES_NOT_CONTAIN)
           .expect(200);
 
         assert.ok(res.body.success);
@@ -1387,6 +1682,7 @@ describe('Manage', () => {
               res.body.data.screenshots[1].replace('http://local.open-store.io/screenshots/', ''),
               res.body.data.screenshots[0].replace('http://local.open-store.io/screenshots/', ''),
             ],
+            ai_use: AiUse.DOES_NOT_CONTAIN,
           })
           .expect(200);
 
@@ -1415,6 +1711,7 @@ describe('Manage', () => {
             donate_url: 'https://example.com/',
             translation_url: 'https://example.com/',
             video_url: 'https://www.youtube.com/embed/abcdefghijk',
+            ai_use: AiUse.DOES_NOT_CONTAIN,
           })
           .expect(200);
 
@@ -1434,6 +1731,7 @@ describe('Manage', () => {
             donate_url: '',
             translation_url: '',
             video_url: '',
+            ai_use: AiUse.DOES_NOT_CONTAIN,
           })
           .expect(200);
 
@@ -1574,6 +1872,7 @@ describe('Manage', () => {
       const res = await request(app)
         .put(route)
         .field('license', 'GNU GPL v3')
+        .field('ai_use', AiUse.DOES_NOT_CONTAIN)
         .field('version_changelogs', JSON.stringify(versionChangelogs))
         .expect(200);
 
@@ -1593,6 +1892,7 @@ describe('Manage', () => {
       const res2 = await request(app)
         .put(route)
         .field('license', 'GNU GPL v3')
+        .field('ai_use', AiUse.DOES_NOT_CONTAIN)
         .field('version_changelogs', JSON.stringify(reducedChangelogs))
         .expect(200);
 

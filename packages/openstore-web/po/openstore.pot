@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"POT-Creation-Date: 2026-11-27T14:27:23.666Z\n"
-"PO-Revision-Date: 2026-11-27T14:27:23.670Z\n"
+"POT-Creation-Date: 2026-12-16T04:34:51.742Z\n"
+"PO-Revision-Date: 2026-12-16T04:34:51.743Z\n"
 
 msgid "Report an Issue"
 msgstr "Report an Issue"
@@ -649,6 +649,15 @@ msgstr "Full System Access"
 msgid "Unknown Permissions"
 msgstr "Unknown Permissions"
 
+msgid "Contains AI-generated content and/or code (reported by publisher)."
+msgstr "Contains AI-generated content and/or code (reported by publisher)."
+
+msgid "Does not contain AI-generated content and/or code (reported by publisher)."
+msgstr "Does not contain AI-generated content and/or code (reported by publisher)."
+
+msgid "Not reported by the publisher."
+msgstr "Not reported by the publisher."
+
 msgid "New!"
 msgstr "New!"
 
@@ -672,6 +681,9 @@ msgstr "Older versions"
 
 msgid "Install via the OpenStore app"
 msgstr "Install via the OpenStore app"
+
+msgid "AI usage"
+msgstr "AI usage"
 
 msgid "This app contains NSFW content, to click to reveal the screenshots."
 msgstr "This app contains NSFW content, to click to reveal the screenshots."
@@ -976,6 +988,18 @@ msgstr "Keywords must be 10 items or less"
 
 msgid "Maximum 10 keywords"
 msgstr "Maximum 10 keywords"
+
+msgid "AI Usage Disclosure"
+msgstr "AI Usage Disclosure"
+
+msgid "Contains AI generated content and/or code"
+msgstr "Contains AI generated content and/or code"
+
+msgid "Does not contain AI generated content and/or code"
+msgstr "Does not contain AI generated content and/or code"
+
+msgid "Not yet reported"
+msgstr "Not yet reported"
 
 msgid "Revision"
 msgstr "Revision"
@@ -1398,6 +1422,9 @@ msgstr "App Title"
 
 msgid "Source URL"
 msgstr "Source URL"
+
+msgid "AI Usage"
+msgstr "AI Usage"
 
 msgid "Failed to update your app:"
 msgstr "Failed to update your app:"

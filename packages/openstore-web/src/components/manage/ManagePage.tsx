@@ -51,6 +51,10 @@ type ManagePageProps = {
     keywordsMaxCount: number;
     keywordsTooMany: string;
     keywordsHint: string;
+    aiUse: string;
+    aiUseContains: string;
+    aiUseDoesNotContain: string;
+    aiUseNotReported: string;
   };
 };
 

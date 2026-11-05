@@ -7,7 +7,7 @@ import { Types } from 'mongoose';
 import multer from 'multer';
 
 import { type HydratedLock, Lock } from '../db/lock';
-import { DEFAULT_CHANNEL, DEPRECATED_CHANNELS, Package, PackageType, packageKitDefaults } from '../db/package';
+import { DEFAULT_CHANNEL, DEPRECATED_CHANNELS, Package, PackageType, packageKitDefaults, ALL_AI_USE_VALUES, AiUse } from '../db/package';
 import { packageSearchInstance } from '../db/package/search-factory';
 import { ReservedNamespace } from '../db/reserved_namespace';
 import { HttpError, UserError, AuthorizationError, NotFoundError, ClickReviewError } from '../exceptions';
@@ -38,6 +38,8 @@ import {
   NO_LICENSE_SPECIFIED,
   INVALID_APP_ID_PREFIX,
   PACKAGE_TYPE_NOT_ALLOWED,
+  NO_AI_USE_SPECIFIED,
+  INVALID_AI_USE,
 } from '../utils/error-messages';
 import { clickReview } from '../utils/review-package';
 import { validateNamespace } from '../utils/validate-namespace';
@@ -45,6 +47,25 @@ import { createAdminAppSchema, createAppSchema } from './manage.schema';
 
 const mupload = multer({ dest: '/tmp' });
 const router = express.Router();
+
+function validateAiUse(
+  aiUse: unknown,
+  isAdminUser: boolean,
+): { status: 'valid'; value: AiUse } | { status: 'invalid' } | { status: 'missing' } {
+  if (aiUse === undefined || aiUse === null || aiUse === '') {
+    return { status: 'missing' };
+  }
+
+  if (!ALL_AI_USE_VALUES.includes(aiUse as AiUse)) {
+    return { status: 'invalid' };
+  }
+
+  if (aiUse === AiUse.NOT_REPORTED && !isAdminUser) {
+    return { status: 'invalid' };
+  }
+
+  return { status: 'valid', value: aiUse as AiUse };
+}
 
 /**
  * Get a list of apps belonging to the logged in user.
@@ -106,6 +127,16 @@ router.post(
       return;
     }
 
+    const aiUse = validateAiUse(req.body.ai_use, !!req.isAdminUser);
+    if (aiUse.status === 'invalid') {
+      error(res, INVALID_AI_USE, 400);
+      return;
+    }
+    if (aiUse.status === 'missing') {
+      error(res, NO_AI_USE_SPECIFIED, 400);
+      return;
+    }
+
     // Click ids must be lowercase. Other package types are case sensitive and
     // keep the case provided by the caller.
     const id = packageType === PackageType.CLICK ? requestedId.toLowerCase() : requestedId;
@@ -125,6 +156,7 @@ router.post(
     pkg.package_type = packageType;
     pkg.license = license;
     pkg.source = source;
+    pkg.ai_use = aiUse.value;
 
     if (packageType === PackageType.PACKAGEKIT) {
       Object.assign(pkg, packageKitDefaults());
@@ -196,6 +228,16 @@ router.put(
     const license = typeof req.body.license === 'string' ? req.body.license.trim() : '';
     if (!existingLicense && !license) {
       error(res, NO_LICENSE_SPECIFIED, 400);
+      return;
+    }
+
+    const aiUse = validateAiUse(req.body.ai_use, !!req.isAdminUser);
+    if (aiUse.status === 'invalid') {
+      error(res, INVALID_AI_USE, 400);
+      return;
+    }
+    if (aiUse.status === 'missing') {
+      error(res, NO_AI_USE_SPECIFIED, 400);
       return;
     }
 

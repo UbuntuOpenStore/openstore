@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-import { AppManageSchema, type AppData, type AppManageData, type UserData } from "@/lib/schema";
+import { AppManageSchema, AiUse, type AppData, type AppManageData, type UserData } from "@/lib/schema";
 import { Switch } from "../ui/switch";
 import { APP_TYPE_OPTIONS, CATEGORIES, LICENSES } from "@/lib/constants";
 import SortableScreenshots from "./SortableScreenshots";
@@ -40,10 +40,15 @@ type ManageAppFormProps = {
     keywordsMaxCount: number;
     keywordsTooMany: string;
     keywordsHint: string;
+    aiUse: string;
+    aiUseContains: string;
+    aiUseDoesNotContain: string;
+    aiUseNotReported: string;
   };
 };
 
 const ManageAppForm = ({ user, app, maintainers, onSave, currentLocale, messages }: ManageAppFormProps) => {
+  const isAdmin = user.role === "admin";
   const [saving, setSaving] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState("");
@@ -487,6 +492,30 @@ const ManageAppForm = ({ user, app, maintainers, onSave, currentLocale, messages
               </div>
             </div>
           )}
+
+          <div class="form-group">
+            <label for="ai_use" class="form-label">
+              {messages.aiUse}
+            </label>
+            <select id="ai_use" name="ai_use" required class="form-input">
+              {!isAdmin && app.ai_use === AiUse.NOT_REPORTED && (
+                <option value="" disabled selected>
+                  {messages.aiUseNotReported}
+                </option>
+              )}
+              <option value={AiUse.CONTAINS} selected={app.ai_use === AiUse.CONTAINS}>
+                {messages.aiUseContains}
+              </option>
+              <option value={AiUse.DOES_NOT_CONTAIN} selected={app.ai_use === AiUse.DOES_NOT_CONTAIN}>
+                {messages.aiUseDoesNotContain}
+              </option>
+              {isAdmin && (
+                <option value={AiUse.NOT_REPORTED} selected={app.ai_use === AiUse.NOT_REPORTED}>
+                  {messages.aiUseNotReported}
+                </option>
+              )}
+            </select>
+          </div>
         </section>
 
         <div class="w-full h-[1px] bg-ubuntu-gradient rounded-full mx-auto max-w-6xl"></div>
@@ -612,7 +641,7 @@ const ManageAppForm = ({ user, app, maintainers, onSave, currentLocale, messages
 
         <div class="w-full h-[1px] bg-ubuntu-gradient rounded-full mx-auto max-w-6xl"></div>
 
-        {user.role === "admin" && (
+        {isAdmin && (
           <>
             <section class="section space-y-2">
               <h2 class="text-2xl">Admin</h2>

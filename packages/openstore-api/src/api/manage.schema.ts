@@ -1,8 +1,16 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { z } from 'zod/v4';
 
-import { PackageType } from '../db/package';
-import { INVALID_LICENSE, INVALID_PACKAGE_TYPE, NO_APP_NAME, NO_APP_TITLE, NO_LICENSE_SPECIFIED } from '../utils/error-messages';
+import { ALL_AI_USE_VALUES, AiUse, PackageType } from '../db/package';
+import {
+  INVALID_AI_USE,
+  INVALID_LICENSE,
+  INVALID_PACKAGE_TYPE,
+  NO_AI_USE_SPECIFIED,
+  NO_APP_NAME,
+  NO_APP_TITLE,
+  NO_LICENSE_SPECIFIED,
+} from '../utils/error-messages';
 import { isValidLicense } from '../utils/licenses';
 import { TEXT_MAX_LENGTH } from '../utils/limits';
 
@@ -31,6 +39,11 @@ export const baseCreateAppSchema = z.object({
   package_type: z
     .enum(PackageType, {
       error: INVALID_PACKAGE_TYPE,
+    })
+    .optional(),
+  ai_use: z
+    .enum(ALL_AI_USE_VALUES as [AiUse, ...AiUse[]], {
+      error: INVALID_AI_USE,
     })
     .optional(),
 });

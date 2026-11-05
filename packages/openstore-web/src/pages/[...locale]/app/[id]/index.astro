@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 export const prerender = false;
 
-import { AppSchema, Channel, ReviewsSchema } from "@/lib/schema";
+import { AppSchema, AiUse, Channel, ReviewsSchema } from "@/lib/schema";
 import { categorySlug, getRelativeLocaleUrl, localeSlugToCode } from "@/lib/utils";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import CircleIcon from "@/components/CircleIcon.astro";
@@ -106,6 +106,12 @@ const RESTRICTED_PERMISSIONS = new Set([
   "unconfined",
   "unknown",
 ]);
+
+const AI_USE_LABELS: Record<AiUse, string> = {
+  [AiUse.CONTAINS]: t("Contains AI-generated content and/or code (reported by publisher)."),
+  [AiUse.DOES_NOT_CONTAIN]: t("Does not contain AI-generated content and/or code (reported by publisher)."),
+  [AiUse.NOT_REPORTED]: t("Not reported by the publisher."),
+};
 
 const dateFormatter = new Intl.DateTimeFormat(Astro.currentLocale ?? "en", {
   dateStyle: "medium",
@@ -218,6 +224,10 @@ const publisherUrl = app.publisher_id ? `/users/${app.publisher_id}` : `/apps/#s
 
   <section class="section flex justify-center">
     <Ratings app={app} />
+  </section>
+
+  <section class="section">
+    <p class="text-center">{t("AI usage")}: {AI_USE_LABELS[app.ai_use]}</p>
   </section>
 
   <div class="mx-auto w-full max-w-6xl h-1 bg-ubuntu-gradient rounded-full"></div>

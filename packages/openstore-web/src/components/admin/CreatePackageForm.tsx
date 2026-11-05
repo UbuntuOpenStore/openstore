@@ -5,7 +5,7 @@ import SvgSpinner from "../icons/Spinner";
 import SvgCheck from "../icons/Check";
 import SvgClose from "../icons/Close";
 import { getClientApiKey, getRelativeLocaleUrl } from "../../lib/utils";
-import { AppManageSchema, PACKAGE_TYPES, PackageType, type AppManageData } from "@/lib/schema";
+import { AppManageSchema, PACKAGE_TYPES, AiUse, PackageType, type AppManageData } from "@/lib/schema";
 import { apiUrl } from "@/lib/api-url";
 
 const PACKAGE_TYPE_LABELS: Record<PackageType, string> = {
@@ -13,6 +13,7 @@ const PACKAGE_TYPE_LABELS: Record<PackageType, string> = {
   [PackageType.SNAP]: "Snap",
   [PackageType.PACKAGEKIT]: "PackageKit",
 };
+
 
 const CreatePackageForm = ({
   onSuccess,
@@ -44,6 +45,7 @@ const CreatePackageForm = ({
         id: (formData.get("id") as string).trim(),
         name: (formData.get("name") as string).trim(),
         package_type: formData.get("package_type") as string,
+        ai_use: formData.get("ai_use") as string,
       };
 
       try {
@@ -105,6 +107,17 @@ const CreatePackageForm = ({
                 {PACKAGE_TYPE_LABELS[type]}
               </option>
             ))}
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="ai_use" class="form-label">
+            AI Usage Disclosure
+          </label>
+          <select id="ai_use" name="ai_use" required class="form-input" defaultValue={AiUse.NOT_REPORTED}>
+            <option value={AiUse.CONTAINS}>Contains AI generated content and/or code</option>
+            <option value={AiUse.DOES_NOT_CONTAIN}>Does not contain AI generated content and/or code</option>
+            <option value={AiUse.NOT_REPORTED}>Not yet reported</option>
           </select>
         </div>
       </section>
