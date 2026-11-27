@@ -15,7 +15,7 @@ export async function getStaticPaths() {
     return [];
   }
 
-  return getStaticPathsForLocales();
+  return getStaticPathsForLocales({ cacheable: false });
 }
 
 await initializeI18N(Astro.currentLocale);

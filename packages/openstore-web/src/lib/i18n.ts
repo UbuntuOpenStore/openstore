@@ -82,12 +82,19 @@ export async function initializeI18N(locale = 'en-us') {
   });
 }
 
-export function getStaticPathsForLocales() {
+type LocalePathsOptions = {
+  cacheable?: boolean;
+};
+
+export function getStaticPathsForLocales({ cacheable = true }: LocalePathsOptions = {}) {
   const paths = getRelativeLocaleUrlList();
 
   return paths.map((url) => {
     const locale = url.split("/")[1];
 
-    return { params: { locale } };
+    return {
+      params: { locale },
+      cacheKey: cacheable ? locale : undefined,
+    };
   });
 }

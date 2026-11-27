@@ -18,15 +18,20 @@ export function getStaticPaths() {
   const paths = getRelativeLocaleUrlList();
 
   return categories.flatMap((category) => {
-    return paths.map((path) => ({
-      params: {
-        category: category.slug,
-        locale: path.split("/")[1],
-      },
-      props: {
-        category,
-      },
-    }));
+    return paths.map((path) => {
+      const locale = path.split("/")[1];
+
+      return {
+        params: {
+          category: category.slug,
+          locale,
+        },
+        props: {
+          category,
+        },
+        cacheKey: `${locale}:${category.slug}`,
+      };
+    });
   });
 }
 

@@ -24,6 +24,9 @@ for (const locale of localesJson) {
 export default defineConfig({
   site: SITE ?? "https://open-store.io/",
   trailingSlash: "always",
+  experimental: {
+    incrementalBuild: true,
+  },
   integrations: [
     preact({
       compat: true,
