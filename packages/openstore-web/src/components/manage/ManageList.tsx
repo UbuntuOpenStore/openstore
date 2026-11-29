@@ -12,7 +12,6 @@ import {
   DropdownMenuTrigger,
 } from "../ui/dropdown-menu";
 import { Button } from "../ui/button";
-import * as Sentry from "@sentry/astro";
 import SvgSearch from "../icons/Search";
 import ManageFilterDialog from "./ManageFilterDialog";
 import TopRating from "../apps/TopRating";
@@ -166,8 +165,6 @@ const ManageList = ({ apikey, isAdmin, userId, currentLocale, clickSupportEnable
       setTotalPages(Math.ceil(data.count / PAGE_SIZE));
     } catch (err) {
       console.error(err);
-      Sentry.captureException(err);
-
       setError(true);
     }
 

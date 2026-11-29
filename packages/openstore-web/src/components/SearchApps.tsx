@@ -16,7 +16,6 @@ import {
   DropdownMenuTrigger,
 } from "./ui/dropdown-menu";
 import { Button } from "./ui/button";
-import * as Sentry from "@sentry/astro";
 import { localeSlugToCode } from "@/lib/utils";
 import SearchBar from "./SearchBar";
 
@@ -161,8 +160,6 @@ const SearchApps = ({ category, categoryName, messages, currentLocale, clickSupp
       setTotalPages(Math.ceil(data.count / PAGE_SIZE));
     } catch (err) {
       console.error(err);
-      Sentry.captureException(err);
-
       setError(true);
     }
 

@@ -4,7 +4,6 @@ import HighlightedApps from "@/components/apps/HighlightedApps";
 import AppList from "@/components/apps/AppList";
 import { Architecture, DEFAULT_CHANNEL, DiscoverSchema, type DiscoverData } from "@/lib/schema";
 import { categorySlug, getRelativeLocaleUrl, localeSlugToCode } from "@/lib/utils";
-import * as Sentry from "@sentry/astro";
 import Loading from "./Loading";
 
 type Props = {
@@ -34,7 +33,6 @@ const Discover = ({ currentLocale, messages }: Props) => {
       })
       .catch((err) => {
         console.error(err);
-        Sentry.captureException(err);
         setError(true);
       })
       .finally(() => setLoading(false));
