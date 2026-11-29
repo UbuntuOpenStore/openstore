@@ -20,7 +20,7 @@
   "dependencies": {
     "@astrojs/check": "^0.9.9",
     "@astrojs/db": "^0.21.3",
-    "@astrojs/node": "^11.0.0",
+    "@astrojs/node": "^11.1.14",
     "@astrojs/preact": "^6.0.0",
     "@astrojs/sitemap": "^3.7.3",
     "@dnd-kit/core": "^6.3.1",
