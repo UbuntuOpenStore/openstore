@@ -39,7 +39,7 @@ async function generateFeed(req: Request, res: Response, updates: boolean) {
         }
       }
 
-      const url = `${config.server.host}/app/${pkg.id as string}`;
+      const url = `${config.server.host}/app/${pkg.id}`;
 
       feed.item({
         title,

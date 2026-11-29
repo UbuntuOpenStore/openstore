@@ -303,7 +303,7 @@ export function setupMethods(packageSchema: Schema<IPackage, PackageModel, IPack
               const tmpPath = path.join('/tmp', `${crypto.randomUUID()}${ext}`);
               await fs.writeFile(tmpPath, Buffer.from(await response.arrayBuffer()));
 
-              const filename = `${this.id as string}-screenshot-${urlHash}${ext}`;
+              const filename = `${this.id}-screenshot-${urlHash}${ext}`;
               await moveFile(tmpPath, `${config.screenshot_dir}/${filename}`);
               await compressImage(`${config.screenshot_dir}/${filename}`);
               return filename;
@@ -652,15 +652,15 @@ export function setupMethods(packageSchema: Schema<IPackage, PackageModel, IPack
   );
 
   packageSchema.method<HydratedPackage>('getClickFilePath', function (channel: Channel, arch: Architecture, version: string) {
-    return path.join(config.data_dir, `${this.id as string}-${channel}-${arch}-${version}.click`);
+    return path.join(config.data_dir, `${this.id}-${channel}-${arch}-${version}.click`);
   });
 
   packageSchema.method<HydratedPackage>('getIconFilePath', function (ext: string) {
-    return path.join(config.icon_dir, `${this.id as string}${ext}`);
+    return path.join(config.icon_dir, `${this.id}${ext}`);
   });
 
   packageSchema.method<HydratedPackage>('getDownloadUrl', function (channel: Channel, arch: Architecture, version?: string) {
-    let url: string = `${config.server.host}/api/v4/apps/${this.id as string}/download/${channel}/${arch}`;
+    let url: string = `${config.server.host}/api/v4/apps/${this.id}/download/${channel}/${arch}`;
     if (version) {
       url = `${url}/${version}`;
     }
@@ -1033,7 +1033,7 @@ export function setupMethods(packageSchema: Schema<IPackage, PackageModel, IPack
         throw new UserError(UNSUPPORTED_SCREENSHOT_TYPE);
       } else {
         const id = crypto.randomUUID();
-        const filename = `${this.id as string}-screenshot-${id}${ext}`;
+        const filename = `${this.id}-screenshot-${id}${ext}`;
 
         await moveFile(screenshotFiles[i].path, `${config.screenshot_dir}/${filename}`);
         await compressImage(`${config.screenshot_dir}/${filename}`);
@@ -1059,7 +1059,7 @@ export function setupMethods(packageSchema: Schema<IPackage, PackageModel, IPack
       }
     }
 
-    const filename = `${this.id as string}-banner-${crypto.randomUUID()}${ext}`;
+    const filename = `${this.id}-banner-${crypto.randomUUID()}${ext}`;
 
     await moveFile(bannerFile.path, `${config.banner_dir}/${filename}`);
     await compressImage(`${config.banner_dir}/${filename}`);

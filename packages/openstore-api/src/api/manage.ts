@@ -379,7 +379,7 @@ router.post(
       }
 
       if (req.isAdminUser && pkg.skip_review) {
-        logger.info(`Skipping review for ${pkg.id as string}`);
+        logger.info(`Skipping review for ${pkg.id}`);
       } else {
         const reviewSummary = await clickReview(filePath, pkg.review_exceptions ?? []);
         if (!req.isAdminUser && !req.isTrustedUser) {

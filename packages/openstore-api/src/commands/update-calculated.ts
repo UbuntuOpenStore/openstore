@@ -2,13 +2,13 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'db'; // Make sure the database connection gets setup
-import { type FilterQuery } from 'mongoose';
+import { type QueryFilter } from 'mongoose';
 
 import { Package } from '../db/package';
 import { type IPackage } from '../db/package/types';
 import { recalculatePackageRatings } from '../db/rating_count/utils';
 
-const query: FilterQuery<IPackage> = {};
+const query: QueryFilter<IPackage> = {};
 if (process.argv[3]) {
   query.id = process.argv[3];
 }

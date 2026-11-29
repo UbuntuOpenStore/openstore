@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { type Request } from 'express';
-import { type FilterQuery, type HydratedDocument, type Model, type Types } from 'mongoose';
+import { type QueryFilter, type HydratedDocument, type Model, type Types } from 'mongoose';
 
 import { type ClickParserData } from '../../utils';
 import { type HydratedRatingCount } from '../rating_count/types';
@@ -431,7 +431,7 @@ export interface PackageModel extends Model<IPackage, unknown, IPackageMethods> 
   stats: () => Promise<PackageStats>;
   categoryStats: (channels: Channel[], packageTypes?: PackageType[], lomiriCompatible?: boolean) => Promise<CategoryStat[]>;
   parseRequestFilters: (req: Request, defaultPackageTypes?: PackageType[]) => PackageRequestFilters;
-  parseFilters: (filters: PackageRequestFilters, textSearch?: boolean) => FilterQuery<IPackage>;
+  parseFilters: (filters: PackageRequestFilters, textSearch?: boolean) => QueryFilter<IPackage>;
   countByFilters: (filters: PackageRequestFilters, textSearch?: boolean) => Promise<number>;
   findByFilters: (
     filters: PackageRequestFilters,

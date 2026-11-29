@@ -5,13 +5,13 @@ import { existsSync } from 'fs';
 import fs from 'fs/promises';
 
 import 'db'; // Make sure the database connection gets setup
-import { type FilterQuery } from 'mongoose';
+import { type QueryFilter } from 'mongoose';
 
 import { type IPackage, Package, extractPathsFromClickData } from '../db/package';
 import { sha512Checksum } from '../utils';
 import * as clickParser from '../utils/click-parser-async';
 
-const query: FilterQuery<IPackage> = {};
+const query: QueryFilter<IPackage> = {};
 if (process.argv[3]) {
   query.id = process.argv[3];
 }

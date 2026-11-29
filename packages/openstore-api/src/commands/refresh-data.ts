@@ -2,12 +2,12 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'db'; // Make sure the database connection gets setup
-import { type FilterQuery } from 'mongoose';
+import { type QueryFilter } from 'mongoose';
 
 import { Package } from '../db/package';
 import { type IPackage } from '../db/package/types';
 
-const query: FilterQuery<IPackage> = {};
+const query: QueryFilter<IPackage> = {};
 if (process.argv[3]) {
   query.id = process.argv[3];
 }
@@ -20,7 +20,7 @@ async function refreshData() {
 
   for await (const pkg of cursor) {
     const task = (async () => {
-      console.log(`processing ${pkg.id as string}`);
+      console.log(`processing ${pkg.id}`);
 
       await pkg.updateFromBody({ screenshots: pkg.screenshots });
       pkg.updateCalculatedProperties();

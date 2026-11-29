@@ -142,11 +142,10 @@ const packageSchema = new Schema<IPackage, PackageModel, IPackageMethods>({
   lomiri_compatible: Boolean,
 });
 
-packageSchema.pre('save', function (next) {
+packageSchema.pre('save', function () {
   if (this.published && this.revisions.length === 0 && this.package_type !== PackageType.PACKAGEKIT) {
-    return next(new UserError(NO_REVISIONS));
+    throw new UserError(NO_REVISIONS);
   }
-  next();
 });
 
 packageSchema.index(

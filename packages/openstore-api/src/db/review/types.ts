@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { type Request } from 'express';
-import { type FilterQuery, type HydratedDocument, type Model, type PopulatedDoc, type Types } from 'mongoose';
+import { type QueryFilter, type HydratedDocument, type Model, type PopulatedDoc, type Types } from 'mongoose';
 
 import { type HydratedComment } from '../comment/types';
 import { type HydratedPackage } from '../package/types';
@@ -55,7 +55,7 @@ export interface ReviewModel extends Model<IReview, unknown, IReviewMethods> {
     body?: string,
   ) => Promise<HydratedReview>;
   parseRequestFilters: (req: Request) => ReviewRequestFilters;
-  parseFilters: (filters: ReviewRequestFilters) => FilterQuery<IReview>;
+  parseFilters: (filters: ReviewRequestFilters) => QueryFilter<IReview>;
   countByFilters: (filters: ReviewRequestFilters) => Promise<number>;
   findByFilters: (filters: ReviewRequestFilters, limit?: number, skip?: number) => Promise<HydratedReview[]>;
 }

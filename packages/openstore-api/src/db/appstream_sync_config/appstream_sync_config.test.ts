@@ -45,7 +45,7 @@ describe('AppstreamSyncConfig', () => {
 
     const second = await AppstreamSyncConfig.getOrCreate();
     assert.equal(second.created, false);
-    assert.equal(second.config.id, config.id);
+    assert.equal(String(second.config._id), String(config._id));
     assert.deepEqual(second.config.toObject().sources, config.toObject().sources);
     assert.equal(await AppstreamSyncConfig.countDocuments(), 1);
   });

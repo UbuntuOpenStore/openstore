@@ -2,7 +2,7 @@
 /* eslint-disable no-param-reassign */
 
 import { type Request } from 'express';
-import { type FilterQuery, type Schema } from 'mongoose';
+import { type QueryFilter, type Schema } from 'mongoose';
 
 import { UserError } from '../../exceptions';
 import { getDataInt } from '../../utils';
@@ -61,8 +61,8 @@ export function setupStatics(reviewSchema: Schema<IReview, ReviewModel, IReviewM
     };
   };
 
-  reviewSchema.statics.parseFilters = function ({ package_id, user, from }: ReviewRequestFilters): FilterQuery<IReview> {
-    const query: FilterQuery<IReview> = { package_id, redacted: false };
+  reviewSchema.statics.parseFilters = function ({ package_id, user, from }: ReviewRequestFilters): QueryFilter<IReview> {
+    const query: QueryFilter<IReview> = { package_id, redacted: false };
 
     if (from) {
       query.date = { $lt: new Date(from) };

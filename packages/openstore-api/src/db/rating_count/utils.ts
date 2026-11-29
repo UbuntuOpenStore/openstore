@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 /* eslint-disable no-restricted-syntax */
-import { type FilterQuery } from 'mongoose';
+import { type QueryFilter } from 'mongoose';
 
 import { logger } from '../../utils';
 import { Package } from '../package/model';
@@ -19,7 +19,7 @@ export async function recalculatePackageRatings(pkgId: string) {
 
   let calculatedRating = 0;
 
-  const reviewQuery: FilterQuery<IReview> = { package_id: pkgId };
+  const reviewQuery: QueryFilter<IReview> = { package_id: pkgId };
   const reviews = await Review.find(reviewQuery);
 
   const ratingCountsByIds = await RatingCount.getCountsByIds([pkgId]);

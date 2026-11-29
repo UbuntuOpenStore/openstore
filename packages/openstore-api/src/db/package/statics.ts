@@ -2,7 +2,7 @@
 /* eslint-disable no-param-reassign */
 
 import { type Request } from 'express';
-import { type FilterQuery, type Schema, type Types } from 'mongoose';
+import { type QueryFilter, type Schema, type Types } from 'mongoose';
 
 import { UserError } from '../../exceptions';
 import { getData, getDataArray, getDataBooleanOrUndefined, getDataInt } from '../../utils';
@@ -147,7 +147,7 @@ export function setupStatics(packageSchema: Schema<IPackage, PackageModel, IPack
     packageTypes: PackageType[] = [PackageType.CLICK],
     lomiriCompatible?: boolean,
   ): Promise<CategoryStat[]> {
-    const match: FilterQuery<IPackage> = { published: true, package_type: { $in: packageTypes } };
+    const match: QueryFilter<IPackage> = { published: true, package_type: { $in: packageTypes } };
     if (channels.length > 0) {
       match.channels = { $in: channels };
     }
@@ -267,8 +267,8 @@ export function setupStatics(packageSchema: Schema<IPackage, PackageModel, IPack
       lomiri_compatible,
     }: PackageRequestFilters,
     textSearch = true,
-  ): FilterQuery<IPackage> {
-    const query: FilterQuery<IPackage> = {};
+  ): QueryFilter<IPackage> {
+    const query: QueryFilter<IPackage> = {};
 
     if (types && types.length > 0) {
       query.types = {

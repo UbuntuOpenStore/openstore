@@ -47,7 +47,7 @@ export function setupVirtuals(packageSchema: Schema<IPackage, PackageModel, IPac
       version = revisionData.version;
     }
 
-    return `${config.server.host}/icons/${this.id as string}/${this.id as string}-${version}${path.extname(this.icon)}`;
+    return `${config.server.host}/icons/${this.id}/${this.id}-${version}${path.extname(this.icon)}`;
   });
 
   packageSchema.virtual<HydratedPackage>('banner_url').get(function (): string | null {

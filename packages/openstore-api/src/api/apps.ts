@@ -119,7 +119,7 @@ async function download(req: Request, res: Response) {
   res.setHeader('Content-Length', stat.size);
   // TODO if we ever offer anything other than a click file this should change
   res.setHeader('Content-type', 'application/vnd.debian.binary-package');
-  res.setHeader('Content-Disposition', `attachment; filename=${req.pkg.id as string}_${revisionData.version}_${arch}.click`);
+  res.setHeader('Content-Disposition', `attachment; filename=${req.pkg.id}_${revisionData.version}_${arch}.click`);
 
   // TODO let nginx handle this, making this just a 302
   const fileStream = fs.createReadStream(revisionData.download_url);
