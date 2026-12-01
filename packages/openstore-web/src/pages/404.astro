@@ -1,10 +1,8 @@
 ---
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
 
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 ---
 
 <BaseLayout title="OpenStore" pageTitle="OpenStore" description={t("The open source app store for Ubuntu Touch")} schema={undefined}>

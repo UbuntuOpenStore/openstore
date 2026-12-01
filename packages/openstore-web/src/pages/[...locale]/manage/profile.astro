@@ -5,8 +5,6 @@ import ProfileForm from "@/components/manage/ProfileForm";
 import ApiKeyDisplay from "@/components/manage/ApiKeyDisplay";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { getUser, invalidateUserCache } from "@/lib/user";
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
 import SvgExternalLink from "@/components/icons/ExternalLink";
 import { getRelativeLocaleUrl } from "@/lib/utils";
 
@@ -27,7 +25,7 @@ if (!user) {
 // so we need to make sure we don't serve stale data from the cache on the next request
 await invalidateUserCache(apikey);
 
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 ---
 
 <BaseLayout

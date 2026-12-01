@@ -1,7 +1,6 @@
 ---
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { t } from "i18next";
 import { generateSchema } from "@/lib/json-schema";
 import { type SlimAppData, type UserData } from "@/lib/schema";
 import { AppSearchSchema } from "@/lib/schema";
@@ -12,13 +11,13 @@ import SvgGithub from "@/components/icons/Github";
 import SvgGitlab from "@/components/icons/Gitlab";
 import SvgUser from "@/components/icons/User";
 import SvgHeart from "@/components/icons/Heart";
-import { initializeI18N } from "@/lib/i18n";
+import { serverApiUrl } from "@/lib/api-url";
 
 export const prerender = false;
 
 const { id } = Astro.params;
 const locale = Astro.currentLocale;
-await initializeI18N(locale);
+const t = Astro.locals.t;
 
 let userData: UserData | undefined;
 let userApps: SlimAppData[] = [];
@@ -34,7 +33,7 @@ if (!userData) {
   });
 }
 
-const appUrl = new URL("api/v4/apps", import.meta.env.PUBLIC_API_URL);
+const appUrl = new URL(serverApiUrl('api/v4/apps'));
 appUrl.searchParams.set("publisher_id", userData._id);
 appUrl.searchParams.set("limit", "32");
 appUrl.searchParams.set("sort", "-published_date");

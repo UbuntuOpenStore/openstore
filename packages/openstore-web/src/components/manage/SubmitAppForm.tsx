@@ -5,6 +5,7 @@ import SvgCheck from "../icons/Check";
 import SvgClose from "../icons/Close";
 import { getClientApiKey, getRelativeLocaleUrl } from "@/lib/utils";
 import { LICENSES } from "@/lib/constants";
+import { apiUrl } from "@/lib/api-url";
 
 const SubmitAppForm = ({
   currentLocale,
@@ -49,7 +50,7 @@ const SubmitAppForm = ({
       setError("");
 
       const formData = new FormData(form);
-      const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/manage/?apikey=${apikey}`, {
+      const response = await fetch(apiUrl(`api/v4/manage/?apikey=${apikey}`), {
         method: "POST",
         body: JSON.stringify({
           id: formData.get("id"),

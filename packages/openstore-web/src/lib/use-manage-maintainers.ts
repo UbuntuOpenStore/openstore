@@ -2,6 +2,7 @@
 import { useEffect, useState } from "preact/hooks";
 import { UserListSchema, type UserData } from "./schema";
 import { getClientApiKey } from "./utils";
+import { apiUrl } from "./api-url";
 
 export const useManageMaintainers = (isAdmin: boolean) => {
   const [maintainers, setMaintainers] = useState<(UserData & { display_name: string })[]>([]);
@@ -12,7 +13,7 @@ export const useManageMaintainers = (isAdmin: boolean) => {
     }
 
     const apikey = getClientApiKey();
-    fetch(`${import.meta.env.PUBLIC_API_URL}api/users?apikey=${apikey}`, { headers: { 'X-Source': 'openstore-web-next' } }).then((res) => {
+    fetch(apiUrl(`api/users?apikey=${apikey}`), { headers: { 'X-Source': 'openstore-web-next' } }).then((res) => {
       if (res.status === 200) {
         return res.json();
       }

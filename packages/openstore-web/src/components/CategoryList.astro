@@ -1,6 +1,5 @@
 ---
 // SPDX-License-Identifier: AGPL-3.0-or-later
-import { t } from "i18next";
 import { categories } from "@/lib/categories";
 import { cn, getRelativeLocaleUrl } from "@/lib/utils";
 
@@ -12,6 +11,8 @@ export type Props = {
 };
 
 const { showDivider = true, linkClass = "text-ubuntu-orange font-bold", selected } = Astro.props;
+
+const t = Astro.locals.t;
 ---
 
 <div class={cn("space-y-2", Astro.props.class)}>

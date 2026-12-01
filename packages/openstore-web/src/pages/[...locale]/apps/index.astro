@@ -3,17 +3,10 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import SearchApps from "@/components/SearchApps";
 import CategoryList from "@/components/CategoryList.astro";
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
 import { generateSchema } from "@/lib/json-schema";
-import { getStaticPathsForLocales } from "@/lib/i18n";
 import { config } from "@/lib/config";
 
-export async function getStaticPaths() {
-  return getStaticPathsForLocales();
-}
-
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 ---
 
 <BaseLayout

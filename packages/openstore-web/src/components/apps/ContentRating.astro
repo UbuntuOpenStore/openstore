@@ -1,13 +1,9 @@
 ---
 // SPDX-License-Identifier: AGPL-3.0-or-later
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
 import CircleIcon from "@/components/CircleIcon.astro";
 import SvgInfo from "@/components/icons/Info";
 import SvgLock from "@/components/icons/Lock";
 import SvgSecurityAlert from "@/components/icons/SecurityAlert";
-
-await initializeI18N(Astro.currentLocale);
 
 type ContentAttribute = {
   value: string;
@@ -22,6 +18,8 @@ export type Props = {
 };
 
 const { contentRating } = Astro.props;
+
+const t = Astro.locals.t;
 
 // Labels and descriptions from OARS: https://github.com/hughsie/oars/blob/master/docs/generate.html
 const ATTRIBUTE_LABELS: Record<string, string> = {

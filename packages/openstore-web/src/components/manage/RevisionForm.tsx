@@ -9,6 +9,7 @@ import SvgSave from "../icons/Save";
 import { Alert, AlertDescription, AlertTitle } from "../ui/alert";
 import SvgInfo from "../icons/Info";
 import SvgExternalLink from "../icons/ExternalLink";
+import { apiUrl } from "@/lib/api-url";
 
 type RevisionFormProps = {
   app: AppManageData;
@@ -104,7 +105,7 @@ const RevisionForm = ({ app, currentLocale, messages }: RevisionFormProps) => {
           }))
         );
 
-        const url = `${import.meta.env.PUBLIC_API_URL}api/v4/manage/${app.id}/revision?apikey=${getClientApiKey()}`;
+        const url = apiUrl(`api/v4/manage/${app.id}/revision?apikey=${getClientApiKey()}`);
         let uploadedChangelog = false;
         for (const formFile of formFiles) {
           const fileUploadData = new FormData();

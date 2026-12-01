@@ -4,40 +4,16 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import SearchApps from "@/components/SearchApps";
 import CategoryList from "@/components/CategoryList.astro";
 import { categories, type Category } from "@/lib/categories";
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
 import { generateSchema } from "@/lib/json-schema";
-import { getRelativeLocaleUrlList } from "astro:i18n";
 import { config } from "@/lib/config";
 
-export type Props = {
-  category: Category;
-};
-
-export function getStaticPaths() {
-  const paths = getRelativeLocaleUrlList();
-
-  return categories.flatMap((category) => {
-    return paths.map((path) => {
-      const locale = path.split("/")[1];
-
-      return {
-        params: {
-          category: category.slug,
-          locale,
-        },
-        props: {
-          category,
-        },
-        cacheKey: `${locale}:${category.slug}`,
-      };
-    });
-  });
+const category: Category | undefined = categories.find((entry) => entry.slug === Astro.params.category);
+if (!category) {
+  return new Response(null, { status: 404 });
 }
 
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 
-const { category } = Astro.props;
 const categoryName = t(category.name);
 ---
 

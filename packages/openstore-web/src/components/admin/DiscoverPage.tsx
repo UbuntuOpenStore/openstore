@@ -6,6 +6,7 @@ import SvgSpinner from '../icons/Spinner';
 import SvgClose from '../icons/Close';
 import DiscoverForm from './DiscoverForm';
 import { type AdminDiscoverData } from '../../lib/schema';
+import { apiUrl } from "@/lib/api-url";
 
 type DiscoverPageProps = {};
 
@@ -20,7 +21,7 @@ const DiscoverPage = ({}: DiscoverPageProps): JSX.Element => {
 
     try {
       const response = await fetch(
-        `${import.meta.env.PUBLIC_API_URL}api/v4/admin/discover?apikey=${getClientApiKey()}`,
+        apiUrl(`api/v4/admin/discover?apikey=${getClientApiKey()}`),
         {
           headers: { 'X-Source': 'openstore-web-next' }
         }

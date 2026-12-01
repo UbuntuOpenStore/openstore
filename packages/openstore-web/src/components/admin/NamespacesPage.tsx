@@ -8,6 +8,7 @@ import NamespaceForm from "./NamespaceForm";
 import NamespaceList from "./NamespaceList";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "../ui/dialog";
 import { type UserData, type NamespaceData, NamespaceListSchema } from "@/lib/schema";
+import { apiUrl } from "@/lib/api-url";
 
 type NamespacesPageProps = {};
 
@@ -24,7 +25,7 @@ const NamespacesPage = ({}: NamespacesPageProps): JSX.Element => {
     setError("");
 
     try {
-      const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/admin/namespaces?apikey=${getClientApiKey()}`, {
+      const response = await fetch(apiUrl(`api/v4/admin/namespaces?apikey=${getClientApiKey()}`), {
         headers: { "X-Source": "openstore-web-next" },
       });
 

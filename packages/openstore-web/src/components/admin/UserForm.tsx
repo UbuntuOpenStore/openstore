@@ -6,6 +6,7 @@ import SvgSpinner from "../icons/Spinner";
 import SvgCheck from "../icons/Check";
 import SvgClose from "../icons/Close";
 import { type UserData, UserSchema } from "@/lib/schema";
+import { apiUrl } from "@/lib/api-url";
 
 type UserFormProps = {
   user: UserData;
@@ -42,7 +43,7 @@ const UserForm = ({ user, onSuccess }: UserFormProps): JSX.Element => {
       setSuccess(false);
 
       try {
-        const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/users/${user._id}?apikey=${getClientApiKey()}`, {
+        const response = await fetch(apiUrl(`api/users/${user._id}?apikey=${getClientApiKey()}`), {
           method: "PUT",
           headers: {
             "Content-Type": "application/json",

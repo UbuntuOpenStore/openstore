@@ -6,6 +6,7 @@ import SvgCheck from "../icons/Check";
 import SvgClose from "../icons/Close";
 import { getClientApiKey, getRelativeLocaleUrl } from "../../lib/utils";
 import { AppManageSchema, PACKAGE_TYPES, PackageType, type AppManageData } from "@/lib/schema";
+import { apiUrl } from "@/lib/api-url";
 
 const PACKAGE_TYPE_LABELS: Record<PackageType, string> = {
   [PackageType.CLICK]: "Click",
@@ -46,7 +47,7 @@ const CreatePackageForm = ({
       };
 
       try {
-        const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/manage/?apikey=${getClientApiKey()}`, {
+        const response = await fetch(apiUrl(`api/v4/manage/?apikey=${getClientApiKey()}`), {
           method: "POST",
           body: JSON.stringify(requestBody),
           headers: {

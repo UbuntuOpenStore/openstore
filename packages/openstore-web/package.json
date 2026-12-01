@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "npm run pot-file && astro dev --host",
-    "start": "node ./dist/server/entry.mjs",
+    "start": "node --env-file-if-exists=.env ./dist/server/entry.mjs",
     "build": "npm run convert-po && astro check && npm run build:only",
     "build:only": "ASTRO_DATABASE_FILE=./astro.db astro build",
     "preview": "astro preview",

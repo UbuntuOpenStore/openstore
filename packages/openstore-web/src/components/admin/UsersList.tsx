@@ -5,6 +5,7 @@ import { type UserData } from "@/lib/schema";
 import { getClientApiKey } from "../../lib/utils";
 import SvgSpinner from "../icons/Spinner";
 import SvgCheck from "../icons/Check";
+import { apiUrl } from "@/lib/api-url";
 
 type UsersListProps = {
   users: UserData[];
@@ -23,7 +24,7 @@ const UsersList = ({ users, onEdit, onRoleChanged }: UsersListProps): JSX.Elemen
       setErrorMessages((prev) => ({ ...prev, [user._id]: "" }));
 
       try {
-        const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/users/${user._id}?apikey=${getClientApiKey()}`, {
+        const response = await fetch(apiUrl(`api/users/${user._id}?apikey=${getClientApiKey()}`), {
           method: "PUT",
           headers: {
             "Content-Type": "application/json",

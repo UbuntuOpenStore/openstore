@@ -6,6 +6,7 @@ import SvgSpinner from "../icons/Spinner";
 import SvgCheck from "../icons/Check";
 import SvgClose from "../icons/Close";
 import { type AdminDiscoverData, type AdminHighlightData, type AdminCategoryData } from "../../lib/schema";
+import { apiUrl } from "@/lib/api-url";
 
 type DiscoverFormProps = {
   discoverData: AdminDiscoverData;
@@ -35,7 +36,7 @@ const DiscoverForm = ({ discoverData, onSuccess }: DiscoverFormProps): JSX.Eleme
     setError("");
 
     try {
-      const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/admin/discover?apikey=${getClientApiKey()}`, {
+      const response = await fetch(apiUrl(`api/v4/admin/discover?apikey=${getClientApiKey()}`), {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",

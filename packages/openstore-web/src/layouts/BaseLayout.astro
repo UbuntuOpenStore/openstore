@@ -6,6 +6,7 @@ import Header from "../components/Header.astro";
 import "../styles/global.css";
 import { Head } from "astro-capo";
 import { generateSchema } from "@/lib/json-schema";
+import { siteUrl } from "@/lib/site";
 
 export type Props = {
   pageTitle: string;
@@ -19,7 +20,7 @@ export type Props = {
 
 const { pageTitle, title, description, image, imageAlt, noindex, schema } = Astro.props;
 
-const ogImage = new URL(image ?? "/images/logo.webp", import.meta.env.SITE).href;
+const ogImage = new URL(image ?? "/images/logo.webp", siteUrl()).href;
 const ogImageAlt = imageAlt || "OpenStore logo";
 ---
 
@@ -28,7 +29,11 @@ const ogImageAlt = imageAlt || "OpenStore logo";
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+    <!-- The browser API URL is served as a script, load before anything else, hence using the inline form. -->
+    <script is:inline src="/config.js" onerror="console.error('OpenStore config is missing: /config.js did not load')"></script>
+
     <SEO
+      canonical={new URL(Astro.url.pathname, siteUrl())}
       title={pageTitle}
       description={description}
       noindex={noindex ?? false}
@@ -55,12 +60,10 @@ const ogImageAlt = imageAlt || "OpenStore logo";
 
     {schema && <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />}
 
-    {
-      /*
+    {/*
       Disabling this for now as it seems to have issues with Firefox right now.
       <ClientRouter />
-    */
-    }
+    */}
   </Head>
 
   <body class="antialiased text-primary tracking-tight bg-white flex flex-col min-h-screen">
@@ -82,7 +85,7 @@ const ogImageAlt = imageAlt || "OpenStore logo";
             document.getElementById("navigation")?.classList.toggle("h-screen");
             document.querySelector("#navigation nav")?.classList.toggle("hidden");
           },
-          false
+          false,
         );
       };
     </script>

@@ -5,6 +5,7 @@ import { Alert, AlertDescription, AlertTitle } from "../ui/alert";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from "../ui/dialog";
 import SvgSpinner from "../icons/Spinner";
 import type { AppManageData } from "@/lib/schema";
+import { apiUrl } from "@/lib/api-url";
 
 type DeleteAppProps = {
   app: AppManageData;
@@ -44,7 +45,7 @@ const DeleteApp = ({ app, currentLocale, messages }: DeleteAppProps) => {
 
     try {
       const apiKey = getClientApiKey();
-      const url = `${import.meta.env.PUBLIC_API_URL}api/v4/manage/${app.id}?force=true&apikey=${apiKey}`;
+      const url = apiUrl(`api/v4/manage/${app.id}?force=true&apikey=${apiKey}`);
 
       const response = await fetch(url, {
         method: "DELETE",

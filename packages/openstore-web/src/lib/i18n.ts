@@ -1,6 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-import i18next from 'i18next';
-import { getRelativeLocaleUrlList } from "astro:i18n";
+import { createInstance, type TFunction } from 'i18next';
 
 // Only using the ones that have >75% translations
 import ar from '../locales/ar.json';
@@ -38,63 +37,64 @@ import { localeSlugToCode } from './utils';
 
 export const LOCALES = localesJson;
 
-export async function initializeI18N(locale = 'en-us') {
-  const code = localeSlugToCode(locale);
+/**
+ * A translator bound to one request's language.
+ */
+export type Translator = TFunction;
 
-  return i18next.init({
+export const RESOURCES = {
+  ar: { translation: ar },
+  be: { translation: be },
+  ca: { translation: ca },
+  cs: { translation: cs },
+  de: { translation: de },
+  el: { translation: el },
+  es: { translation: es },
+  fi: { translation: fi },
+  fr: { translation: fr },
+  gl: { translation: gl },
+  he: { translation: he },
+  hu: { translation: hu },
+  it: { translation: it },
+  lt: { translation: lt },
+  nb_NO: { translation: nb_NO },
+  nl: { translation: nl },
+  pl: { translation: pl },
+  pt: { translation: pt },
+  pt_BR: { translation: pt_BR },
+  pt_PT: { translation: pt_PT },
+  ru: { translation: ru },
+  sc: { translation: sc },
+  sk: { translation: sk },
+  sv: { translation: sv },
+  ta: { translation: ta },
+  tr: { translation: tr },
+  ug: { translation: ug },
+  zh_Hant: { translation: zh_Hant },
+  zh_Hans: { translation: zh_Hans },
+};
+
+/**
+ * Creates a translator for one request.
+ *
+ * The instance is not shared on purpose: `i18next.init()` sets the language
+ * asynchronously, so a shared instance would let a concurrent request
+ * overwrite the language of a request that is still rendering. The returned
+ * `t` is bound to its own instance.
+ */
+export async function initializeI18N(locale = 'en-us'): Promise<Translator> {
+  const code = localeSlugToCode(locale);
+  const i18next = createInstance();
+
+  await i18next.init({
     lng: code,
-    resources: {
-      ar: { translation: ar },
-      be: { translation: be },
-      ca: { translation: ca },
-      cs: { translation: cs },
-      de: { translation: de },
-      el: { translation: el },
-      es: { translation: es },
-      fi: { translation: fi },
-      fr: { translation: fr },
-      gl: { translation: gl },
-      he: { translation: he },
-      hu: { translation: hu },
-      it: { translation: it },
-      lt: { translation: lt },
-      nb_NO: { translation: nb_NO },
-      nl: { translation: nl },
-      pl: { translation: pl },
-      pt: { translation: pt },
-      pt_BR: { translation: pt_BR },
-      pt_PT: { translation: pt_PT },
-      ru: { translation: ru },
-      sc: { translation: sc },
-      sk: { translation: sk },
-      sv: { translation: sv },
-      ta: { translation: ta },
-      tr: { translation: tr },
-      ug: { translation: ug },
-      zh_Hant: { translation: zh_Hant },
-      zh_Hans: { translation: zh_Hans },
-    },
+    resources: RESOURCES,
 
     // Use the key as the fallback
     nsSeparator: false,
     keySeparator: false,
     fallbackLng: false,
   });
-}
 
-type LocalePathsOptions = {
-  cacheable?: boolean;
-};
-
-export function getStaticPathsForLocales({ cacheable = true }: LocalePathsOptions = {}) {
-  const paths = getRelativeLocaleUrlList();
-
-  return paths.map((url) => {
-    const locale = url.split("/")[1];
-
-    return {
-      params: { locale },
-      cacheKey: cacheable ? locale : undefined,
-    };
-  });
+  return i18next.t;
 }

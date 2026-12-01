@@ -1,12 +1,10 @@
 ---
 // SPDX-License-Identifier: AGPL-3.0-or-later
-import { initializeI18N } from "@/lib/i18n";
 import { getRelativeLocaleUrl } from "@/lib/utils";
-import { t } from "i18next";
 import LanguageSelect from "./LanguageSelect";
 import { config } from "@/lib/config";
 
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 ---
 
 <footer class="bg-primary text-white">

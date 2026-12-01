@@ -4,6 +4,7 @@ import SvgSpinner from "../icons/Spinner";
 import SvgClose from "../icons/Close";
 import { getClientApiKey } from "../../lib/utils";
 import { type NamespaceData } from "@/lib/schema";
+import { apiUrl } from "@/lib/api-url";
 
 type NamespaceListProps = {
   namespaces: NamespaceData[];
@@ -28,7 +29,7 @@ const NamespaceList = ({ namespaces = [], onEdit, onDeleted }: NamespaceListProp
       setError("");
 
       try {
-        const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/admin/namespaces/${id}?apikey=${getClientApiKey()}`, {
+        const response = await fetch(apiUrl(`api/v4/admin/namespaces/${id}?apikey=${getClientApiKey()}`), {
           method: "DELETE",
           headers: { "X-Source": "openstore-web-next" },
         });

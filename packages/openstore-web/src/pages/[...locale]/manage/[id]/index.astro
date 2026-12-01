@@ -4,8 +4,6 @@ import ManagePage from "@/components/manage/ManagePage";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { getUser } from "@/lib/user";
 import { getRelativeLocaleUrl } from "@/lib/utils";
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
 
 export const prerender = false;
 
@@ -25,7 +23,7 @@ if (!user) {
   return Astro.redirect(getRelativeLocaleUrl(Astro.currentLocale, "/login/"));
 }
 
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 ---
 
 <BaseLayout

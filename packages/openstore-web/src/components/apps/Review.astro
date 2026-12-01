@@ -7,10 +7,6 @@ import SvgNeutral from "@/components/icons/Neutral";
 import SvgHappy from "@/components/icons/Happy";
 import SvgThumbsDown from "@/components/icons/ThumbsDown";
 import SvgBuggy from "@/components/icons/Buggy";
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
-
-await initializeI18N(Astro.currentLocale);
 
 const ICON_MAP = {
   [RatingType.THUMBS_UP]: SvgThumbsUp,
@@ -30,6 +26,7 @@ export type Props = {
 };
 
 const { review, currentVersion } = Astro.props;
+const t = Astro.locals.t;
 const Icon = ICON_MAP[review.rating as RatingType];
 const isOlderVersion = currentVersion && review.version !== currentVersion;
 ---

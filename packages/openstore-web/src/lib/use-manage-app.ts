@@ -2,6 +2,7 @@
 import { useState, useEffect, useCallback } from "preact/hooks";
 import { type AppManageData, AppManageSchema } from "./schema";
 import { getClientApiKey } from "./utils";
+import { apiUrl } from "./api-url";
 
 export const useManageApp = (id: string): [AppManageData | undefined, boolean, number, () => void] => {
   const [app, setApp] = useState<AppManageData | undefined>();
@@ -12,7 +13,7 @@ export const useManageApp = (id: string): [AppManageData | undefined, boolean, n
     setLoading(true);
 
     const apikey = getClientApiKey();
-    fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/manage/${id}?apikey=${apikey}`, { headers: { 'X-Source': 'openstore-web-next' } }).then((res) => {
+    fetch(apiUrl(`api/v4/manage/${id}?apikey=${apikey}`), { headers: { 'X-Source': 'openstore-web-next' } }).then((res) => {
       setStatus(res.status);
       return res.status === 200 ? res.json() : undefined;
     }).then((data) => {

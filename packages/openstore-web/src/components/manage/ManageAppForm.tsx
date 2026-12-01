@@ -12,6 +12,7 @@ import DeleteApp from "./DeleteApp";
 import SvgExternalLink from "../icons/ExternalLink";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from "../ui/dialog";
 import { Alert, AlertDescription, AlertTitle } from "../ui/alert";
+import { apiUrl } from "@/lib/api-url";
 
 type ManageAppFormProps = {
   user: UserData;
@@ -174,7 +175,7 @@ const ManageAppForm = ({ user, app, maintainers, onSave, currentLocale, messages
         newFormData.append("nsfw", formData.get("nsfw") ? "on" : "off");
         newFormData.append("locked", formData.get("locked") ? "on" : "off");
 
-        const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/manage/${app.id}?apikey=${getClientApiKey()}`, {
+        const response = await fetch(apiUrl(`api/v4/manage/${app.id}?apikey=${getClientApiKey()}`), {
           method: "PUT",
           body: newFormData,
           headers: { "X-Source": "openstore-web-next" },

@@ -2,13 +2,12 @@
 import { type ClassValue, clsx } from 'clsx';
 import { twMerge } from 'tailwind-merge';
 import { getRelativeLocaleUrl as getRelativeLocaleUrlAstro } from "astro:i18n";
+export { categorySlug } from "./categories";
 import localesJson from '../locales.json';
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
-
-export { categorySlug } from "./categories";
 
 export function getClientApiKey() {
   const match = document.cookie.match(new RegExp('(^| )apikey=([^;]+)'));

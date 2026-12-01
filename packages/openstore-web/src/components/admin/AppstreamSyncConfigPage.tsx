@@ -5,6 +5,7 @@ import { getClientApiKey } from "../../lib/utils";
 import { Architecture } from "../../lib/schema";
 import SvgSpinner from "../icons/Spinner";
 import SvgClose from "../icons/Close";
+import { apiUrl } from "@/lib/api-url";
 
 type AppstreamSource = {
   url: string;
@@ -121,7 +122,7 @@ const AppstreamSyncConfigForm = ({ config }: AppstreamSyncConfigFormProps): JSX.
     setError("");
 
     try {
-      const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/admin/appstream-sync-config?apikey=${getClientApiKey()}`, {
+      const response = await fetch(apiUrl(`api/v4/admin/appstream-sync-config?apikey=${getClientApiKey()}`), {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
@@ -244,7 +245,7 @@ const AppstreamSyncConfigPage = ({}: AppstreamSyncConfigPageProps): JSX.Element 
     setError("");
 
     try {
-      const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/admin/appstream-sync-config?apikey=${getClientApiKey()}`, {
+      const response = await fetch(apiUrl(`api/v4/admin/appstream-sync-config?apikey=${getClientApiKey()}`), {
         headers: { "X-Source": "openstore-web-next" },
       });
 

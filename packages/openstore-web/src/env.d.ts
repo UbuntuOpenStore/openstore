@@ -2,10 +2,16 @@
 /// <reference path="../.astro/types.d.ts" />
 
 interface ImportMetaEnv {
-  readonly PUBLIC_API_URL: string;
-  readonly ALLOWED_PACKAGE_TYPES?: string;
+  readonly SITE?: string;
 }
 
 interface ImportMeta {
   readonly env: ImportMetaEnv;
+}
+
+declare namespace App {
+  interface Locals {
+    // The translator of the request, bound to its language.
+    t: import("./lib/i18n").Translator;
+  }
 }

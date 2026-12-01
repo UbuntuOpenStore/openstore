@@ -8,6 +8,7 @@ import UserForm from "./UserForm";
 import UsersList from "./UsersList";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "../ui/dialog";
 import { type UserData, UserListSchema } from "@/lib/schema";
+import { apiUrl } from "@/lib/api-url";
 
 type UsersPageProps = {};
 
@@ -23,7 +24,7 @@ const UsersPage = ({}: UsersPageProps): JSX.Element => {
     setError("");
 
     try {
-      const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/users?apikey=${getClientApiKey()}`, {
+      const response = await fetch(apiUrl(`api/users?apikey=${getClientApiKey()}`), {
         headers: { "X-Source": "openstore-web-next" },
       });
 

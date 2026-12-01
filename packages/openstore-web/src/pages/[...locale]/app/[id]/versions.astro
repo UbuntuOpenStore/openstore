@@ -6,11 +6,10 @@ import { AppSchema, Channel, type AppRevisionData } from "@/lib/schema";
 import { categorySlug, getRelativeLocaleUrl } from "@/lib/utils";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import SvgHome from "@/components/icons/Home";
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
 import { generateSchema } from "@/lib/json-schema";
+import { serverApiUrl } from "@/lib/api-url";
 
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 
 const CHANNEL_MAP = {
   [Channel.FOCAL as string]: "Stable",
@@ -18,7 +17,7 @@ const CHANNEL_MAP = {
 
 const { id } = Astro.params;
 
-const appResponse = await fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/apps/${id}`, {
+const appResponse = await fetch(serverApiUrl(`api/v4/apps/${id}`), {
   headers: { "X-Source": "openstore-web-next", "User-Agent": "open-store.io" },
 });
 if (appResponse.status === 404) {

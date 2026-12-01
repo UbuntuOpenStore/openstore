@@ -1,26 +1,20 @@
 ---
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
 import { generateSchema } from "@/lib/json-schema";
 import { PackageStatsSchema } from "@/lib/schema";
 import { APP_TYPE_OPTIONS } from "@/lib/constants";
 
-import { getStaticPathsForLocales } from "@/lib/i18n";
 import { config } from "@/lib/config";
+import { serverApiUrl } from "@/lib/api-url";
 
-export async function getStaticPaths() {
-  if (!config.clickSupportEnabled) {
-    return [];
-  }
-
-  return getStaticPathsForLocales({ cacheable: false });
+if (!config.clickSupportEnabled) {
+  return new Response(null, { status: 404 });
 }
 
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 
-const statsResponse = await fetch(`${import.meta.env.PUBLIC_API_URL}api/v4/stats`, {
+const statsResponse = await fetch(serverApiUrl("api/v4/stats"), {
   headers: { "X-Source": "openstore-web-next", "User-Agent": "open-store.io" },
 });
 const statsData = await statsResponse.json();
@@ -60,63 +54,57 @@ const formatAppType = (type: string) => {
   <section class="section space-y-6">
     <div>
       <h1 class="text-4xl mb-2">{t("OpenStore Statistics")}</h1>
-      <p class="text-xl text-muted-foreground">{t("Total Apps")}: {formatNumber(totalApps)}</p>
+      <p class="text-xl text-muted-foreground">
+        {t("Total Apps")}: {formatNumber(totalApps)}
+      </p>
     </div>
 
     <div class="grid gap-6 md:grid-cols-2">
       <div class="border rounded-lg p-4">
         <h2 class="text-2xl font-semibold mb-4">{t("Apps by Type")}</h2>
         <div class="space-y-2">
-          {
-            sortedTypes.map(([type, count]) => (
-              <div class="flex justify-between items-center py-1">
-                <span>{formatAppType(type)}</span>
-                <span class="font-mono text-muted-foreground">{formatNumber(count)}</span>
-              </div>
-            ))
-          }
+          {sortedTypes.map(([type, count]) => (
+            <div class="flex justify-between items-center py-1">
+              <span>{formatAppType(type)}</span>
+              <span class="font-mono text-muted-foreground">{formatNumber(count)}</span>
+            </div>
+          ))}
         </div>
       </div>
 
       <div class="border rounded-lg p-4">
         <h2 class="text-2xl font-semibold mb-4">{t("Apps by Architecture")}</h2>
         <div class="space-y-2">
-          {
-            sortedArchitectures.map(([arch, count]) => (
-              <div class="flex justify-between items-center py-1">
-                <span class="font-mono">{arch}</span>
-                <span class="font-mono text-muted-foreground">{formatNumber(count)}</span>
-              </div>
-            ))
-          }
+          {sortedArchitectures.map(([arch, count]) => (
+            <div class="flex justify-between items-center py-1">
+              <span class="font-mono">{arch}</span>
+              <span class="font-mono text-muted-foreground">{formatNumber(count)}</span>
+            </div>
+          ))}
         </div>
       </div>
 
       <div class="border rounded-lg p-4">
         <h2 class="text-2xl font-semibold mb-4">{t("Apps by Category")}</h2>
         <div class="space-y-2">
-          {
-            sortedCategories.map(([category, count]) => (
-              <div class="flex justify-between items-center py-1">
-                <span class="capitalize">{formatCategory(category)}</span>
-                <span class="font-mono text-muted-foreground">{formatNumber(count)}</span>
-              </div>
-            ))
-          }
+          {sortedCategories.map(([category, count]) => (
+            <div class="flex justify-between items-center py-1">
+              <span class="capitalize">{formatCategory(category)}</span>
+              <span class="font-mono text-muted-foreground">{formatNumber(count)}</span>
+            </div>
+          ))}
         </div>
       </div>
 
       <div class="border rounded-lg p-4">
         <h2 class="text-2xl font-semibold mb-4">{t("Apps by Framework")}</h2>
         <div class="space-y-2">
-          {
-            sortedFrameworks.map(([framework, count]) => (
-              <div class="flex justify-between items-center py-1">
-                <span class="font-mono text-sm">{formatFramework(framework)}</span>
-                <span class="font-mono text-muted-foreground">{formatNumber(count)}</span>
-              </div>
-            ))
-          }
+          {sortedFrameworks.map(([framework, count]) => (
+            <div class="flex justify-between items-center py-1">
+              <span class="font-mono text-sm">{formatFramework(framework)}</span>
+              <span class="font-mono text-muted-foreground">{formatNumber(count)}</span>
+            </div>
+          ))}
         </div>
       </div>
     </div>

@@ -8,6 +8,7 @@ import SvgGitlab from "../icons/Gitlab";
 import SvgUbuntuone from "../icons/Ubuntuone";
 import type { UserData } from "@/lib/schema";
 import { getClientApiKey } from "@/lib/utils";
+import { apiUrl } from "@/lib/api-url";
 
 type ProfileFormProps = {
   user: UserData;
@@ -78,7 +79,7 @@ const ProfileForm = ({ user, messages }: ProfileFormProps) => {
         }
 
         try {
-          const response = await fetch(`${import.meta.env.PUBLIC_API_URL}api/users/me?apikey=${getClientApiKey()}`, {
+          const response = await fetch(apiUrl(`api/users/me?apikey=${getClientApiKey()}`), {
             method: "PUT",
             body: formData,
             headers: { "X-Source": "openstore-web-next" },

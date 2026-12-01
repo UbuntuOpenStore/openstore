@@ -5,12 +5,11 @@ const ALL_TYPES: string[] = [AppType.APP, AppType.BOOKMARK, AppType.WEBAPP];
 
 type AppTypeBadgesProps = {
   types: AppData["types"];
-  packageType: AppData["package_type"];
   publishedDate?: string | null;
   messages: { new: string; app: string; bookmark: string; webapp: string };
 };
 
-const AppTypeBadges = ({ types, packageType, publishedDate, messages }: AppTypeBadgesProps) => {
+const AppTypeBadges = ({ types, publishedDate, messages }: AppTypeBadgesProps) => {
   let isNew = false;
 
   if (publishedDate) {

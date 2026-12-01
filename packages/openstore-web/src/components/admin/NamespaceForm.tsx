@@ -10,6 +10,7 @@ import {
   type NamespaceData,
   NamespaceSchema
 } from '@/lib/schema';
+import { apiUrl } from "@/lib/api-url";
 
 type NamespaceFormProps = {
   namespace?: NamespaceData;
@@ -49,7 +50,7 @@ const NamespaceForm = ({ namespace, existingOwners = [], onSuccess }: NamespaceF
     setIsSearching(true);
     try {
       const response = await fetch(
-        `${import.meta.env.PUBLIC_API_URL}api/users?q=${encodeURIComponent(query)}&apikey=${getClientApiKey()}`,
+        apiUrl(`api/users?q=${encodeURIComponent(query)}&apikey=${getClientApiKey()}`),
         {
           headers: { 'X-Source': 'openstore-web-next' }
         }
@@ -105,8 +106,8 @@ const NamespaceForm = ({ namespace, existingOwners = [], onSuccess }: NamespaceF
 
       try {
         const url = isEditing
-          ? `${import.meta.env.PUBLIC_API_URL}api/v4/admin/namespaces/${namespace.id}?apikey=${getClientApiKey()}`
-          : `${import.meta.env.PUBLIC_API_URL}api/v4/admin/namespaces?apikey=${getClientApiKey()}`;
+          ? apiUrl(`api/v4/admin/namespaces/${namespace.id}?apikey=${getClientApiKey()}`)
+          : apiUrl(`api/v4/admin/namespaces?apikey=${getClientApiKey()}`);
 
         const response = await fetch(url, {
           method: isEditing ? 'PUT' : 'POST',

@@ -2,20 +2,12 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import CopyToClipboard from "@/components/CopyToClipboard";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { initializeI18N } from "@/lib/i18n";
 import { getRelativeLocaleUrl } from "@/lib/utils";
 import { config } from "@/lib/config";
-import { t } from "i18next";
 import { generateSchema } from "@/lib/json-schema";
 import SvgExternalLink from "@/components/icons/ExternalLink";
 
-import { getStaticPathsForLocales } from "@/lib/i18n";
-
-export async function getStaticPaths() {
-  return getStaticPathsForLocales();
-}
-
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 ---
 
 <BaseLayout

@@ -5,6 +5,7 @@ import AppList from "@/components/apps/AppList";
 import { Architecture, DEFAULT_CHANNEL, DiscoverSchema, type DiscoverData } from "@/lib/schema";
 import { categorySlug, getRelativeLocaleUrl, localeSlugToCode } from "@/lib/utils";
 import Loading from "./Loading";
+import { apiUrl } from "@/lib/api-url";
 
 type Props = {
   currentLocale: string | undefined;
@@ -24,7 +25,7 @@ const Discover = ({ currentLocale, messages }: Props) => {
   useEffect(() => {
     const lang = localeSlugToCode(currentLocale);
 
-    fetch(`${import.meta.env.PUBLIC_API_URL}api/v5/discover?channel=${DEFAULT_CHANNEL}&lang=${lang}&architecture=${Architecture.ARM64}`, {
+    fetch(apiUrl(`api/v5/discover?channel=${DEFAULT_CHANNEL}&lang=${lang}&architecture=${Architecture.ARM64}`), {
       headers: { "X-Source": "openstore-web-next" },
     })
       .then((response) => response.json())

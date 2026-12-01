@@ -19,6 +19,7 @@ import Ratings from "../apps/Ratings";
 import SvgGrid from "../icons/Grid";
 import SvgList from "../icons/List";
 import { getRelativeLocaleUrl } from "@/lib/utils";
+import { apiUrl } from "@/lib/api-url";
 
 const PAGE_SIZE = 32;
 const DEFAULT_SORT = "name";
@@ -107,7 +108,7 @@ const ManageList = ({ apikey, isAdmin, userId, currentLocale, clickSupportEnable
     setLoading(true);
 
     const skip = page * PAGE_SIZE;
-    const url = new URL(`${import.meta.env.PUBLIC_API_URL}api/v4/manage`);
+    const url = new URL(apiUrl(`api/v4/manage`));
     url.searchParams.append("apikey", apikey);
     url.searchParams.append("limit", PAGE_SIZE.toString());
     url.searchParams.append("skip", skip.toString());

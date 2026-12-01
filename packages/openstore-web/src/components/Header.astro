@@ -5,10 +5,8 @@ import { config } from "@/lib/config";
 import SvgNavigationMenu from "./icons/NavigationMenu";
 import SearchBar from "./SearchBar";
 import LoginLogout from "./LoginLogout.astro";
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
 
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 
 const isSearchPage = Astro.url.pathname.includes("/apps/");
 ---
@@ -44,19 +42,25 @@ const isSearchPage = Astro.url.pathname.includes("/apps/");
 
         {config.clickSupportEnabled && (
           <li>
-            <a class="header-link" href={getRelativeLocaleUrl(Astro.currentLocale, "/submit/")} data-astro-prefetch="tap">{t("Submit")}</a>
+            <a class="header-link" href={getRelativeLocaleUrl(Astro.currentLocale, "/submit/")} data-astro-prefetch="tap">
+              {t("Submit")}
+            </a>
           </li>
         )}
         <li>
-          <a class="header-link" href={getRelativeLocaleUrl(Astro.currentLocale, "/apps/")} data-astro-prefetch="tap">{t("Browse")}</a>
+          <a class="header-link" href={getRelativeLocaleUrl(Astro.currentLocale, "/apps/")} data-astro-prefetch="tap">
+            {t("Browse")}
+          </a>
         </li>
         <li class="md:hidden">
-          <a class="header-link" href={getRelativeLocaleUrl(Astro.currentLocale, "/apps/categories/")} data-astro-prefetch="tap"
-            >{t("Categories")}</a
-          >
+          <a class="header-link" href={getRelativeLocaleUrl(Astro.currentLocale, "/apps/categories/")} data-astro-prefetch="tap">
+            {t("Categories")}
+          </a>
         </li>
         <li>
-          <a class="header-link" href={getRelativeLocaleUrl(Astro.currentLocale, "/about/")} data-astro-prefetch="tap">{t("About")}</a>
+          <a class="header-link" href={getRelativeLocaleUrl(Astro.currentLocale, "/about/")} data-astro-prefetch="tap">
+            {t("About")}
+          </a>
         </li>
 
         <LoginLogout server:defer />

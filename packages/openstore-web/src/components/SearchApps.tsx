@@ -18,6 +18,7 @@ import {
 import { Button } from "./ui/button";
 import { localeSlugToCode } from "@/lib/utils";
 import SearchBar from "./SearchBar";
+import { apiUrl } from "@/lib/api-url";
 
 const PAGE_SIZE = 32;
 const DEFAULT_SORT = "-published_date";
@@ -112,7 +113,7 @@ const SearchApps = ({ category, categoryName, messages, currentLocale, clickSupp
     setLoading(true);
 
     const skip = page * PAGE_SIZE;
-    const url = new URL(`${import.meta.env.PUBLIC_API_URL}api/v4/apps?lang=${localeSlugToCode(currentLocale)}`);
+    const url = new URL(apiUrl(`api/v4/apps?lang=${localeSlugToCode(currentLocale)}`));
     url.searchParams.append("limit", PAGE_SIZE.toString());
     url.searchParams.append("skip", skip.toString());
     url.searchParams.append("sort", query.sort);

@@ -3,8 +3,6 @@
 import BadgePage from "@/components/manage/BadgePage";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { getRelativeLocaleUrl } from "@/lib/utils";
-import { initializeI18N } from "@/lib/i18n";
-import { t } from "i18next";
 
 export const prerender = false;
 
@@ -18,7 +16,7 @@ if (!apikey) {
   return Astro.redirect(getRelativeLocaleUrl(Astro.currentLocale, "/login/"));
 }
 
-await initializeI18N(Astro.currentLocale);
+const t = Astro.locals.t;
 ---
 
 <BaseLayout
