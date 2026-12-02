@@ -283,6 +283,28 @@ export class PackageSearch implements PackageSearchInterface {
     }
   }
 
+  async hasIndex(): Promise<boolean> {
+    try {
+      await this.client.getIndex(this.indexName);
+      return true;
+    } catch (error) {
+      if ((error as { cause?: { code?: string } }).cause?.code === 'index_not_found') {
+        return false;
+      }
+
+      throw error;
+    }
+  }
+
+  async ensureIndex(): Promise<boolean> {
+    if (await this.hasIndex()) {
+      return false;
+    }
+
+    await this.createIndex();
+    return true;
+  }
+
   async createIndex(): Promise<any> {
     await this.client.createIndex(this.indexName, { primaryKey: 'id' });
 

@@ -1,0 +1,146 @@
+# Production stack for OpenStore. Copy .env.example to .env and set SITE, URL, SESSION_SECRET and MEILISEARCH_API_KEY.
+
+services:
+  mongo:
+    restart: unless-stopped
+    image: mongo:6
+    volumes:
+      - mongo:/data/db
+    healthcheck:
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+
+  meilisearch:
+    restart: unless-stopped
+    image: getmeili/meilisearch:v1.21
+    environment:
+      MEILI_MASTER_KEY: ${MEILISEARCH_API_KEY:?Set MEILISEARCH_API_KEY in .env}
+      MEILI_NO_ANALYTICS: "true"
+      MEILI_ENV: production
+    volumes:
+      - meilisearch:/meili_data
+    healthcheck:
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:7700/health"]
+
+  api:
+    restart: unless-stopped
+    image: ${OPENSTORE_REGISTRY:-docker.io/openstoreio}/openstore-api:${OPENSTORE_API_VERSION:-latest}
+    # bubblewrap needs namespaces and mounts that Docker blocks by default
+    security_opt:
+      - seccomp=unconfined
+      - apparmor=unconfined
+      - systempaths=unconfined
+    environment:
+      NODE_ENV: production
+      MONGODB_URI: mongodb://mongo:27017
+      MEILISEARCH_URI: http://meilisearch:7700/
+    env_file:
+      - .env
+    volumes:
+      - ${OPENSTORE_CLICKS:-clicks}:/data/clicks
+      - ${OPENSTORE_ICONS:-icons}:/data/icons
+      - ${OPENSTORE_SCREENSHOTS:-screenshots}:/data/screenshots
+      - ${OPENSTORE_AVATARS:-avatars}:/data/avatars
+      - ${OPENSTORE_BANNERS:-banners}:/data/banners
+      - cache:/data/cache
+    depends_on:
+      mongo:
+        condition: service_healthy
+      meilisearch:
+        condition: service_healthy
+    healthcheck:
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:6543/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      start_period: 30s
+
+  web:
+    restart: unless-stopped
+    image: ${OPENSTORE_REGISTRY:-docker.io/openstoreio}/openstore-web:${OPENSTORE_WEB_VERSION:-latest}
+    environment:
+      API_URL: http://api:6543/
+      PUBLIC_API_URL: ${PUBLIC_API_URL:-$SITE}
+    env_file:
+      - .env
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4321/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      start_period: 30s
+
+  proxy:
+    restart: unless-stopped
+    image: lscr.io/linuxserver/swag:latest
+    ports:
+      - 80:80
+      - 443:443
+    environment:
+      URL: ${URL:?Set URL in .env}
+      VALIDATION: http
+      EMAIL: ${LETSENCRYPT_EMAIL:-}
+      ONLY_SUBDOMAINS: "false"
+      EXTRA_DOMAINS: ${BADGE_DOMAIN:-},${REDIRECT_DOMAINS:-}
+      TZ: ${TZ:-UTC}
+      DISABLE_F2B: "true"
+    volumes:
+      - swag:/config
+      - ${OPENSTORE_ICONS:-icons}:/srv/data/openstore-icons:ro
+      - ${OPENSTORE_SCREENSHOTS:-screenshots}:/srv/data/openstore-screenshots:ro
+      - ${OPENSTORE_AVATARS:-avatars}:/srv/data/openstore-avatars:ro
+      - ${OPENSTORE_BANNERS:-banners}:/srv/data/openstore-banners:ro
+    configs:
+      - source: openstore-site
+        target: /config/nginx/site-confs/default.conf
+      - source: openstore-main-name
+        target: /config/nginx/openstore-main-name.conf
+      - source: openstore-badge-name
+        target: /config/nginx/openstore-badge-name.conf
+      - source: openstore-redirect
+        target: /config/nginx/openstore-redirect.conf
+    depends_on:
+      api:
+        condition: service_healthy
+      web:
+        condition: service_healthy
+    healthcheck:
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/healthz"]
+      start_period: 120s
+
+configs:
+  openstore-site:
+    file: ./openstore.conf
+  # nginx cannot read environment variables, so compose renders the hostnames.
+  openstore-main-name:
+    content: |
+      server_name ${URL:?Set URL in .env};
+  openstore-badge-name:
+    content: |
+      server_name ${BADGE_DOMAIN:-badge.invalid};
+  openstore-redirect:
+    content: |
+      server_name ${REDIRECT_DOMAINS:-redirect.invalid};
+      return 301 https://${URL:?Set URL in .env}$$request_uri;
+
+volumes:
+  mongo:
+  meilisearch:
+  clicks:
+  icons:
+  screenshots:
+  avatars:
+  banners:
+  cache:
+  swag:

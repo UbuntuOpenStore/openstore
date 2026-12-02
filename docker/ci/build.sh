@@ -1,3 +1,3 @@
 #!/bin/bash
 
-docker build . -t bhdouglass/openstore-ci
+docker build . -t openstoreio/openstore-ci

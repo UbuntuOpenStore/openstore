@@ -20,3 +20,7 @@ Add the appropriate SPDX header to the top of any new source file:
 - Translation (.po/.pot): `# SPDX-License-Identifier: GPL-3.0-or-later`
 
 For `.css` files use block comments: `/* SPDX-License-Identifier: AGPL-3.0-or-later */`
+
+## Changesets
+
+If your change affects behavior under `packages/`, add a changeset: run `npm run changeset`, choose the affected packages and the kind of bump, and describe the change for users. Commit the generated file in `.changeset/`.

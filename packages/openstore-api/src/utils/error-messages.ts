@@ -4,6 +4,7 @@ export const DOWNLOAD_NOT_FOUND_FOR_CHANNEL = 'Download not available for this c
 export const INVALID_CHANNEL = 'The provided channel is not valid';
 export const INVALID_ARCH = 'The provided architecture is not valid';
 export const MISSING_CHANNEL_ARCH = 'Channel must be specified when architecture is present';
+export const DATABASE_NOT_READY = 'The database is not ready';
 
 export const NEEDS_MANUAL_REVIEW = 'This app needs to be reviewed manually';
 export const CLICK_REVIEW_ERROR = 'The uploaded click did not pass automated review. Please fix the issues and upload again.';

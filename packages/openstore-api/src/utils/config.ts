@@ -97,6 +97,16 @@ if (process.env.NODE_ENV === 'testing') {
   };
 }
 
+if (process.env.NODE_ENV === 'production') {
+  if (!configuration.server.session_secret || configuration.server.session_secret === 'openstore') {
+    throw new Error('SESSION_SECRET must be set to a unique value in production');
+  }
+
+  if (configuration.meilisearch.apiKey === 'masterKey') {
+    throw new Error('MEILISEARCH_API_KEY is the default "masterKey", set a unique value');
+  }
+}
+
 export const config = configuration;
 
 export function filterAllowedPackageTypes(packageTypes: PackageType[]): PackageType[] {

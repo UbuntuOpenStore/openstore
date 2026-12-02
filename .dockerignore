@@ -1,0 +1,12 @@
+.git
+.worktrees
+.data
+# Local backup dumps, not part of the repo.
+scripts
+docs
+.npm
+**/node_modules
+**/dist
+packages/openstore-web/.env
+packages/openstore-api/.env
+packages/openstore-web/astro.db

@@ -6,11 +6,13 @@ import cookieParser from 'cookie-parser';
 import session from 'cookie-session';
 import express, { type Request, type Response, type NextFunction } from 'express';
 import methodOverride from 'method-override';
+import mongoose from 'mongoose';
 import multer from 'multer';
 import passport from 'passport';
 
 import { UserError } from '../exceptions';
 import { logger, config, success, error } from '../utils';
+import { DATABASE_NOT_READY } from '../utils/error-messages';
 import admin from './admin';
 import apps from './apps';
 import auth from './auth';
@@ -35,6 +37,16 @@ export function setup() {
 
   const app = express();
   app.disable('x-powered-by');
+
+  // Registered before the production host redirect: the container healthcheck calls it with Host 127.0.0.1.
+  app.get('/api/health', (req: Request, res: Response) => {
+    if (mongoose.connection.readyState !== 1) {
+      error(res, DATABASE_NOT_READY, 503);
+      return;
+    }
+
+    success(res, { id: cluster.worker ? cluster.worker.id : null });
+  });
 
   app.use((req: Request, res: Response, next: NextFunction) => {
     // Setup cors
@@ -107,10 +119,6 @@ export function setup() {
   app.use('/api/v5/discover', discoverV5);
 
   app.use(express.static(config.server.static_root));
-
-  app.get('/api/health', (req: Request, res: Response) => {
-    success(res, { id: cluster.worker ? cluster.worker.id : null });
-  });
 
   // TODO move redirects to nginx
   app.get('/telegram', (req: Request, res: Response) => {
