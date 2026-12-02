@@ -1,6 +1,7 @@
 {
   "name": "openstore-api",
   "version": "1.0.0",
+  "private": true,
   "description": "",
   "license": "AGPL-3.0-or-later",
   "author": "Brian Douglass",
@@ -40,6 +41,7 @@
     "mongoose": "^9.0.0",
     "multer": "^1.4.5-lts.1",
     "node-gettext": "^3.0.0",
+    "openstore-dpkg": "^1.0.0",
     "oxlint-tsgolint": "^0.23.0",
     "passport": "^0.4.1",
     "passport-github2": "^0.1.12",

@@ -4,6 +4,7 @@ stages:
   - check
   - test
   - build
+  - release
   - deploy
 
 # Ref: https://docs.gitlab.com/ee/ci/caching/#cache-nodejs-dependencies
@@ -71,6 +72,40 @@ click-parser-test:
   script:
     - npm run build -w click-parser
     - npm run test -w click-parser
+
+changeset-check:
+  stage: check
+  allow_failure: true
+  before_script: []
+  variables:
+    GIT_DEPTH: 0
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event" && $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME !~ /^changeset-release\//
+  script:
+    - |
+      changed="$(git diff --name-only "$CI_MERGE_REQUEST_DIFF_BASE_SHA" "$CI_COMMIT_SHA")"
+      if ! echo "$changed" | grep -q '^packages/'; then
+        echo "No package changes; no changeset needed."
+        exit 0
+      fi
+      if echo "$changed" | grep -q '^\.changeset/.*\.md$'; then
+        echo "Changeset found."
+        exit 0
+      fi
+      echo "This merge request changes packages/ but has no changeset."
+      echo "Run 'npm run changeset', commit the generated file."
+      exit 1
+
+changesets:
+  stage: release
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  variables:
+    INPUT_VERSION_SCRIPT: npm run version-packages
+    INPUT_PUSH_GIT_TAGS: "true"
+    INPUT_REMOVE_SOURCE_BRANCH: "true"
+  script:
+    - ./node_modules/.bin/changesets-gitlab
 
 deploy:
   stage: deploy

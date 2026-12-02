@@ -1,23 +1,26 @@
 {
   "name": "openstore",
   "version": "0.0.1",
+  "private": true,
   "repository": {
     "type": "git",
     "url": "https://gitlab.com/theopenstore/openstore.git"
   },
   "author": "Brian Douglass",
   "license": "GPL-3.0",
-  "workspaces": {
-    "packages": [
-      "packages/*"
-    ]
-  },
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
     "prepare": "lefthook install",
     "test": "npm run test -w openstore-api",
-    "clean": "rm -rf packages/*/dist"
+    "clean": "rm -rf packages/*/dist",
+    "changeset": "changeset",
+    "version-packages": "changeset version && npm install --package-lock-only --no-audit --no-fund"
   },
   "devDependencies": {
+    "@changesets/cli": "^3.0.3",
+    "changesets-gitlab": "^0.17.2",
     "lefthook": "^2.1.8",
     "oxfmt": "^0.51.0",
     "typescript": "^6.0.2"

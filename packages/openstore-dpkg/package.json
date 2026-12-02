@@ -1,6 +1,7 @@
 {
   "name": "openstore-dpkg",
   "version": "1.0.0",
+  "private": true,
   "description": "Native Node.js binding to dpkg version comparison using official dpkg code",
   "main": "index.js",
   "types": "index.d.ts",

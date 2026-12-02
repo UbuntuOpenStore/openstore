@@ -2,6 +2,7 @@
   "name": "openstore-web",
   "type": "module",
   "version": "0.0.1",
+  "private": true,
   "scripts": {
     "dev": "npm run pot-file && astro dev --host",
     "start": "node --env-file-if-exists=.env ./dist/server/entry.mjs",
