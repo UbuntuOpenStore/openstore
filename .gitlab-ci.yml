@@ -133,15 +133,33 @@ image-web:
   script:
     - sh docker/build-image.sh web "$VERSION"
 
+#deploy:
+#  stage: deploy
+#  before_script: []
+#  rules:
+#    - if: $CI_COMMIT_TAG =~ /^openstore-(api|web)@/
+#  script:
+#    - eval $(ssh-agent -s)
+#    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add - > /dev/null
+#    - mkdir -p ~/.ssh && echo "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+#    - service="$(echo "$CI_COMMIT_TAG" | sed -E 's/^openstore-([a-z]+)@.*/\1/')"
+#    - version="${CI_COMMIT_TAG#*@}"
+#    - sh deploy/deploy.sh "$service" "$version"
+
 deploy:
   stage: deploy
-  before_script: []
   rules:
-    - if: $CI_COMMIT_TAG =~ /^openstore-(api|web)@/
+    - if: $CI_COMMIT_BRANCH == "master"
   script:
     - eval $(ssh-agent -s)
     - echo "$SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add - > /dev/null
-    - mkdir -p ~/.ssh && echo "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
-    - service="$(echo "$CI_COMMIT_TAG" | sed -E 's/^openstore-([a-z]+)@.*/\1/')"
-    - version="${CI_COMMIT_TAG#*@}"
-    - sh deploy/deploy.sh "$service" "$version"
+    - echo "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+    - VERSION=$(date +"%Y-%m-%d_%H-%M-%S")
+    - echo $VERSION
+    - npm run build -w click-parser
+    - npm run build -w openstore-api
+    - npm run build -w openstore-web
+    - npm run build -w openstore-dpkg
+    - tar -czf ../openstore_$VERSION.tar.gz --exclude .npm --exclude docker --exclude .git .
+    - scp ../openstore_$VERSION.tar.gz brian@ssh.open-store.io:/srv/openstore-next/
+    - ssh brian@ssh.open-store.io "/srv/openstore/post-deploy.sh $VERSION"
