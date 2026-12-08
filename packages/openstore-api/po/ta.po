@@ -168,8 +168,7 @@ msgstr "கருவிகள்"
 
 # Discovery section category tagline for "Tools"
 msgid "Even the simplest tools can empower people to do great things"
-msgstr ""
-"எளிமையான கருவிகள் கூட பெரிய காரியங்களைச் செய்ய மக்களுக்கு அதிகாரம் அளிக்கும்"
+msgstr "எளிமையான கருவிகள் கூட பெரிய காரியங்களைச் செய்ய மக்களுக்கு அதிகாரம் அளிக்கும்"
 
 # Discovery section category name
 msgid "Toolbox"
@@ -214,7 +213,8 @@ msgstr "விளையாட்டு உதவியாளர்கள்"
 # Discovery section category tagline for "Game Helpers"
 msgid "No matter what the game, everyone can agree, games are fun."
 msgstr ""
-"என்ன விளையாட்டு இருந்தாலும், எல்லோரும் ஒப்புக் கொள்ளலாம், விளையாட்டுகள் வேடிக்கையாக இருக்கின்றன."
+"என்ன விளையாட்டு இருந்தாலும், எல்லோரும் ஒப்புக் கொள்ளலாம், விளையாட்டுகள் வேடிக்கையாக "
+"இருக்கின்றன."
 
 # Discovery section category name
 msgid "News"
@@ -263,3 +263,44 @@ msgstr "முக்கிய பயன்பாடுகள்"
 # Discovery section category tagline for "Core Apps"
 msgid "There is an app for that"
 msgstr "அதற்கான பயன்பாடு உள்ளது"
+
+# Discovery section category name
+msgid "Hit the Arcade"
+msgstr ""
+
+# Discovery section category tagline for "Hit the Arcade"
+msgid "Insert quarters. Press start. Nostalgia included."
+msgstr ""
+
+# Discovery section category name
+msgid "Ear Candy"
+msgstr ""
+
+# Discovery section category tagline for "Ear Candy"
+msgid "Press play. Zone out. Repeat."
+msgstr ""
+
+# Discovery section category name
+msgid "Lost & Found"
+msgstr ""
+
+# Discovery section category tagline for "Lost & Found"
+msgid "Find your bearings. Then find your way home."
+msgstr ""
+
+# Discovery section category name
+msgid "Study Hall"
+msgstr ""
+
+# Discovery section category tagline for "Study Hall"
+msgid "A little learning goes a long way."
+msgstr ""
+
+#, fuzzy
+#| msgid "Health & Fitness"
+msgid "Healthy Living"
+msgstr "உடல்நலம் மற்றும் உடற்பயிற்சி"
+
+# Discovery section category tagline for "Healthy Living"
+msgid "Better health, better life."
+msgstr ""

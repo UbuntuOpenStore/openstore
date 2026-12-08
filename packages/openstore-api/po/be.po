@@ -261,3 +261,44 @@ msgstr ""
 # Discovery section category tagline for "Core Apps"
 msgid "There is an app for that"
 msgstr ""
+
+# Discovery section category name
+msgid "Hit the Arcade"
+msgstr ""
+
+# Discovery section category tagline for "Hit the Arcade"
+msgid "Insert quarters. Press start. Nostalgia included."
+msgstr ""
+
+# Discovery section category name
+msgid "Ear Candy"
+msgstr ""
+
+# Discovery section category tagline for "Ear Candy"
+msgid "Press play. Zone out. Repeat."
+msgstr ""
+
+# Discovery section category name
+msgid "Lost & Found"
+msgstr ""
+
+# Discovery section category tagline for "Lost & Found"
+msgid "Find your bearings. Then find your way home."
+msgstr ""
+
+# Discovery section category name
+msgid "Study Hall"
+msgstr ""
+
+# Discovery section category tagline for "Study Hall"
+msgid "A little learning goes a long way."
+msgstr ""
+
+#, fuzzy
+#| msgid "Health & Fitness"
+msgid "Healthy Living"
+msgstr "Здароўе і спорт"
+
+# Discovery section category tagline for "Healthy Living"
+msgid "Better health, better life."
+msgstr ""
