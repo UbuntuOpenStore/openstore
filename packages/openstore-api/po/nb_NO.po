@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2017-06-20 01:45:+0000\n"
-"PO-Revision-Date: 2026-12-08 09:51+0000\n"
+"PO-Revision-Date: 2026-12-08 19:53+0000\n"
 "Last-Translator: Ida Brenna <ida_@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/open-"
 "store-io/openstore-api/nb/>\n"
@@ -249,41 +249,39 @@ msgstr "Det finnes det en app for"
 
 # Discovery section category name
 msgid "Hit the Arcade"
-msgstr ""
+msgstr "Kom deg på spillehallen"
 
 # Discovery section category tagline for "Hit the Arcade"
 msgid "Insert quarters. Press start. Nostalgia included."
-msgstr ""
+msgstr "Legg på noen mynter. Trykk start. Nostalgi inkludert."
 
 # Discovery section category name
 msgid "Ear Candy"
-msgstr ""
+msgstr "Øregodt"
 
 # Discovery section category tagline for "Ear Candy"
 msgid "Press play. Zone out. Repeat."
-msgstr ""
+msgstr "Trykk på avspill. Drøm deg bort. Gjenta."
 
 # Discovery section category name
 msgid "Lost & Found"
-msgstr ""
+msgstr "Hittegodsen"
 
 # Discovery section category tagline for "Lost & Found"
 msgid "Find your bearings. Then find your way home."
-msgstr ""
+msgstr "Finn ut hvor du er. Og så veien hjem."
 
 # Discovery section category name
 msgid "Study Hall"
-msgstr ""
+msgstr "Egenstudier"
 
 # Discovery section category tagline for "Study Hall"
 msgid "A little learning goes a long way."
-msgstr ""
+msgstr "Litt pugging kan hjelpe mye."
 
-#, fuzzy
-#| msgid "Health & Fitness"
 msgid "Healthy Living"
-msgstr "Helse & velvære"
+msgstr "Sunn livsstil"
 
 # Discovery section category tagline for "Healthy Living"
 msgid "Better health, better life."
-msgstr ""
+msgstr "Bedre helse, bedre liv."
