@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2017-06-20 01:45:+0000\n"
-"PO-Revision-Date: 2026-11-21 16:08+0000\n"
+"PO-Revision-Date: 2026-12-09 15:34+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-api/et/>\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 msgid "Accessibility"
 msgstr "Hõlpsus"
@@ -258,41 +258,39 @@ msgstr "Iga ülesande jaoks on olemas mõni rakendus"
 
 # Discovery section category name
 msgid "Hit the Arcade"
-msgstr ""
+msgstr "Tee viib mängusaali"
 
 # Discovery section category tagline for "Hit the Arcade"
 msgid "Insert quarters. Press start. Nostalgia included."
-msgstr ""
+msgstr "Pane mündid sisse, lülita tööle ja kõik varasem tuleb meelde."
 
 # Discovery section category name
 msgid "Ear Candy"
-msgstr ""
+msgstr "Hellitab kõrva"
 
 # Discovery section category tagline for "Ear Candy"
 msgid "Press play. Zone out. Repeat."
-msgstr ""
+msgstr "Pane mängima, säti olemine mõnusaks, korda."
 
 # Discovery section category name
 msgid "Lost & Found"
-msgstr ""
+msgstr "Kadunud ja leitud"
 
 # Discovery section category tagline for "Lost & Found"
 msgid "Find your bearings. Then find your way home."
-msgstr ""
+msgstr "Leia õige suund. Ja siis viib tee koju."
 
 # Discovery section category name
 msgid "Study Hall"
-msgstr ""
+msgstr "Õppimise aeg"
 
 # Discovery section category tagline for "Study Hall"
 msgid "A little learning goes a long way."
-msgstr ""
+msgstr "Iialgi pole liiga hilja natuke juurde õppida."
 
-#, fuzzy
-#| msgid "Health & Fitness"
 msgid "Healthy Living"
-msgstr "Tervis ja vormisolek"
+msgstr "Tervislik elu"
 
 # Discovery section category tagline for "Healthy Living"
 msgid "Better health, better life."
-msgstr ""
+msgstr "Parem tervis, mõnusam elu."
