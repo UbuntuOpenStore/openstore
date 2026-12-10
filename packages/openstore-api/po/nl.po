@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2017-06-20 01:45:+0000\n"
-"PO-Revision-Date: 2026-11-21 09:51+0000\n"
+"PO-Revision-Date: 2026-12-11 22:51+0000\n"
 "Last-Translator: Heimen Stoffels <vistaus@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-api/nl/>\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Accessibility"
 msgstr "Toegankelijkheid"
@@ -90,7 +90,7 @@ msgstr "Nieuwe en onlangs bijgewerkte apps"
 
 # Discovery section category tagline for "New and Updated Apps"
 msgid "Exciting new apps & updates"
-msgstr "Spannende nieuwe apps en updates"
+msgstr "Spannende nieuwe apps en updates."
 
 # Discovery section category name
 msgid "New Apps"
@@ -106,7 +106,7 @@ msgstr "Onlangs bijgewerkte apps"
 
 # Discovery section category tagline for "Most Loved"
 msgid "Apps with recent updates"
-msgstr "Apps die onlangs updates hebben gekregen"
+msgstr "Apps die onlangs updates hebben gekregen."
 
 msgid "Health & Wellness"
 msgstr "Gezondheid en welzijn"
@@ -121,7 +121,7 @@ msgstr "Platform-onafhankelijke apps"
 
 # Discovery section category tagline for "Cross Platform Apps"
 msgid "Find these apps anywhere"
-msgstr "Deze apps kom je óveral tegen"
+msgstr "Deze apps kom je óveral tegen."
 
 # Discovery section category name
 msgid "Essential Apps"
@@ -129,14 +129,14 @@ msgstr "Essentiële apps"
 
 # Discovery section category tagline for "Essential Apps"
 msgid "Check these out first"
-msgstr "Kijk eerst eens naar déze apps"
+msgstr "Kijk eerst eens naar déze apps!"
 
 msgid "Dev Tools & Reference"
 msgstr "Programmeren en opzoeken"
 
 # Discovery section category tagline for "Dev Tools & Reference"
 msgid "Talk is cheap. Show me the code."
-msgstr "Praatjes vullen geen gaatjes - laat me de code zien."
+msgstr "Praatjes vullen geen gaatjes — toon me de code."
 
 # Discovery section category name
 msgid "Most Loved"
@@ -168,7 +168,7 @@ msgstr "Het gaat niet om de apps, maar om hoe je ze gebruikt."
 
 # Discovery section category tagline for "Games"
 msgid "We are all our own worst enemy. But also, our best teacher."
-msgstr "We zijn onze ergste nachtmerrie, maar ook onze beste droom."
+msgstr "We zijn zelf onze ergste nachtmerrie, maar ook onze beste droom."
 
 msgid "Fun Games"
 msgstr "Leuke spellen"
@@ -190,7 +190,7 @@ msgstr "Geweldige spellen"
 
 # Discovery section category tagline for "Awesome Games"
 msgid "It's dangerous to go alone, take this!"
-msgstr "Ga niet op pad zonder een spel aan je zijde!"
+msgstr "Ga niet op pad zonder een spel mee te nemen!"
 
 # Discovery section category name
 msgid "Game Helpers"
@@ -198,7 +198,7 @@ msgstr "Spelhulpmiddelen"
 
 # Discovery section category tagline for "Game Helpers"
 msgid "No matter what the game, everyone can agree, games are fun."
-msgstr "Iedereen is het over eens: spellen zijn leuk, ongeacht het genre."
+msgstr "Iedereen is het erover eens: spellen zijn leuk, ongeacht het genre."
 
 # Discovery section category name
 msgid "News"
@@ -213,7 +213,7 @@ msgstr "Godot-spellen"
 
 # Discovery section category tagline for "Godot Games"
 msgid "The game engine you waited for"
-msgstr "De spelaandrijving waar je zo naar verlangde."
+msgstr "De spelaandrijving waar je zó naar verlangde."
 
 # Discovery section category name
 msgid "Fediverse"
@@ -249,41 +249,39 @@ msgstr "Er is overal een app voor."
 
 # Discovery section category name
 msgid "Hit the Arcade"
-msgstr ""
+msgstr "Op naar de speelhal"
 
 # Discovery section category tagline for "Hit the Arcade"
 msgid "Insert quarters. Press start. Nostalgia included."
-msgstr ""
+msgstr "Voer muntjes in en druk op start. Gegarandeerd nostalgisch."
 
 # Discovery section category name
 msgid "Ear Candy"
-msgstr ""
+msgstr "Als muziek in je oren"
 
 # Discovery section category tagline for "Ear Candy"
 msgid "Press play. Zone out. Repeat."
-msgstr ""
+msgstr "Druk op afspelen, droom weg en herhaal."
 
 # Discovery section category name
 msgid "Lost & Found"
-msgstr ""
+msgstr "Gevonden voorwerpen"
 
 # Discovery section category tagline for "Lost & Found"
 msgid "Find your bearings. Then find your way home."
-msgstr ""
+msgstr "Vind je persoonlijke eigendommen en de weg huiswaarts."
 
 # Discovery section category name
 msgid "Study Hall"
-msgstr ""
+msgstr "Studiezaal"
 
 # Discovery section category tagline for "Study Hall"
 msgid "A little learning goes a long way."
-msgstr ""
+msgstr "Je bent nooit te oud om te leren."
 
-#, fuzzy
-#| msgid "Health & Fitness"
 msgid "Healthy Living"
-msgstr "Gezondheid en fitness"
+msgstr "Gezond leven"
 
 # Discovery section category tagline for "Healthy Living"
 msgid "Better health, better life."
-msgstr ""
+msgstr "Een goede gezondheid is een gezond leven."
