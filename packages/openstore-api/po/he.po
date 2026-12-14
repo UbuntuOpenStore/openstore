@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2017-06-20 01:45:+0000\n"
-"PO-Revision-Date: 2026-09-10 03:53+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-14 15:50+0000\n"
+"Last-Translator: Yaron Shahrabani <yaron@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-api/he/>\n"
 "Language: he\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Accessibility"
 msgstr "נגישות"
@@ -94,28 +94,20 @@ msgid "Exciting new apps & updates"
 msgstr "יישומונים ועדכונים חדשים ומרתקים"
 
 # Discovery section category name
-#, fuzzy
-#| msgid "Core Apps"
 msgid "New Apps"
-msgstr "יישומוני ליבה"
+msgstr "יישומונים חדשים"
 
 # Discovery section category tagline for "New and Updated Apps"
-#, fuzzy
-#| msgid "Exciting new apps & updates"
 msgid "Exciting new apps"
-msgstr "יישומונים ועדכונים חדשים ומרתקים"
+msgstr "יישומונים חדשים ומרתקים"
 
 # Discovery section category name
-#, fuzzy
-#| msgid "New and Updated Apps"
 msgid "Updated Apps"
-msgstr "יישומונים חדשים ועדכניים"
+msgstr "יישומונים ועדכניים"
 
 # Discovery section category tagline for "Most Loved"
-#, fuzzy
-#| msgid "Apps with the highest ratings"
 msgid "Apps with recent updates"
-msgstr "יישומונים עם הדירוג הגבוה ביותר"
+msgstr "יישומונים שעודכנו לאחרונה"
 
 # Discovery section category name
 msgid "Health & Wellness"
@@ -264,23 +256,23 @@ msgstr ""
 
 # Discovery section category tagline for "Hit the Arcade"
 msgid "Insert quarters. Press start. Nostalgia included."
-msgstr ""
+msgstr "נא להכניס מטבעות. ללחוץ על התחלה. הנוסטלגיה כבר בפנים."
 
 # Discovery section category name
 msgid "Ear Candy"
-msgstr ""
+msgstr "תענוג לאוזניים"
 
 # Discovery section category tagline for "Ear Candy"
 msgid "Press play. Zone out. Repeat."
-msgstr ""
+msgstr "לוחצים על נגינה. מתנתקים. וחוזר חלילה."
 
 # Discovery section category name
 msgid "Lost & Found"
-msgstr ""
+msgstr "אבידות ומציאות"
 
 # Discovery section category tagline for "Lost & Found"
 msgid "Find your bearings. Then find your way home."
-msgstr ""
+msgstr "איתור הכיוון שלך. ואז את הדרך הביתה."
 
 # Discovery section category name
 msgid "Study Hall"
