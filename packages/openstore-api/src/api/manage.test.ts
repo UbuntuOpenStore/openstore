@@ -1114,7 +1114,9 @@ describe('Manage', () => {
         assert.equal(res.body.message, messages.INVALID_AI_USE);
       });
 
-      test('updates the ai use of a package', async () => {
+      test('updates the ai use of a package', async (t) => {
+        t.mock.method(packageSearchInstance, 'remove', mockSearchMethod);
+
         const res = await request(app).put(route).send({ ai_use: AiUse.CONTAINS }).expect(200);
 
         assert.ok(res.body.success);
@@ -1131,7 +1133,9 @@ describe('Manage', () => {
         await user.save();
       });
 
-      test('allows an admin to report that the ai use is not reported', async () => {
+      test('allows an admin to report that the ai use is not reported', async (t) => {
+        t.mock.method(packageSearchInstance, 'remove', mockSearchMethod);
+
         const res = await request(app).put(route).send({ license: 'GNU GPL v3', ai_use: AiUse.NOT_REPORTED }).expect(200);
 
         assert.ok(res.body.success);
