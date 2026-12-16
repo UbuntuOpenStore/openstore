@@ -9,6 +9,7 @@ import cs from '../locales/cs.json';
 import de from '../locales/de.json';
 import el from '../locales/el.json';
 import es from '../locales/es.json';
+import et from '../locales/et.json';
 import fi from '../locales/fi.json';
 import fr from '../locales/fr.json';
 import gl from '../locales/gl.json';
@@ -50,6 +51,7 @@ export const RESOURCES = {
   de: { translation: de },
   el: { translation: el },
   es: { translation: es },
+  et: { translation: et },
   fi: { translation: fi },
   fr: { translation: fr },
   gl: { translation: gl },
