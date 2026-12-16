@@ -331,7 +331,7 @@ describe('Manage', () => {
       });
 
       test('fails when ai_use is not provided', async () => {
-        const res = await request(app).post(route).send({ id: 'app.no.ai.use', name: 'App Dev' }).expect(400);
+        const res = await request(app).post(route).send({ license: 'GNU GPL v3', id: 'app.no.ai.use', name: 'App Dev' }).expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.NO_AI_USE_SPECIFIED);
@@ -340,14 +340,20 @@ describe('Manage', () => {
       });
 
       test('fails when ai_use is empty', async () => {
-        const res = await request(app).post(route).send({ id: 'app.empty.ai.use', name: 'App Dev', ai_use: '' }).expect(400);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'app.empty.ai.use', name: 'App Dev', ai_use: '' })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.NO_AI_USE_SPECIFIED);
       });
 
       test('fails when ai_use is unknown', async () => {
-        const res = await request(app).post(route).send({ id: 'app.bad.ai.use', name: 'App Dev', ai_use: 'not-a-real-value' }).expect(400);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'app.bad.ai.use', name: 'App Dev', ai_use: 'not-a-real-value' })
+          .expect(400);
 
         assert.equal(res.body.success, false);
         assert.equal(res.body.message, messages.INVALID_AI_USE);
@@ -356,7 +362,7 @@ describe('Manage', () => {
       test('fails when a non admin reports that the ai use is not reported', async () => {
         const res = await request(app)
           .post(route)
-          .send({ id: 'app.not.reported.ai.use', name: 'App Dev', ai_use: AiUse.NOT_REPORTED })
+          .send({ license: 'GNU GPL v3', id: 'app.not.reported.ai.use', name: 'App Dev', ai_use: AiUse.NOT_REPORTED })
           .expect(400);
 
         assert.equal(res.body.success, false);
@@ -364,7 +370,10 @@ describe('Manage', () => {
       });
 
       test('creates a package that contains ai generated content', async () => {
-        const res = await request(app).post(route).send({ id: 'app.contains.ai.use', name: 'App Dev', ai_use: AiUse.CONTAINS }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ license: 'GNU GPL v3', id: 'app.contains.ai.use', name: 'App Dev', ai_use: AiUse.CONTAINS })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.ai_use, AiUse.CONTAINS);
@@ -441,7 +450,10 @@ describe('Manage', () => {
       });
 
       test('creates a package without a license', async () => {
-        const res = await request(app).post(route).send({ id: 'app.admin.no.license', name: 'App Admin No License' }).expect(200);
+        const res = await request(app)
+          .post(route)
+          .send({ id: 'app.admin.no.license', name: 'App Admin No License', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.license, 'Proprietary');
@@ -969,6 +981,7 @@ describe('Manage', () => {
             id: 'app.licensed',
             name: 'App Licensed',
             source: 'https://example.com/source',
+            ai_use: AiUse.DOES_NOT_CONTAIN,
           })
           .expect(200);
 
@@ -1073,6 +1086,8 @@ describe('Manage', () => {
       beforeEach(async () => {
         user.role = 'community';
         await user.save();
+        package1.license = 'GNU GPL v3';
+        await package1.save();
       });
 
       test('fails when ai_use is not provided', async () => {
@@ -1117,7 +1132,7 @@ describe('Manage', () => {
       });
 
       test('allows an admin to report that the ai use is not reported', async () => {
-        const res = await request(app).put(route).send({ ai_use: AiUse.NOT_REPORTED }).expect(200);
+        const res = await request(app).put(route).send({ license: 'GNU GPL v3', ai_use: AiUse.NOT_REPORTED }).expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.ai_use, AiUse.NOT_REPORTED);
@@ -1154,7 +1169,10 @@ describe('Manage', () => {
         package1.admin_message_acknowledged = true;
         await package1.save();
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', admin_message: 'Please update your app' }).expect(200);
+        const res = await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', admin_message: 'Please update your app', ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.admin_message, 'Please update your app');
@@ -1252,7 +1270,7 @@ describe('Manage', () => {
 
         const res = await request(app)
           .put(route)
-          .send({ license: 'GNU GPL v3', admin_message: 'Message injected by a maintainer' })
+          .send({ license: 'GNU GPL v3', admin_message: 'Message injected by a maintainer', ai_use: AiUse.DOES_NOT_CONTAIN })
           .expect(200);
 
         assert.ok(res.body.success);
@@ -1269,7 +1287,10 @@ describe('Manage', () => {
         package1.admin_message = 'Please update your app';
         await package1.save();
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', admin_message_acknowledged: true }).expect(200);
+        const res = await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', admin_message_acknowledged: true, ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.admin_message, 'Please update your app');
@@ -1283,7 +1304,10 @@ describe('Manage', () => {
       test('cannot acknowledge an admin message when there is no message', async (t) => {
         const removeSpy = t.mock.method(packageSearchInstance, 'remove', mockSearchMethod);
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3', admin_message_acknowledged: true }).expect(200);
+        const res = await request(app)
+          .put(route)
+          .send({ license: 'GNU GPL v3', admin_message_acknowledged: true, ai_use: AiUse.DOES_NOT_CONTAIN })
+          .expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.admin_message_acknowledged, false);
@@ -1326,7 +1350,7 @@ describe('Manage', () => {
         const removeSpy = t.mock.method(packageSearchInstance, 'remove', mockSearchMethod);
         await Package.updateOne({ _id: package1._id }, { $unset: { license: 1 } });
 
-        const res = await request(app).put(route).send({ license: 'GNU GPL v3' }).expect(200);
+        const res = await request(app).put(route).send({ license: 'GNU GPL v3', ai_use: AiUse.DOES_NOT_CONTAIN }).expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.license, 'GNU GPL v3');
@@ -1341,7 +1365,7 @@ describe('Manage', () => {
         package1.license = 'GNU GPL v3';
         await package1.save();
 
-        const res = await request(app).put(route).send({ name: 'Foo Bar' }).expect(200);
+        const res = await request(app).put(route).send({ name: 'Foo Bar', ai_use: AiUse.DOES_NOT_CONTAIN }).expect(200);
 
         assert.ok(res.body.success);
         assert.equal(res.body.data.name, 'Foo Bar');

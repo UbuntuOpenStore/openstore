@@ -6,7 +6,6 @@ import {
   INVALID_AI_USE,
   INVALID_LICENSE,
   INVALID_PACKAGE_TYPE,
-  NO_AI_USE_SPECIFIED,
   NO_APP_NAME,
   NO_APP_TITLE,
   NO_LICENSE_SPECIFIED,
@@ -41,11 +40,14 @@ export const baseCreateAppSchema = z.object({
       error: INVALID_PACKAGE_TYPE,
     })
     .optional(),
-  ai_use: z
-    .enum(ALL_AI_USE_VALUES as [AiUse, ...AiUse[]], {
-      error: INVALID_AI_USE,
-    })
-    .optional(),
+  ai_use: z.preprocess(
+    (value) => (value === '' || value === null ? undefined : value),
+    z
+      .enum(ALL_AI_USE_VALUES as [AiUse, ...AiUse[]], {
+        error: INVALID_AI_USE,
+      })
+      .optional(),
+  ),
 });
 
 export const createAdminAppSchema = baseCreateAppSchema.extend({

@@ -866,7 +866,7 @@ describe('Manage Revision POST', () => {
       const lockReleaseSpy = t.mock.method(Lock, 'release');
 
       package1.skip_review = true;
-      package1.save();
+      await package1.save();
 
       clickReviewMock.mock.mockImplementation(async () => GOOD_REVIEW);
       parseClickPackageMock.mock.mockImplementation(async () => ({
@@ -933,12 +933,14 @@ describe('Manage Revision POST', () => {
 
       const arm64Revision = request(app).post(route1).attach('file', good64Click).field('channel', Channel.FOCAL).expect(200);
 
-      const [arm64Res] = await Promise.all([arm64Revision, armhfRevision]);
+      const responses = await Promise.all([arm64Revision, armhfRevision]);
+      for (const response of responses) {
+        assert.ok(response.body.success);
+      }
 
-      const data = arm64Res.body.data;
-      assert.equal(data.revisions.length, 2);
-      assert.equal(data.revisions[0].architecture, Architecture.ARMHF);
-      assert.equal(data.revisions[1].architecture, Architecture.ARM64);
+      const savedPackage = await Package.findOneByFilters(package1.id);
+      const architectures = (savedPackage?.revisions ?? []).map((revision) => revision.architecture).sort();
+      assert.deepEqual(architectures, [Architecture.ARMHF, Architecture.ARM64].sort());
 
       assert.equal(lockAcquireSpy.mock.callCount(), 2);
       assert.equal(lockReleaseSpy.mock.callCount(), 2);
