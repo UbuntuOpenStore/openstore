@@ -9,8 +9,9 @@ msgstr ""
 "Project-Id-Version: openstore-web\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2017-06-20 01:45:+0000\n"
-"PO-Revision-Date: 2026-09-10 03:53+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-20 22:51+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-api/sv/>\n"
 "Language: sv\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Launchpad-Export-Date: 2017-06-21 14:52+0000\n"
 
 msgid "Accessibility"
@@ -100,28 +101,20 @@ msgid "Exciting new apps & updates"
 msgstr "Spännande nya appar & uppdateringar"
 
 # Discovery section category name
-#, fuzzy
-#| msgid "Core Apps"
 msgid "New Apps"
-msgstr "Bas-appar"
+msgstr "Nya appar"
 
 # Discovery section category tagline for "New and Updated Apps"
-#, fuzzy
-#| msgid "Exciting new apps & updates"
 msgid "Exciting new apps"
-msgstr "Spännande nya appar & uppdateringar"
+msgstr "Spännande nya appar"
 
 # Discovery section category name
-#, fuzzy
-#| msgid "New and Updated Apps"
 msgid "Updated Apps"
-msgstr "Nya och Uppdaterade Appar"
+msgstr "Uppdaterade appar"
 
 # Discovery section category tagline for "Most Loved"
-#, fuzzy
-#| msgid "Apps with the highest ratings"
 msgid "Apps with recent updates"
-msgstr "Appar med högst betyg"
+msgstr "Appar med nya uppdateringar"
 
 msgid "Health & Wellness"
 msgstr "Hälsa & Välmående"
@@ -265,41 +258,39 @@ msgstr "Det finns en app för det"
 
 # Discovery section category name
 msgid "Hit the Arcade"
-msgstr ""
+msgstr "Besök arkadhallen"
 
 # Discovery section category tagline for "Hit the Arcade"
 msgid "Insert quarters. Press start. Nostalgia included."
-msgstr ""
+msgstr "Stoppa i mynt. Tryck på start. Nostalgi ingår."
 
 # Discovery section category name
 msgid "Ear Candy"
-msgstr ""
+msgstr "Ljudgodis"
 
 # Discovery section category tagline for "Ear Candy"
 msgid "Press play. Zone out. Repeat."
-msgstr ""
+msgstr "Tryck på play. Koppla av. Upprepa."
 
 # Discovery section category name
 msgid "Lost & Found"
-msgstr ""
+msgstr "Tappat och återfunnet"
 
 # Discovery section category tagline for "Lost & Found"
 msgid "Find your bearings. Then find your way home."
-msgstr ""
+msgstr "Hitta rätt. Hitta sedan hem."
 
 # Discovery section category name
 msgid "Study Hall"
-msgstr ""
+msgstr "Studiesalen"
 
 # Discovery section category tagline for "Study Hall"
 msgid "A little learning goes a long way."
-msgstr ""
+msgstr "Lite lärande räcker långt."
 
-#, fuzzy
-#| msgid "Health & Fitness"
 msgid "Healthy Living"
-msgstr "Kost och hälsa"
+msgstr "Hälsosamt liv"
 
 # Discovery section category tagline for "Healthy Living"
 msgid "Better health, better life."
-msgstr ""
+msgstr "Bättre hälsa, bättre liv."
