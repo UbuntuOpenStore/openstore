@@ -3,6 +3,11 @@
 The [OpenStore](https://open-store.io/) is the official app store for the [Ubuntu Touch](https://www.ubuntu-touch.io/)
 OS. This repository houses the api and web frontend for the store.
 
+## Self-hosting
+
+You can run your own instance of the store with Docker Compose. See
+[docs/self-hosting.md](docs/self-hosting.md) for more details.
+
 ## Reporting Bugs
 
 Please report any bugs/features/requests in our [bug tracker](https://gitlab.com/theopenstore/openstore/issues).
