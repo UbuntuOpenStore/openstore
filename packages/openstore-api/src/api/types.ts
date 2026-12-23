@@ -19,7 +19,7 @@ export type DiscoverCategory = {
 export type DiscoverData = {
   highlights: DiscoverHighlight[];
   categories: DiscoverCategory[];
-  highlight: DiscoverHighlight;
+  highlight?: DiscoverHighlight;
 };
 
 export type DiscoverHighlightV5 = {

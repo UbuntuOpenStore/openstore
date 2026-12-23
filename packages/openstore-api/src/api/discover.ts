@@ -61,9 +61,8 @@ router.get(
     if (!cachedData || now - cachedData.timestamp > CACHE_DURATION_MS) {
       // Cache miss (10 minutes)
       const discoverData = await Discover.getDiscoverData();
-      if (!discoverData) {
-        throw new Error('No discover data found in database');
-      }
+      const highlights = discoverData?.highlights ?? [];
+      const categories = discoverData?.categories ?? [];
 
       const discover: DiscoverData = {
         highlights: [],
@@ -73,8 +72,8 @@ router.get(
       };
 
       [discover.highlights, discover.categories] = await Promise.all([
-        getHighlights(discoverData.highlights, channel, architecture, frameworks, packageTypes, serializeHighlight),
-        getCategoryApps(discoverData.categories, channel, architecture, frameworks, packageTypes, serializeApp),
+        getHighlights(highlights, channel, architecture, frameworks, packageTypes, serializeHighlight),
+        getCategoryApps(categories, channel, architecture, frameworks, packageTypes, serializeApp),
       ]);
       await Promise.all([
         getNewAndUpdatedApps(discover.categories, channel, architecture, frameworks, packageTypes, serializeApp),
@@ -85,7 +84,9 @@ router.get(
       for (const category of discover.categories) {
         category.ids = category.apps.map((app) => app.id);
       }
-      discover.highlight = discover.highlights[0];
+      if (discover.highlights[0]) {
+        discover.highlight = discover.highlights[0];
+      }
 
       await setCachedData(cacheKey, discover, frameworks);
 
@@ -94,7 +95,9 @@ router.get(
       // Cache hit
       const discover = cachedData.data;
       await refreshRatings(discover);
-      discover.highlight = discover.highlights[0];
+      if (discover.highlights[0]) {
+        discover.highlight = discover.highlights[0];
+      }
 
       success(res, translateDiscover(lang, discover));
     }
@@ -138,9 +141,8 @@ v5Router.get(
     if (!cachedData || now - cachedData.timestamp > CACHE_DURATION_MS) {
       // Cache miss (10 minutes)
       const discoverData = await Discover.getDiscoverData();
-      if (!discoverData) {
-        throw new Error('No discover data found in database');
-      }
+      const highlights = discoverData?.highlights ?? [];
+      const sourceCategories = discoverData?.categories ?? [];
 
       const discover: DiscoverDataV5 = {
         highlights: [],
@@ -150,8 +152,8 @@ v5Router.get(
       let categories: Array<{ name: string; tagline: string; referral: string; ids: string[]; apps: SerializedDiscoverApp[] }> = [];
 
       [discover.highlights, categories] = await Promise.all([
-        getHighlights(discoverData.highlights, channel, architecture, frameworks, packageTypes, serializeHighlight),
-        getCategoryApps(discoverData.categories, channel, architecture, frameworks, packageTypes, serializeApp, true),
+        getHighlights(highlights, channel, architecture, frameworks, packageTypes, serializeHighlight),
+        getCategoryApps(sourceCategories, channel, architecture, frameworks, packageTypes, serializeApp, true),
       ]);
       await Promise.all([
         getNewAndUpdatedApps(categories, channel, architecture, frameworks, packageTypes, serializeApp),

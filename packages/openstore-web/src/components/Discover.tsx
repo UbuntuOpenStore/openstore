@@ -48,12 +48,17 @@ const Discover = ({ currentLocale, messages }: Props) => {
   }
 
   const { highlights, categories } = data;
+  if (highlights.length === 0 && categories.length === 0) {
+    return null;
+  }
 
   return (
     <>
-      <section class="py-3 px-3 mx-auto w-full max-w-2xl md:px-4">
-        <HighlightedApps highlights={highlights} currentLocale={currentLocale} />
-      </section>
+      {highlights.length > 0 && (
+        <section class="py-3 px-3 mx-auto w-full max-w-2xl md:px-4">
+          <HighlightedApps highlights={highlights} currentLocale={currentLocale} />
+        </section>
+      )}
 
       <section class="section">
         {categories.map((category, index) => (
