@@ -60,7 +60,9 @@ export function setup() {
     if (process.env.NODE_ENV === 'production') {
       // Redirect to the main domain
       const host = config.server.host.replace('https://', '').replace('http://', '');
-      if (req.headers.host !== host) {
+
+      // `api` is what the docker-compose file uses for internal communication between containers.
+      if (req.headers.host !== host && host !== 'api') {
         res.redirect(301, config.server.host + req.originalUrl);
       } else {
         next();
