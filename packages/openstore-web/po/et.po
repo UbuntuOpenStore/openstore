@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
 "POT-Creation-Date: 2026-12-16T04:34:51.742Z\n"
-"PO-Revision-Date: 2026-09-10 03:59+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-28 23:57+0000\n"
+"Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-web-next/et/>\n"
 "Language: et\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Report an Issue"
 msgstr "Teata veast või probleemist"
@@ -21,15 +21,13 @@ msgid "Chat with us on Telegram"
 msgstr "Suhtle meiega Telegramis"
 
 msgid "Code of Conduct"
-msgstr "Code of Conduct"
+msgstr "Käitumiskoodeks"
 
 msgid "Site Status"
 msgstr "Veebisaidi olek"
 
-#, fuzzy
-#| msgid "Site Status"
 msgid "Stats"
-msgstr "Veebisaidi olek"
+msgstr "Statistika"
 
 msgid "Search..."
 msgstr "Otsi..."
@@ -58,312 +56,296 @@ msgstr "Logi välja"
 msgid "Login"
 msgstr "Logi sisse"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Cartoon Violence"
-msgstr "Vägivald"
+msgstr "Koomiksilaadne vägivald"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Fantasy Violence"
-msgstr "Vägivald"
+msgstr "Fantaseeriv vägivald"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Realistic Violence"
-msgstr "Vägivald"
+msgstr "Realistlik vägivald"
 
 msgid "Bloodshed"
-msgstr "Bloodshed"
+msgstr "Verevalamine"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Sexual Violence"
-msgstr "Vägivald"
+msgstr "Seksuaalne vägivald"
 
-#, fuzzy
-#| msgid "Location"
 msgid "Desecration"
-msgstr "Asukoht"
+msgstr "Rüvetamine"
 
 msgid "Human Slavery"
-msgstr "Human Slavery"
+msgstr "Inimeste orjastamine"
 
 msgid "Alcohol"
-msgstr "Alcohol"
+msgstr "Alkohol"
 
 msgid "Narcotics"
-msgstr "Narcotics"
+msgstr "Narkootikumid"
 
 msgid "Tobacco"
-msgstr "Tobacco"
+msgstr "Tubakas"
 
 msgid "Nudity"
-msgstr "Nudity"
+msgstr "Alastus"
 
 msgid "Sexual Themes"
-msgstr "Sexual Themes"
+msgstr "Seksuaalsed teemad"
 
-#, fuzzy
-#| msgid "Profile"
 msgid "Profanity"
-msgstr "Profiil"
+msgstr "Roppus"
 
 msgid "Humor"
-msgstr "Humor"
+msgstr "Huumor ja nali"
 
 msgid "Discrimination"
-msgstr "Discrimination"
+msgstr "Diskrimineerimine"
 
 msgid "Online Text Messaging"
-msgstr "Online Text Messaging"
+msgstr "Tekstisõnumite saatmine võrgus"
 
 msgid "Information Sharing"
-msgstr "Information Sharing"
+msgstr "Info jagamine"
 
-#, fuzzy
-#| msgid "Media & Video"
 msgid "Audio & Video Chat"
-msgstr "Meedia ja video"
+msgstr "Hääl- ja videovestlused"
 
-#, fuzzy
-#| msgid "Location"
 msgid "Location Sharing"
-msgstr "Asukoht"
+msgstr "Asukoha jagamine"
 
-#, fuzzy
-#| msgid "Contact Links"
 msgid "Contact Sharing"
-msgstr "Kontaktide lingid"
+msgstr "Kontaktide jagamine"
 
-#, fuzzy
-#| msgid "In App Purchases"
 msgid "In-App Purchases"
 msgstr "Rakendusesisesed ostud"
 
 msgid "Advertising"
-msgstr "Advertising"
+msgstr "Reklaam"
 
 msgid "Gambling"
 msgstr "Hasartmängud"
 
 msgid "Cartoon characters in unsafe situations"
-msgstr "Cartoon characters in unsafe situations"
+msgstr "Koomiksitegelased ebaturvalistes olukordades"
 
 msgid "Cartoon characters in aggressive conflict"
-msgstr "Cartoon characters in aggressive conflict"
+msgstr "Koomiksitegelased agressiivses konfliktis"
 
 msgid "Cartoon characters showing graphic violence"
-msgstr "Cartoon characters showing graphic violence"
+msgstr "Koomiksitegelased otseselt vägivaldses olukorras"
 
 msgid "Fantasy characters in unsafe situations"
-msgstr "Fantasy characters in unsafe situations"
+msgstr "Väljamõeldud tegelased ebaturvalistes olukordades"
 
 msgid "Fantasy characters in aggressive conflict"
-msgstr "Fantasy characters in aggressive conflict"
+msgstr "Väljamõeldud tegelased agressiivses konfliktis"
 
 msgid "Fantasy characters with graphic violence"
-msgstr "Fantasy characters with graphic violence"
+msgstr "Väljamõeldud tegelased otseselt vägivaldses olukorras"
 
 msgid "Realistic characters in unsafe situations"
-msgstr "Realistic characters in unsafe situations"
+msgstr "Reaalsed tegelased ebaturvalistes olukordades"
 
 msgid "Realistic characters in depictions of aggressive conflict"
-msgstr "Realistic characters in depictions of aggressive conflict"
+msgstr "Reaalsed tegelased agressiivse konflikti kirjelduses"
 
 msgid "Realistic characters with graphic violence"
-msgstr "Realistic characters with graphic violence"
+msgstr "Reaalsed tegelased otseselt vägivaldses olukorras"
 
 msgid "Unrealistic bloodshed"
-msgstr "Unrealistic bloodshed"
+msgstr "Ebareaalne verevalamine"
 
 msgid "Realistic bloodshed"
-msgstr "Realistic bloodshed"
+msgstr "Reaalne verevalamine"
 
 msgid "Depictions of bloodshed and the mutilation of body parts"
-msgstr "Depictions of bloodshed and the mutilation of body parts"
+msgstr "Veresauna ja kehaosade moonutamise kujutamine"
 
 msgid "Rape or other violent sexual behavior"
-msgstr "Rape or other violent sexual behavior"
+msgstr "Vägistamine või muu vägivaldne seksuaalne käitumine"
 
 msgid "Visible dead human remains"
-msgstr "Visible dead human remains"
+msgstr "Nähtavad inimeste säilmed"
 
 msgid "Dead human remains that are exposed to the elements"
-msgstr "Dead human remains that are exposed to the elements"
+msgstr "Ümbritsevas keskkonnas leiduvad inimeste säilmed"
 
 msgid ""
 "Graphic depictions of desecration of human bodies, for example being eaten "
 "by wild animals"
 msgstr ""
-"Graphic depictions of desecration of human bodies, for example being eaten "
-"by wild animals"
+"Otsesed kujutised inimkeha rüvetamisest, näiteks metsloomade poolt söömisest"
 
 msgid "Depictions or references to historical slavery"
-msgstr "Depictions or references to historical slavery"
+msgstr "Mineviku orjuse kirjeldus või viited sellele"
 
 msgid "Depictions of modern-day slavery"
-msgstr "Depictions of modern-day slavery"
+msgstr "Tänapäevase orjuse kirjeldus"
 
 msgid "Graphic depictions of modern-day slavery"
-msgstr "Graphic depictions of modern-day slavery"
+msgstr "Tänapäevase orjuse graafiline kuvamine"
 
 msgid "References to alcoholic beverages"
-msgstr "References to alcoholic beverages"
+msgstr "Viited alkohoolsetele jookidele"
 
 msgid "Use of alcoholic beverages"
-msgstr "Use of alcoholic beverages"
+msgstr "Alkohoolsete jookide tarbimine"
 
 msgid "References to illicit drugs"
-msgstr "References to illicit drugs"
+msgstr "Viited keelatud narkootikumidele"
 
 msgid "Use of illicit drugs"
-msgstr "Use of illicit drugs"
+msgstr "Keelatud narkootikumide tarbimine"
 
 msgid "References to tobacco products"
-msgstr "References to tobacco products"
+msgstr "Viited tubakatoodetele"
 
 msgid "Use of tobacco products"
-msgstr "Use of tobacco products"
+msgstr "Tubakatoodete tarbimine"
 
 msgid "Brief artistic nudity"
-msgstr "Brief artistic nudity"
+msgstr "Lühiajaline kunstipärane alastus"
 
 msgid "Prolonged nudity"
-msgstr "Prolonged nudity"
+msgstr "Pikaajaline alastus"
 
 msgid "Explicit nudity showing nipples or sexual organs"
-msgstr "Explicit nudity showing nipples or sexual organs"
+msgstr "Selge alastiolek, kus on näha nibud või suguelundid"
 
 msgid "Provocative references or depictions"
-msgstr "Provocative references or depictions"
+msgstr "Provokatiivsed viited või kujutised"
 
 msgid "Sexual references or depictions"
-msgstr "Sexual references or depictions"
+msgstr "Seksuaalsed viited või kujutised"
 
 msgid "Graphic sexual behavior"
-msgstr "Graphic sexual behavior"
+msgstr "Selgelt arusaadav seksuaalkäitumine"
 
 msgid "Mild or infrequent use of profanity"
-msgstr "Mild or infrequent use of profanity"
+msgstr "Leebe või harv ropendamine"
 
 msgid "Moderate use of profanity"
-msgstr "Moderate use of profanity"
+msgstr "Mõõdukas ropendamine"
 
 msgid "Strong or frequent use of profanity"
-msgstr "Strong or frequent use of profanity"
+msgstr "Kõva või sage ropendamine"
 
 msgid "Slapstick humor"
-msgstr "Slapstick humor"
+msgstr "„Tort-näkku“ stiilis nali"
 
 msgid "Vulgar or bathroom humor"
-msgstr "Vulgar or bathroom humor"
+msgstr "Vulgaarne või vannitoanali"
 
 msgid "Mature or sexual humor"
-msgstr "Mature or sexual humor"
+msgstr "Täiskasvanute või seksuaalne nali"
 
 msgid "Negativity towards a specific group of people, e.g. ethnic jokes"
-msgstr "Negativity towards a specific group of people, e.g. ethnic jokes"
+msgstr "Negatiivne suhtumine teatud inimrühma, näiteks rahvuslikud naljad"
 
 msgid ""
 "Discrimination designed to cause emotional harm, e.g. racism or homophobia"
 msgstr ""
-"Discrimination designed to cause emotional harm, e.g. racism or homophobia"
+"Diskrimineerimine, mille eesmärk on tekitada emotsionaalset kahju, näiteks "
+"rassism või homofoobia"
 
 msgid "Explicit discrimination based on gender, sexuality, race or religion"
-msgstr "Explicit discrimination based on gender, sexuality, race or religion"
+msgstr ""
+"Selge diskrimineerimine soo, seksuaalse sättumuse, rassi või usutunnistuse "
+"alusel"
 
 msgid "User-to-user interactions without chat functionality"
-msgstr "User-to-user interactions without chat functionality"
+msgstr "Kasutajatevaheline suhtlus ilma vestluse võimaluseta"
 
 msgid "Moderated messaging between users"
-msgstr "Moderated messaging between users"
+msgstr "Modereeritud sõnumivahetus kasutajate vahel"
 
 msgid "Uncontrolled chat functionality between users"
-msgstr "Uncontrolled chat functionality between users"
+msgstr "Kontrollimata sõnumivahetus kasutajate vahel"
 
 msgid "Using any online API, e.g. a user-counter"
-msgstr "Using any online API, e.g. a user-counter"
+msgstr "Igasuguse võrgupõhise API kasutamine, näiteks kasutajate loendur"
 
 msgid "Sharing diagnostic data not identifiable to the user"
-msgstr "Sharing diagnostic data not identifiable to the user"
+msgstr "Diagnostiliste andmete jagamine, kus kasutajaid pole võimalik tuvastada"
 
 msgid "Sharing information identifiable to the user, e.g. crash dumps"
-msgstr "Sharing information identifiable to the user, e.g. crash dumps"
+msgstr ""
+"Andmete jagamine, kus kasutajaid on võimalik tuvastada, sh kokkujooksmise "
+"tõmmised"
 
 msgid "Moderated audio or video chat between users"
-msgstr "Moderated audio or video chat between users"
+msgstr "Modereeritud hääl- ja videovestlused kasutajate vahel"
 
 msgid "Uncontrolled audio or video chat between users"
-msgstr "Uncontrolled audio or video chat between users"
+msgstr "Kontrollimata hääl- ja videovestlused kasutajate vahel"
 
 msgid "Sharing physical location to other users"
-msgstr "Sharing physical location to other users"
+msgstr "Tegeliku asukoha jagamine kasutajate vahel"
 
 msgid "Sharing contact details with other users"
-msgstr "Sharing contact details with other users"
+msgstr "Kontaktandmete jagamine kasutajate vahel"
 
 msgid "Users are encouraged to donate real money, e.g. using Patreon"
-msgstr "Users are encouraged to donate real money, e.g. using Patreon"
+msgstr ""
+"Kasutajaid julgustatakse annetama tegelikku raha, näiteks Patreoni vahendusel"
 
 msgid ""
 "Ability to spend real money in-app, e.g. buying new content or new levels"
 msgstr ""
-"Ability to spend real money in-app, e.g. buying new content or new levels"
+"Võimalus kulutada rakenduses pärisraha, näiteks uue sisu või uute tasemete "
+"ostmiseks"
 
 msgid "Product placement, e.g. billboards in a football game"
-msgstr "Product placement, e.g. billboards in a football game"
+msgstr "Tootepaigutus, näiteks reklaamtahvlid jalgpallimängus"
 
 msgid "Explicit references to specific brands or trademarked products"
-msgstr "Explicit references to specific brands or trademarked products"
+msgstr ""
+"Selgesõnalised viited konkreetsetele kaubamärkidele või kaubamärgiga "
+"kaitstud toodetele"
 
 msgid "Users are encouraged to purchase specific real-world items"
-msgstr "Users are encouraged to purchase specific real-world items"
+msgstr "Kasutajaid julgustatakse ostma konkreetseid reaalseid esemeid"
 
 msgid "Gambling on random events using tokens or credits"
-msgstr "Gambling on random events using tokens or credits"
+msgstr ""
+"Juhuslikel sündmustel põhinevad hasartmängud, kus kasutatakse žetoone või "
+"krediiti"
 
 msgid "Gambling using fictional money"
-msgstr "Gambling using fictional money"
+msgstr "Hasartmängud mänguraha alusel"
 
 msgid "Gambling using real money"
-msgstr "Gambling using real money"
+msgstr "Hasartmängud tegeliku raha alusel"
 
 msgid "Mild"
-msgstr "Mild"
+msgstr "Leebe"
 
 msgid "Moderate"
-msgstr "Moderate"
+msgstr "Mõõdukas"
 
 msgid "Intense"
-msgstr "Intense"
+msgstr "Tugev või intensiivne"
 
-#, fuzzy
-#| msgid "Content Exchange"
 msgid "Content Rating"
-msgstr "Sisuvahetus"
+msgstr "Hinnang sisule"
 
 msgid "This app has not been rated"
-msgstr "This app has not been rated"
+msgstr "Sellel rakendusel pole veel hinnangut"
 
-#, fuzzy
-#| msgid "All Types"
 msgid "All Ages"
-msgstr "Kõik tüübid"
+msgstr "Kõik vanusevahemikud"
 
 msgid "No concerning content"
-msgstr "No concerning content"
+msgstr "Sisu ei ole murettekitav"
 
 msgid "Self reported rating using Open Age Rating Service"
-msgstr "Self reported rating using Open Age Rating Service"
+msgstr "Enda poolt teatatud kasutades teenust Open Age Rating Service"
 
 msgid "Reviewed %{date} for version %{version}"
 msgstr "Versioon %{version}, arvustatud %{date}"
 
-#, fuzzy
-#| msgid "Older versions"
 msgid "(older version)"
-msgstr "Vanemad versioonid"
+msgstr "(vanem versioon)"
 
 msgid "The open source app store for Ubuntu Touch"
 msgstr "Rakendustepood avatud lähtekoodiga Ubuntu Touchi rakendustele"
@@ -380,14 +362,6 @@ msgstr ""
 msgid "About the OpenStore"
 msgstr "Teave OpenStore'i kohta"
 
-#, fuzzy
-#| msgid ""
-#| "The OpenStore is the official app store for Ubuntu Touch. It is an open "
-#| "source project run by a team of volunteers with help from the community. "
-#| "You can discover and install new apps on your Ubuntu Touch device. You "
-#| "can also upload and manage your own apps for publication. The OpenStore "
-#| "encourages the apps published within to be open source, but also accepts "
-#| "proprietary apps."
 msgid ""
 "The OpenStore is the official app repository for Ubuntu Touch. It is an open "
 "source project run by a team of volunteers with help from the community. You "
@@ -396,7 +370,7 @@ msgid ""
 "the apps published within to be open source, but also accepts proprietary "
 "apps."
 msgstr ""
-"OpenStore on Ubuntu Touchi ametlik rakendustepood. Tegemist on avatud "
+"OpenStore on Ubuntu Touchi ametlik rakendustehoidla. Tegemist on avatud "
 "lähtekoodiga projektiga, mida kogukonna toel juhivad vabatahtlikud. Sul on "
 "võimalik oma Ubuntu Touchi seadme jaoks leida ja paigaldada uusi rakendusi. "
 "Sa saad ka rakendusi üles laadida ja avaldamiseks hallata. OpenStore'i "
@@ -468,24 +442,18 @@ msgstr "Veahaldus"
 msgid "License"
 msgstr "Litsents"
 
-#, fuzzy
-#| msgid ""
-#| "The source code for OpenStore related projects is available under the GPL "
-#| "v3. You can find the code on the OpenStore GitLab page."
 msgid ""
 "The source code for OpenStore related projects is available under the GPL v3 "
 "and AGPL. You can find the code on the OpenStore GitLab page."
 msgstr ""
-"OpenStore'i ja temaga seotud projektide lähtekood on avaldatud GPL v3 "
-"litsentsi alusel. Lähtekoodi leiad OpenStore'i GitLabi lehelt."
+"OpenStore'i ja temaga seotud projektide lähtekood on avaldatud GPL v3 ja "
+"AGPL litsentsi alusel. Lähtekoodi leiad OpenStore'i GitLabi lehelt."
 
 msgid "GPL v3 License"
 msgstr "GPL v3 litsents"
 
-#, fuzzy
-#| msgid "GPL v3 License"
 msgid "AGPL License"
-msgstr "GPL v3 litsents"
+msgstr "AGPL litsents"
 
 msgid "OpenStore source on GitLab"
 msgstr "OpenStore'i lähtekood GitLabis"
@@ -553,14 +521,6 @@ msgstr ""
 "võimalik, teha seda sinu keeles. Seda teavet ei logita ega salvestata ning "
 "seega selle alusel ei saa sind unikaalselt tuvastada."
 
-#, fuzzy
-#| msgid ""
-#| "Any personal data you decide to give us (e.g. your email address when "
-#| "registering for an account to upload your apps) goes no further than us, "
-#| "and will not be used for anything other than allowing you to maintain "
-#| "your apps and, in rare cases, contact you in the event there is an issue "
-#| "with your app. Additionally, this site uses cookies to keep you logged in "
-#| "to your account."
 msgid ""
 "Any personal data you decide to give us (e.g. your email address when "
 "registering for an account to upload your apps or leave a review) goes no "
@@ -570,11 +530,11 @@ msgid ""
 "logged in to your account."
 msgstr ""
 "Kõik isiklikud andmed, mida sa meile esitad (nt e-posti aadress, mis on "
-"rakenduste üleslaadimist võimaldava konto jaoks vajalik) ei jõua meie "
-"juurest kaugemale ning neid ei kasutata muuks, kui sinu rakenduste "
-"haldamiseks. Mõnel erandjuhul võib juhtuda, et võtame sinuga rakenduses osas "
-"ühendust. Lisaks kasutab see veebisait küpsiseid, mille abil tagatakse saiti "
-"sisselogituse olek."
+"rakenduste üleslaadimist võimaldava konto jaoks vajalik või koostad "
+"arvustuse) ei jõua meie juurest kaugemale ning neid ei kasutata muuks, kui "
+"sinu rakenduste haldamiseks. Mõnel erandjuhul võib juhtuda, et võtame sinuga "
+"rakenduses osas ühendust. Lisaks kasutab see veebisait küpsiseid, mille abil "
+"tagatakse saiti sisselogituse olek."
 
 #, fuzzy
 #| msgid ""
@@ -608,7 +568,7 @@ msgid "Submit your app"
 msgstr "Lisa oma rakendus"
 
 msgid "UBports Code of Conduct"
-msgstr "UBports Code of Conduct"
+msgstr "UBportsi käitumiskoodeks"
 
 msgid "App Submission Tutorial"
 msgstr "Rakenduse lisamise juhend"
@@ -727,10 +687,8 @@ msgstr "Webview sisemine brauser"
 msgid "Full System Access"
 msgstr "Täisligipääs süsteemile"
 
-#, fuzzy
-#| msgid "Permissions"
 msgid "Unknown Permissions"
-msgstr "Õigused"
+msgstr "Õigused pole teada"
 
 msgid "Contains AI-generated content and/or code (reported by publisher)."
 msgstr "Contains AI-generated content and/or code (reported by publisher)."
@@ -768,7 +726,7 @@ msgid "Install via the OpenStore app"
 msgstr "Paigalda OpenStore'i rakenduse abil"
 
 msgid "AI usage"
-msgstr "AI usage"
+msgstr "Tehisaru kasutamine"
 
 msgid "This app contains NSFW content, to click to reveal the screenshots."
 msgstr ""
@@ -852,10 +810,8 @@ msgstr "Avaldamise kuupäev"
 msgid "Updated Date"
 msgstr "Uuendamise kuupäev"
 
-#, fuzzy
-#| msgid "Versions"
 msgid "Current Version"
-msgstr "Versioonid"
+msgstr "Praegune versioon"
 
 msgid "Total Downloads"
 msgstr "Allalaadimisi kokku"
@@ -960,7 +916,7 @@ msgid "Oldest Update"
 msgstr "Vanim uuendus"
 
 msgid "This feature requires JavaScript"
-msgstr "This feature requires JavaScript"
+msgstr "See funktsionaalsus eeldab JavaScripti kasutamist"
 
 msgid "Badge"
 msgstr "Reklaamsilt"
@@ -986,40 +942,29 @@ msgstr "Logi sisse GitLabi abil"
 msgid "Login via Ubuntu One"
 msgstr "Logi sisse Ubuntu One'i abil"
 
-#, fuzzy
-#| msgid "Manage Apps"
 msgid "Manage"
-msgstr "Halda rakendusi"
+msgstr "Halda"
 
 msgid "Edit"
-msgstr "Edit"
+msgstr "Muuda"
 
 msgid "New Revision"
 msgstr "New Revision"
 
-#, fuzzy
-#| msgid ""
-#| "The app or page you are looking for could not be found. Try using the "
-#| "search bar."
 msgid "The app you are looking for does not exist"
-msgstr ""
-"Sinu otsitavat rakendust või lehte ei leidu. Proovi kasutada otsinguvälja."
+msgstr "Sinu otsitavat rakendust ei leidu"
 
 msgid "You are not allowed to access this app"
-msgstr "You are not allowed to access this app"
+msgstr "Sul puudub ligipääs sellele rakendusele"
 
 msgid "You must be logged in to see this app"
-msgstr "You must be logged in to see this app"
+msgstr "Selle rakenduse nägemiseks pead logima sisse"
 
-#, fuzzy
-#| msgid "There was an error loading the app list. Please try again later."
 msgid "There was an issue with you request, please try again later"
-msgstr "Rakenduste loendi laadimisel tekkis viga. Palun proovi hiljem uuesti."
+msgstr "Sinu päringul tekkis viga. Palun proovi hiljem uuesti"
 
-#, fuzzy
-#| msgid "There was an error loading the app list. Please try again later."
 msgid "There was an issue with our server, please try again later"
-msgstr "Rakenduste loendi laadimisel tekkis viga. Palun proovi hiljem uuesti."
+msgstr "Päringule vastamisel tekkis serveris viga. Palun proovi hiljem uuesti"
 
 msgid "Package Details"
 msgstr "Package Details"
@@ -1030,87 +975,75 @@ msgstr "ID"
 msgid "Package Type"
 msgstr "Package Type"
 
-#, fuzzy
-#| msgid "Published Date"
 msgid "Publisher"
-msgstr "Avaldamise kuupäev"
+msgstr "Väljaandja"
 
-#, fuzzy
-#| msgid "Supported Architectures"
 msgid "Architectures"
-msgstr "Toetatud arhitektuurid"
+msgstr "Arhitektuurid"
 
-#, fuzzy
-#| msgid "Supported Architectures"
 msgid "Architecture"
-msgstr "Toetatud arhitektuurid"
+msgstr "Arhitektuur"
 
 msgid "None"
 msgstr "None"
 
 msgid "Delete App"
-msgstr "Delete App"
+msgstr "Kustuta rakendus"
 
 msgid "Delete Application"
-msgstr "Delete Application"
+msgstr "Kustuta rakendus"
 
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "Katkesta"
 
 msgid "Confirm Delete"
-msgstr "Confirm Delete"
+msgstr "Kinnita kustutamine"
 
-#, fuzzy
-#| msgid "Saving..."
 msgid "Deleting..."
-msgstr "Salvestan..."
+msgstr "Kustutan..."
 
 msgid "Are you sure you want to delete this app?"
-msgstr "Are you sure you want to delete this app?"
+msgstr "Kas sa oled kindel, et soovid selle rakenduse kustutada?"
 
 msgid ""
 "This app has revisions which will also be deleted. This action cannot be "
 "undone."
 msgstr ""
-"This app has revisions which will also be deleted. This action cannot be "
-"undone."
+"Sellel rakendusel on ka muid versioone, mis samuti kustutatakse. Seda "
+"tegevust ei saa tagasi pöörata."
 
 msgid "This action cannot be undone."
-msgstr "This action cannot be undone."
+msgstr "Seda tegevust ei saa tagasi pöörata."
 
 msgid "Error"
-msgstr "Error"
+msgstr "Viga"
 
 msgid "Failed to delete app"
-msgstr "Failed to delete app"
+msgstr "Rakenduse kustutamine ei õnnestunud"
 
-#, fuzzy
-#| msgid "An error occurred while saving your profile"
 msgid "An error occurred while deleting the app"
-msgstr "Sinu profiili salvestamisel tekkis viga"
+msgstr "Selle rakenduse kustutamisel tekkis viga"
 
 msgid "%{current} / %{max} characters"
-msgstr "%{current} / %{max} characters"
+msgstr "%{current} / %{max} tähemärki"
 
 msgid "Description must be 3072 characters or less"
-msgstr "Description must be 3072 characters or less"
+msgstr "Kirjelduse pikkus võib olla kuni 3072 tähemärki"
 
 msgid "Keywords must be 10 items or less"
-msgstr "Keywords must be 10 items or less"
+msgstr "Märksõnu võib olla kuni 10"
 
-#, fuzzy
-#| msgid "Maximum 200 characters"
 msgid "Maximum 10 keywords"
-msgstr "Kuni 200 tähemärki"
+msgstr "Kuni 10 märksõna"
 
 msgid "AI Usage Disclosure"
 msgstr "AI Usage Disclosure"
 
 msgid "Contains AI generated content and/or code"
-msgstr "Contains AI generated content and/or code"
+msgstr "Sisaldab tehisaru koostatud sisu või lähtekoodi"
 
 msgid "Does not contain AI generated content and/or code"
-msgstr "Does not contain AI generated content and/or code"
+msgstr "Ei sisalda tehisaru koostatud sisu või lähtekoodi"
 
 msgid "Not yet reported"
 msgstr "Not yet reported"
@@ -1121,10 +1054,10 @@ msgid "Revision"
 msgstr "Arvustused"
 
 msgid "AppStream Metainfo"
-msgstr "AppStream Metainfo"
+msgstr "AppStreami metateave"
 
 msgid "AppStream Docs"
-msgstr "AppStream Docs"
+msgstr "AppStreami dokumendid"
 
 msgid ""
 "If your click package includes an AppStream metainfo file (usr/share/"
@@ -1148,7 +1081,7 @@ msgid "More than one file can be uploaded at a time"
 msgstr "More than one file can be uploaded at a time"
 
 msgid "Changelog"
-msgstr "Changelog"
+msgstr "Muudatuste logi"
 
 msgid "Upload"
 msgstr "Upload"
@@ -1157,39 +1090,31 @@ msgid "Return"
 msgstr "Return"
 
 msgid "An unknown error has occurred"
-msgstr "An unknown error has occurred"
+msgstr "Tekkis tundmatu viga"
 
-#, fuzzy
-#| msgid "Networking"
 msgid "Network Error"
-msgstr "Võrgundus"
+msgstr "Võrguühenduse viga"
 
 msgid "Upload Aborted"
-msgstr "Upload Aborted"
+msgstr "Üleslaadimine on katkestatud"
 
-#, fuzzy
-#| msgid "Download"
 msgid "Download Stats"
-msgstr "Laadi alla"
+msgstr "Allalaadimiste statistika"
 
 msgid "Channel"
-msgstr "Channel"
+msgstr "Kanal"
 
 msgid "Arch"
-msgstr "Arch"
+msgstr "Arhitektuur"
 
 msgid "Framework"
-msgstr "Framework"
+msgstr "Taustaraamistik"
 
-#, fuzzy
-#| msgid "Versions"
 msgid "Version"
-msgstr "Versioonid"
+msgstr "Versioon"
 
-#, fuzzy
-#| msgid "Download"
 msgid "Downloads"
-msgstr "Laadi alla"
+msgstr "Allalaadimised"
 
 msgid "Total"
 msgstr "Total"
@@ -1197,39 +1122,29 @@ msgstr "Total"
 msgid "Filter by Type"
 msgstr "Filter by Type"
 
-#, fuzzy
-#| msgid "Site Status"
 msgid "Filter by Status"
-msgstr "Veebisaidi olek"
+msgstr "Filtreeri oleku alusel"
 
-#, fuzzy
-#| msgid "All Types"
 msgid "All Apps"
-msgstr "Kõik tüübid"
+msgstr "Kõik rakendused"
 
-#, fuzzy
-#| msgid "Published Date"
 msgid "Published"
-msgstr "Avaldamise kuupäev"
+msgstr "Avaldatud"
 
-#, fuzzy
-#| msgid "Published Date"
 msgid "Not Published"
-msgstr "Avaldamise kuupäev"
+msgstr "Pole avaldatud"
 
 msgid "Filter by Owner"
-msgstr "Filter by Owner"
+msgstr "Filtreeri omaniku alusel"
 
 msgid "My Apps Only"
-msgstr "My Apps Only"
+msgstr "Vaid minu rakendused"
 
 msgid "Filter by Package Type"
 msgstr "Filter by Package Type"
 
-#, fuzzy
-#| msgid "All Types"
 msgid "All Package Types"
-msgstr "Kõik tüübid"
+msgstr "Kõik pakettide tüübid"
 
 msgid "Click"
 msgstr "Click"
@@ -1240,26 +1155,20 @@ msgstr "Snap"
 msgid "PackageKit"
 msgstr "PackageKit"
 
-#, fuzzy
-#| msgid "Sort by:"
 msgid "Sort by: "
-msgstr "Järjestus:"
+msgstr "Järjestus: "
 
 msgid "Switch to list view"
-msgstr "Switch to list view"
+msgstr "Kasuta loendivaadet"
 
 msgid "Switch to grid view"
-msgstr "Switch to grid view"
+msgstr "Kasuta ruudustikuvaadet"
 
-#, fuzzy
-#| msgid "Total Downloads"
 msgid "Total Downloads:"
-msgstr "Allalaadimisi kokku"
+msgstr "Allalaadimisi kokku:"
 
-#, fuzzy
-#| msgid "Latest Update"
 msgid "Latest:"
-msgstr "Viimane uuendus"
+msgstr "Viimane:"
 
 msgid "Manage your OpenStore profile information"
 msgstr "Halda oma OpenStore'i profiiliteavet"
@@ -1301,7 +1210,7 @@ msgid "Short bio"
 msgstr "Lühike elulugu"
 
 msgid "Description must be 200 characters or less"
-msgstr "Description must be 200 characters or less"
+msgstr "Kirjelduse pikkus võib olla kuni 200 tähemärki"
 
 msgid "Contact Links"
 msgstr "Kontaktide lingid"
@@ -1328,55 +1237,49 @@ msgid "Save"
 msgstr "Salvesta"
 
 msgid "API Key"
-msgstr "API Key"
+msgstr "API-võti"
 
 msgid "Your API Key"
-msgstr "Your API Key"
+msgstr "Sinu API-võti"
 
 msgid "Show API Key"
-msgstr "Show API Key"
+msgstr "Näita API-võtit"
 
 msgid "Hide API Key"
-msgstr "Hide API Key"
+msgstr "Peida API-võti"
 
 msgid "Copy to clipboard"
-msgstr "Copy to clipboard"
+msgstr "Kopeeri lõikelauale"
 
 msgid "Copied!"
-msgstr "Copied!"
+msgstr "Kopeeritud!"
 
 msgid "Keep your API key secure and do not share it with others"
-msgstr "Keep your API key secure and do not share it with others"
+msgstr "Hoia oma API-võtit turvaliselt ja ära jaga seda teistega"
 
 msgid "This key allows access to your account"
-msgstr "This key allows access to your account"
+msgstr "See võti võimaldab ligipääsu sinu kasutajakontole"
 
-#, fuzzy
-#| msgid "OpenStore Badges"
 msgid "OpenStore statistics"
-msgstr "OpenStore'i reklaamsildid"
+msgstr "OpenStore'i statistika"
 
-#, fuzzy
-#| msgid "OpenStore Badges"
 msgid "OpenStore Statistics"
-msgstr "OpenStore'i reklaamsildid"
+msgstr "OpenStore'i statistika"
 
 msgid "Total Apps"
-msgstr "Total Apps"
+msgstr "Rakendusi kokku"
 
 msgid "Apps by Type"
-msgstr "Apps by Type"
+msgstr "Rakendusi tüübi alusel"
 
-#, fuzzy
-#| msgid "Supported Architectures"
 msgid "Apps by Architecture"
-msgstr "Toetatud arhitektuurid"
+msgstr "Rakendused arhitektuuri kaupa"
 
 msgid "Apps by Category"
-msgstr "Apps by Category"
+msgstr "Rakendusi kategooria alusel"
 
 msgid "Apps by Framework"
-msgstr "Apps by Framework"
+msgstr "Rakendusi taustaraamistiku alusel"
 
 msgid "Submit Your App to the OpenStore"
 msgstr "Lisa oma rakendus OpenStore'i"
@@ -1384,10 +1287,6 @@ msgstr "Lisa oma rakendus OpenStore'i"
 msgid "Rules for Submission"
 msgstr "Rakenduse lisamise reeglid"
 
-#, fuzzy
-#| msgid ""
-#| "Apps not requiring manual review can be submitted by logging in with the "
-#| "\\\"Log In\\\" link above."
 msgid ""
 "Apps not requiring manual review can be submitted by logging in with the "
 "\"Log In\" link above."
@@ -1434,12 +1333,6 @@ msgstr ""
 "Saada oma lähtekoodihoidla link koos kompileerimisjuhendiga meie "
 "telegramigruppi."
 
-#, fuzzy
-#| msgid ""
-#| "Give a short explanation why you can't publish the app without extra "
-#| "privileges. No need to go into details, a one liner like \\\"needs to run "
-#| "a daemon in the background\\\" will do. List all the special features you "
-#| "have, if there are more."
 msgid ""
 "Give a short explanation why you can\\'t publish the app without extra "
 "privileges. No need to go into details, a one liner like \"needs to run a "
@@ -1560,8 +1453,6 @@ msgstr ""
 "suurendada õigusi ilma kasutaja teadmata või käivitada pahatahtlikul "
 "eesmärgil toimivaid protsesse."
 
-#, fuzzy
-#| msgid "Submit"
 msgid "Submit App"
 msgstr "Lisa rakendus"
 
@@ -1582,10 +1473,8 @@ msgstr ""
 msgid "App Title"
 msgstr "App Title"
 
-#, fuzzy
-#| msgid "Source Code"
 msgid "Source URL"
-msgstr "Lähtekood"
+msgstr "Lähtekoodi võrguaadress"
 
 msgid "AI Usage"
 msgstr "AI Usage"
