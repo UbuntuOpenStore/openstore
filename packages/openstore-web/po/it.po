@@ -13,902 +13,405 @@ msgstr ""
 "Language: it MIME-Version: 1.0 Content-Type: text/plain; charset=UTF-8 "
 "Content-Transfer-Encoding: 8bit Plural-Forms: nplurals=2; plural=n != 1; X-"
 "Generator: Weblate 4.17-dev\n"
+"POT-Creation-Date: 2026-12-16T04:34:51.742Z\n"
 "PO-Revision-Date: 2026-09-10 03:56+0000\n"
 "Last-Translator: GitLab webhook <noreply-webhook-gitlab@weblate.org>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-web-next/it/>\n"
 "Language: it\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.9.1\n"
-"Content-Transfer-Encoding: 8bit\n"
-
-msgid ""
-"*This app contains NSFW content, to view the description and "
-"screenshots, click the above button."
-msgstr ""
-"*Quest'app contiene contenuti NSFW, per visualizzare la descrizione e le "
-"schermate, clicca il pulsante qui sopra."
-
-msgid "%{name} was successfully deleted"
-msgstr "%{name} è stato eliminato con successo"
-
-msgid "A comma separated list of keywords"
-msgstr "Una lista di parole chiave separate da una virgola"
-
-msgid "About"
-msgstr "A proposito"
-
-msgid "About Us"
-msgstr "Su di noi"
-
-msgid "Accounts"
-msgstr "Account"
-
-#, fuzzy
-#| msgid "Architecture"
-msgid "Add Another Architecture"
-msgstr "Architettura"
-
-msgid "Admin"
-msgstr ""
-
-msgid "All Categories"
-msgstr "Tutte le Categorie"
-
-msgid "All Channels"
-msgstr "Tutti i Canali"
-
-msgid "All Types"
-msgstr "Tutti i Tipi"
-
-msgid "An account is not needed to download or install apps."
-msgstr "Non è richiesto un account per scaricare o installare applicazioni."
-
-msgid "An error occured loading your app data"
-msgstr "Si è verificato un errore durante il caricamento dei dati della tua app"
-
-msgid "An unknown error has occurred"
-msgstr "Si è verificato un errore sconosciuto"
-
-msgid ""
-"And many amazing developers, testers, and users from the OpenStore community!"
-msgstr ""
-"Ed altri fantastici sviluppatori, tester, e utenti dalla comunità di "
-"OpenStore!"
-
-msgid ""
-"Any personal data you decide to give us (e.g. your email address when "
-"registering for an account to upload your apps) "
-"goes no further than us, "
-"and will not be used for anything other than allowing you to maintain your "
-"apps and, in rare cases, "
-"contact you in the event there is an issue with your app. "
-"Additionally, this site uses cookies to keep you logged in to your account."
-msgstr ""
-"Tutti i dati personali che decidi di fornirci (ad es. Il tuo indirizzo email "
-"quando registri un account per caricare le tue app) non verranno ceduti ad "
-"altri, e non verranno utilizzati per altro se non per permetterti di "
-"mantenere le tue app e, in rari casi, contattarti qualora riscontrassimo "
-"problemi con la tua app. Inoltre, questo sito utilizza i cookie per "
-"mantenere l'accesso al tuo account."
-
-msgid "API Key"
-msgstr "Chiave API"
-
-msgid "App"
-msgstr "App"
-
-msgid "App containing or promoting any of the above are strictly prohibited."
-msgstr ""
-"App che contiene o promuove qualsiasi di questi sopra sono severamente "
-"proibite."
-
-msgid "App Name"
-msgstr "Nome dell'App"
-
-msgid "App Stats"
-msgstr "Statistiche dell'App"
-
-msgid "App Submission Tutorial"
-msgstr ""
-
-msgid "App Title"
-msgstr "Titolo dell'app"
-
-msgid "App Type"
-msgstr "Tipo di App"
-
-msgid "App Types"
-msgstr "Tipi di App"
-
-msgid "Apps"
-msgstr "App"
-
-#, fuzzy
-#| msgid ""
-#| "Apps containing gambling involving real world money transactions are not "
-#| "allowed. "
-#| "This includes, but is not limited to, online casinos, betting, and "
-#| "lotteries."
-msgid ""
-"Apps containing gambling involving real world money transactions are not "
-"allowed. "
-"This includes, but is not limited to, online casinos, betting, and "
-"lotteries."
-msgstr ""
-"Non sono consentite app contenenti giochi che utilizzano soldi reali, ed "
-"implicano transazioni di denaro. Questo include, ma non limitato a: casinò "
-"online, scommesse e lotterie."
-
-msgid ""
-"Apps containing or promoting child abuse or child sexual abuse are strictly "
-"prohibited."
-msgstr ""
-"App che contengono o promuovono abusi su minori o abusi sessuali su minori "
-"sono severamente proibite."
-
-#, fuzzy
-#| msgid ""
-#| "Apps containing or promoting gratuitous violence are not allowed. "
-#| "This includes, but is not limited to, violence, terrorism, bomb/weapon "
-#| "making, self harm, and grotesque imagery."
-msgid ""
-"Apps containing or promoting gratuitous violence are not allowed. "
-"This includes, but is not limited to, violence, terrorism, bomb/weapon "
-"making, self harm, and grotesque imagery."
-msgstr ""
-"App che contengono o promuovono violenza gratuita non sono permesse. Questo "
-"include, ma non è limitato a, violenza, terrorismo, creazione di armi/bombe, "
-"autolesionismo e immagini grottesche."
-
-#, fuzzy
-#| msgid ""
-#| "Apps containing or promoting sexually explicit content are not allowed. "
-#| "This includes, but is not limited to, pornography and services promoting "
-#| "sexually explicit content."
-msgid ""
-"Apps containing or promoting sexually explicit content are not allowed. "
-"This includes, but is not limited to, pornography and services promoting "
-"sexually explicit content."
-msgstr ""
-"Non sono permesse app che contengano o promuovano contenuti sessualmente "
-"espliciti. Ciò include, ma non si limita a, pornografia e servizi di "
-"promozione di contenuti sessualmente espliciti."
-
-msgid ""
-"Apps not requiring manual review can be submitted by logging in with the "
-"\"Log In\" link above."
-msgstr ""
-"App che non richiedono la revisione manuale possono essere caricate "
-"accedendo con il link \"Accedi\" in alto."
-
-msgid "Apps promoting illegal activities (based on USA law) are not allowed."
-msgstr ""
-"App che promuovono attività illegali (in base alle leggi USA) non sono "
-"permesse."
-
-msgid ""
-"Apps requiring manual review must be submitted by contacting an admin in our "
-"telegram group."
-msgstr ""
-"Le app che richiedano la revisione manuale devono essere inviate contattando "
-"un amministratore nel nostro gruppo telegram."
-
-#, fuzzy
-#| msgid ""
-#| "Apps that are found to be stealing the users data, trying to escalate "
-#| "their privileges without user consent, "
-#| "or executing malicious process are strictly prohibited."
-msgid ""
-"Apps that are found to be stealing the users data, trying to escalate their "
-"privileges without user consent, "
-"or executing malicious process are strictly prohibited."
-msgstr ""
-"Le app che rubando i dati degli utenti, cercando di aumentare i propri "
-"privilegi senza il consenso dell'utente, o l'esecuzione di processi dannosi "
-"sono severamente proibiti."
-
-msgid ""
-"Apps uploaded to the OpenStore are subject to our submission rules and "
-"content policy. "
-"You can review the rules and policies before uploading your app."
-msgstr ""
-"Le app caricate sul OpenStore sono soggette alle nostre regole di "
-"sottoscrizione e alla nostra politica sui contenuti. Puoi vedere le regole e "
-"la politiche prima di caricare la tua app."
-
-msgid "Arch"
-msgstr ""
-
-msgid "Architecture"
-msgstr "Architettura"
-
-msgid "Audio"
-msgstr "Audio"
-
-msgid "Back"
-msgstr "Indietro"
-
-msgid "Badge"
-msgstr "Badge"
-
-msgid "Badges"
-msgstr "Badge"
-
-msgid "Bluetooth"
-msgstr "Bluetooth"
-
-msgid "Bookmark"
-msgstr ""
-
-msgid "Bookmarks"
-msgstr ""
-
-msgid "Browse"
-msgstr "Sfoglia"
-
-msgid "Browse Apps"
-msgstr "Sfoglia App"
-
-msgid "Bug Tracker"
-msgstr "Bug Tracker"
-
-msgid "Calendar"
-msgstr "Calendario"
-
-msgid "Camera"
-msgstr "Fotocamera"
-
-msgid "Cancel"
-msgstr "Annulla"
-
-msgid "Category"
-msgstr "Categoria"
-
-msgid "Changelog"
-msgstr "novità"
-
-msgid "Channel"
-msgstr "Canale"
-
-msgid "Channels"
-msgstr "Canali"
-
-msgid "Child Endangerment"
-msgstr "Pericolo per bambini"
-
-msgid "Choose a category"
-msgstr "Scegli una categoria"
-
-msgid "Choose a license"
-msgstr "Scegli una licenza"
-
-msgid "Choose a maintainer"
-msgstr "Scegli un manutentore"
-
-msgid "Completed"
-msgstr ""
-
-msgid "Connectivity"
-msgstr "Connettività"
-
-msgid "Contact"
-msgstr "Contatto"
-
-msgid "Contacts"
-msgstr "Contatti"
-
-msgid "Content Exchange"
-msgstr "Scambio di Contenuto"
-
-msgid "Content Exchange Source"
-msgstr "Sorgente di Scambio di Contenuto"
-
-msgid "Contributors"
-msgstr "Contributori"
-
-msgid "Copy to clipboard"
-msgstr "Copia negli appunti"
-
-msgid "Count"
-msgstr "Totale"
-
-msgid "Create"
-msgstr "Crea"
-
-msgid "Debug"
-msgstr "Debug"
-
-msgid "Delete"
-msgstr "Elimina"
-
-msgid "Description"
-msgstr "Descrizione"
-
-msgid "Discovery"
-msgstr "Scopri"
-
-#, fuzzy
-#| msgid "Picture Files"
-msgid "Document Files"
-msgstr "File di immagini"
-
-msgid "Donate"
-msgstr "Dona"
-
-msgid "Donate URL"
-msgstr "URL Donazioni"
-
-msgid "Download"
-msgstr "Scarica"
-
-msgid "Download Stats"
-msgstr "Statistiche sugli Scaricamenti"
-
-msgid "Download the OpenStore App"
-msgstr "Scarica l'app OpenStore"
-
-msgid "Downloads"
-msgstr "Scaricamenti"
-
-msgid "Downloads of the latest version"
-msgstr ""
-
-msgid "Drag and drop to sort screenshots."
-msgstr "Trascina e rilascia per ordinare le schermate."
-
-msgid "Edit"
-msgstr "Modifica"
-
-msgid "Error"
-msgstr "Errore"
-
-msgid "Feeds"
-msgstr "Feed"
-
-#, fuzzy
-#| msgid "File Size"
-msgid "File"
-msgstr "Dimensione File"
-
-msgid "File Upload"
-msgstr "Caricamento File"
-
-msgid "Focal"
-msgstr ""
-
-msgid ""
-"For any questions you may have or help you may need just chat with us in our "
-"telegram group. "
-"You can also submit issues, bugs, and feature requests to our GitLab bug "
-"tracker."
-msgstr ""
-"Per ogni domanda che hai o per chiedere l'aiuto puoi chattare con noi nel "
-"nostro gruppo telegram. Puoi anche inviare problemi, bug e richieste di "
-"funzionalità al nostro bug tracker su GitLab."
-
-msgid "Full System Access"
-msgstr "Accesso al sistema illimitato"
-
-msgid "Gambling"
-msgstr "Gioco d'azzardo"
-
-msgid "Get your badge"
-msgstr "Ottieni il tuo badge"
-
-msgid ""
-"Give a short explanation why you can’t publish the app without extra "
-"privileges. "
-"No need to go into details, a one liner like \"needs to run a daemon in the "
-"background\" will do. "
-"List all the special features you have, if there are more."
-msgstr ""
-"Fornisci una breve spiegazione del perché non puoi pubblicare l'app senza "
-"ulteriori privilegi. Non c'è bisogno di entrare nei dettagli, una sola frase "
-"come \"ha bisogno di eseguire un demone in background\" andrà bene. Elenca "
-"tutte le funzioni speciali che hai, se ce ne sono altre."
-
-msgid "Go back a page"
-msgstr "Vai indietro una pagina"
-
-msgid "Go to the next page"
-msgstr "Vai alla prossima pagina"
-
-msgid "GPL v3 License"
-msgstr "Licenza GPL v3"
-
-msgid "Harassment, Bullying, or Hate Speech"
-msgstr "Discorso di molestie, bullismo o odio"
-
-msgid "History"
-msgstr "Cronologia"
-
-msgid "Icon"
-msgstr "Icona"
-
-msgid "ID"
-msgstr "ID"
-
-msgid ""
-"If an application could be published without manual review if it wouldn’t be "
-"for that one cool feature, "
-"publish a stripped down version! "
-"Not everyone will want to install apps with less confinement."
-msgstr ""
-"Se un applicazione potrebbe essere pubblicata senza revisione manuale se non "
-"fosse per quella fantastica funzionalità, pubblica una versione ridotta! Non "
-"tutti vorranno installare applicazioni senza restrizioni."
-
-msgid "Illegal Activities"
-msgstr "Attività illegali"
-
-msgid "In App Purchases"
-msgstr "Acquisti in-app"
-
-msgid "Info"
-msgstr "Informazioni"
-
-msgid "Install"
-msgstr "Installa"
-
-msgid "Install via the OpenStore app"
-msgstr "Installa tramite app OpenStore"
-
-msgid "Jump to the first page"
-msgstr "Salta alla prima pagina"
-
-msgid "Jump to the last page"
-msgstr "Salta all'ultima pagina"
-
-msgid "Keep Display On"
-msgstr "Mantieni attivo il display"
-
-msgid "Keep your api key private!"
-msgstr "Tieni la tua chiave api privata!"
-
-msgid "Keywords"
-msgstr "Parole chiavi"
-
-msgid "Language"
-msgstr "Lingua"
-
-msgid "Latest Update"
-msgstr "Ultimo Aggiornamento"
-
-msgid "Least Popular"
-msgstr ""
-
-msgid "License"
-msgstr "Licenza"
-
-msgid "Location"
-msgstr "Posizione"
-
-msgid "Locked"
-msgstr ""
-
-msgid "Log In"
-msgstr "Accesso"
-
-msgid "Log in to the OpenStore to be able to manage your apps."
-msgstr "Accedi a OpenStore per poter gestire le tue app."
-
-msgid "Log Out"
-msgstr "Disconnessione"
-
-msgid "Login"
-msgstr "Autenticazione"
-
-msgid "Login to submit your app"
-msgstr "Accedi per inviare la tua app"
-
-msgid "Login via GitHub"
-msgstr "Accedi tramite GitHub"
-
-msgid "Login via GitLab"
-msgstr "Accedi tramite GitLab"
-
-#, fuzzy
-#| msgid "Login via Ubuntu"
-msgid "Login via Ubuntu One"
-msgstr "Accedi tramite Ubuntu"
-
-msgid "Maintainer"
-msgstr "Manutentore"
-
-msgid "Malware"
-msgstr "Malware"
-
-msgid "Manage"
-msgstr "Gestisci"
-
-msgid "Manage Apps"
-msgstr "Gestisci le App"
-
-msgid "Microphone"
-msgstr "Microfono"
-
-msgid "Most Popular"
-msgstr ""
-
-msgid "Music Files"
-msgstr "File musicali"
-
-msgid "Name"
-msgstr "Nome"
-
-msgid "Navigate to the downloads folder"
-msgstr "Passare alla cartella dei download"
-
-msgid "Networking"
-msgstr "Rete"
-
-msgid "New Apps"
-msgstr "Nuove App"
-
-msgid "New Revision"
-msgstr "Nuova revisione"
-
-msgid "New revision for %{channel} was created!"
-msgstr "Nuova revisione per %{channel} è stata creata!"
-
-msgid "New Revision for %{name}"
-msgstr "Nessuna revisione per %{name}"
-
-#, fuzzy
-#| msgid "New revision for %{channel} was created!"
-msgid "New revisions for %{channel} were created!"
-msgstr "Nuova revisione per %{channel} è stata creata!"
-
-msgid "Newest"
-msgstr "Il più recente"
-
-msgid "NFC"
-msgstr ""
-
-msgid "No"
-msgstr "No"
-
-msgid "No apps found."
-msgstr "Nessuna app trovata."
-
-msgid "No longer available"
-msgstr ""
-
-msgid "None"
-msgstr "Nessun"
-
-msgid "Not published"
-msgstr "Non pubblicato/a"
-
-msgid "NSFW"
-msgstr "NSFW"
-
-msgid "NSFW content"
-msgstr "Contenuto NSFW"
-
-#, fuzzy
-#| msgid "Version"
-msgid "Older Versions"
-msgstr "Versione"
-
-msgid "Oldest"
-msgstr "Più vecchio"
-
-msgid "Oldest Update"
-msgstr "Aggiornamento più vecchio"
-
-#, fuzzy
-#| msgid ""
-#| "One of the main goals of the OpenStore is to provide a safe app store for "
-#| "people of all ages. "
-#| "To accomplish this goal we do not allow certain types of app to be "
-#| "published. "
-#| "Failure to follow the guidelines will result in your app being removed. "
-#| "Any account with serious infractions may be subject to termination. "
-#| "The OpenStore team thanks you for helping us promote a better environment "
-#| "for everyone."
-msgid ""
-"One of the main goals of the OpenStore is to provide a safe app store for "
-"people of all ages. "
-"To accomplish this goal we do not allow certain types of app to be "
-"published. "
-"Failure to follow the guidelines will result in your app being removed. "
-"Any account with serious infractions may be subject to termination. "
-"The OpenStore team thanks you for helping us promote a better environment "
-"for everyone."
-msgstr ""
-"Uno degli obiettivi principali di OpenStore è fornire un app store sicuro "
-"per persone di tutte le età. Per raggiungere questo obiettivo non "
-"consentiamo la pubblicazione di determinati tipi di app. La mancata "
-"osservanza delle linee guida comporterà la rimozione dell'app. Qualsiasi "
-"account con gravi infrazioni può essere soggetto a chiusura. Il team "
-"OpenStore ti ringrazia per aiutarci a promuovere un ambiente migliore per "
-"tutti."
-
-msgid ""
-"Only open source applications allowed for manual review: "
-"As the applications might have arbitrary access to the device, every "
-"manually reviewed app will get a source code review."
-msgstr ""
-"Solo le applicazioni open source sono consentite per la revisione manuale: "
-"Poiché le applicazioni potrebbero avere un accesso arbitrario al "
-"dispositivo, ogni app revisionata manualmente riceverà una revisione del "
-"codice sorgente."
-
-#, fuzzy
-#| msgid ""
-#| "Only YouTube videos are supported at this time. Make sure the url is for "
-#| "the embedded video!"
-msgid ""
-"Only YouTube and Odysee videos are supported at this time. Make sure the url "
-"is for the embedded video!"
-msgstr ""
-"Al momento solo i video YouTube sono supportati. Accertati che lo url é per "
-"un video \"embedded\"!"
-
-msgid "Open the terminal app"
-msgstr "Apri l'app terminale"
-
-msgid "OpenStore API/Server Contributors"
-msgstr "OpenStore API / Collaboratori server"
-
-msgid "OpenStore App Content Policy"
-msgstr "Politica sui contenuti dell'app OpenStore"
-
-msgid "OpenStore App Contributors"
-msgstr "Collaboratori dell'app OpenStore"
-
-msgid "OpenStore Badges"
-msgstr "Badge OpenStore"
-
-msgid "OpenStore group on Telegram"
-msgstr "Gruppo OpenStore su Telegram"
-
-msgid "OpenStore source on GitLab"
-msgstr "OpenStore codice sorgente su GitLab"
-
-msgid "OpenStore Website Contributors"
-msgstr "OpenStore Website volontari"
-
-msgid "Override Type"
-msgstr ""
-
-msgid "Package Info"
-msgstr "Info pacchetto"
-
-msgid "Page Not Found"
-msgstr "Pagina non trovata"
-
-msgid "Permissions"
-msgstr "Autorizzazioni"
-
-msgid "Picture Files"
-msgstr "File di immagini"
-
-msgid "Presentation"
-msgstr "Presentazione"
-
-msgid "Processing"
-msgstr ""
-
-msgid "Prohibited Apps"
-msgstr "App proibite"
-
-msgid "Promote your app on the OpenStore!"
-msgstr "Promuovi la tua app sull'OpenStore!"
-
-msgid ""
-"Promote your app on the OpenStore! Add these badges to your website, "
-"code repository, social media, or anywhere on the internet. The badges "
-"are available in several different languages and in both PNG and SVG "
-"formats."
-msgstr ""
-"Promuovi la tua app su OpenStore! Aggiungi questi badge al tuo sito Web, "
-"repository di codice, social media o ovunque su Internet. I badge sono "
-"disponibili in diverse lingue e nei formati PNG e SVG."
-
-msgid "Public Link"
-msgstr "Collegamento pubblico"
-
-msgid "Publish"
-msgstr "Pubblica"
-
-msgid "Published"
-msgstr "pubblicato"
-
-msgid "Published Date"
-msgstr "data di pubblicazione"
-
-#, fuzzy
-#| msgid "Published"
-msgid "Publisher"
-msgstr "pubblicato"
-
-msgid "Push Notifications"
-msgstr "Notifiche Push"
-
-#, fuzzy
-#| msgid "Read Picture Files"
-msgid "Read Document Files"
-msgstr "Leggere file di immagini"
-
-msgid "Read Music Files"
-msgstr "Leggere file musicali"
-
-msgid "Read Picture Files"
-msgstr "Leggere file di immagini"
-
-msgid "Read Video Files"
-msgstr "Leggere file video"
-
-msgid "Relevance"
-msgstr "Rilevanza"
 
 msgid "Report an Issue"
 msgstr "Riporta un Problema"
 
-msgid "Restricted permission"
-msgstr "Permissioni ristrette"
+msgid "Chat with us on Telegram"
+msgstr "Conversa con noi su Telegram"
 
-msgid "Review Exceptions"
-msgstr ""
-
-#, fuzzy
-#| msgid "Webview"
-msgid "Reviews"
-msgstr "Webview"
-
-msgid "Revision"
-msgstr "Revisione"
-
-msgid "RSS Feeds"
-msgstr "RSS Feeds"
-
-msgid "Rules for Submission"
-msgstr "Regole per l'invio"
-
-msgid "Rules for Submissions Requiring Manual Review"
-msgstr "Regole per l'invio. Richiede revisione manuale"
-
-msgid "Run the command:"
-msgstr "Esegui il comando:"
-
-msgid "Save"
-msgstr "Salva"
-
-msgid "Screenshots"
-msgstr "Schermate"
-
-msgid "Screenshots (Limit 5)"
-msgstr "Screenshots (Limite 5)"
-
-msgid "Search"
-msgstr "Cerca"
-
-msgid ""
-"Send us a link to a repository for your app to our telegram group along with "
-"some instructions on how to build it."
-msgstr ""
-"Inviaci un link a un repository per la tua app al nostro gruppo di telegram, "
-"insieme ad alcune istruzioni su come compilarla."
-
-msgid "Sensors"
-msgstr "Sensori"
-
-msgid "Sexually Explicit Content"
-msgstr "Contenuti sessuali espliciti"
-
-#, fuzzy
-#| msgid "New Revision"
-msgid "Show All Revisions"
-msgstr "Nuova revisione"
-
-msgid "Show NSFW Content"
-msgstr "Mostra contenuto NSFW"
+msgid "Code of Conduct"
+msgstr "Code of Conduct"
 
 msgid "Site Status"
 msgstr "Stato Sito"
 
-msgid "Sort By"
-msgstr "Ordina Per"
-
-msgid "Source"
-msgstr "Sorgente"
-
-#, fuzzy
-#| msgid "Source"
-msgid "Source Code"
-msgstr "Sorgente"
-
-msgid "Source URL"
-msgstr "URL Sorgente"
-
 msgid "Stats"
 msgstr "Statistiche"
 
-msgid "Status"
-msgstr "Stato"
+#, fuzzy
+#| msgid "Search"
+msgid "Search..."
+msgstr "Cerca"
 
 msgid "Submit"
 msgstr "Invia"
 
-msgid "Submit App"
-msgstr "Invia App"
+msgid "Browse"
+msgstr "Sfoglia"
 
-msgid "Submit your app"
-msgstr "Invia la tua app"
+#, fuzzy
+#| msgid "All Categories"
+msgid "Categories"
+msgstr "Tutte le Categorie"
 
-msgid "Success"
-msgstr "Riuscito"
+msgid "About"
+msgstr "A proposito"
 
-msgid "Support"
-msgstr "Supporto"
+msgid "Profile"
+msgstr "Profile"
 
-msgid "Support URL"
-msgstr "URL Supporto"
+msgid "Manage Apps"
+msgstr "Gestisci le App"
 
-msgid "Tag Line"
-msgstr "Tag Linea"
+msgid "Logout"
+msgstr "Logout"
 
-msgid "Telegram"
-msgstr ""
+msgid "Login"
+msgstr "Autenticazione"
 
-msgid "Terms"
-msgstr "Termini"
+#, fuzzy
+#| msgid "Violence"
+msgid "Cartoon Violence"
+msgstr "Violenza"
 
-msgid "The app you are looking for has been removed or does not exist"
-msgstr "L' App che stai cercando è stata rimossa o non esiste"
+#, fuzzy
+#| msgid "Violence"
+msgid "Fantasy Violence"
+msgstr "Violenza"
+
+#, fuzzy
+#| msgid "Violence"
+msgid "Realistic Violence"
+msgstr "Violenza"
+
+msgid "Bloodshed"
+msgstr "Bloodshed"
+
+#, fuzzy
+#| msgid "Violence"
+msgid "Sexual Violence"
+msgstr "Violenza"
+
+#, fuzzy
+#| msgid "Description"
+msgid "Desecration"
+msgstr "Descrizione"
+
+msgid "Human Slavery"
+msgstr "Human Slavery"
+
+msgid "Alcohol"
+msgstr "Alcohol"
+
+msgid "Narcotics"
+msgstr "Narcotics"
+
+msgid "Tobacco"
+msgstr "Tobacco"
+
+msgid "Nudity"
+msgstr "Nudity"
+
+msgid "Sexual Themes"
+msgstr "Sexual Themes"
+
+msgid "Profanity"
+msgstr "Profanity"
+
+msgid "Humor"
+msgstr "Humor"
+
+#, fuzzy
+#| msgid "Description"
+msgid "Discrimination"
+msgstr "Descrizione"
+
+msgid "Online Text Messaging"
+msgstr "Online Text Messaging"
+
+msgid "Information Sharing"
+msgstr "Information Sharing"
+
+#, fuzzy
+#| msgid "Media & Video"
+msgid "Audio & Video Chat"
+msgstr "Multimedia e video"
+
+#, fuzzy
+#| msgid "Location"
+msgid "Location Sharing"
+msgstr "Posizione"
+
+#, fuzzy
+#| msgid "Content Exchange"
+msgid "Contact Sharing"
+msgstr "Scambio di Contenuto"
+
+#, fuzzy
+#| msgid "In App Purchases"
+msgid "In-App Purchases"
+msgstr "Acquisti in-app"
+
+msgid "Advertising"
+msgstr "Advertising"
+
+msgid "Gambling"
+msgstr "Gioco d'azzardo"
+
+msgid "Cartoon characters in unsafe situations"
+msgstr "Cartoon characters in unsafe situations"
+
+msgid "Cartoon characters in aggressive conflict"
+msgstr "Cartoon characters in aggressive conflict"
+
+msgid "Cartoon characters showing graphic violence"
+msgstr "Cartoon characters showing graphic violence"
+
+msgid "Fantasy characters in unsafe situations"
+msgstr "Fantasy characters in unsafe situations"
+
+msgid "Fantasy characters in aggressive conflict"
+msgstr "Fantasy characters in aggressive conflict"
+
+msgid "Fantasy characters with graphic violence"
+msgstr "Fantasy characters with graphic violence"
+
+msgid "Realistic characters in unsafe situations"
+msgstr "Realistic characters in unsafe situations"
+
+msgid "Realistic characters in depictions of aggressive conflict"
+msgstr "Realistic characters in depictions of aggressive conflict"
+
+msgid "Realistic characters with graphic violence"
+msgstr "Realistic characters with graphic violence"
+
+msgid "Unrealistic bloodshed"
+msgstr "Unrealistic bloodshed"
+
+msgid "Realistic bloodshed"
+msgstr "Realistic bloodshed"
+
+msgid "Depictions of bloodshed and the mutilation of body parts"
+msgstr "Depictions of bloodshed and the mutilation of body parts"
+
+msgid "Rape or other violent sexual behavior"
+msgstr "Rape or other violent sexual behavior"
+
+msgid "Visible dead human remains"
+msgstr "Visible dead human remains"
+
+msgid "Dead human remains that are exposed to the elements"
+msgstr "Dead human remains that are exposed to the elements"
 
 msgid ""
-"The apps available for download from the OpenStore have their own licensing "
-"and terms. "
-"Consult each individual app's page for more information."
+"Graphic depictions of desecration of human bodies, for example being eaten "
+"by wild animals"
 msgstr ""
-"Le app disponibili per il download dall'OpenStore hanno le proprie "
-"concessioni e condizioni. Consulta la pagina di ogni singola app per "
-"ulteriori informazioni."
+"Graphic depictions of desecration of human bodies, for example being eaten "
+"by wild animals"
 
-msgid "The changes to %{name} were saved!"
-msgstr "Le modifiche %{name} sono state salvate!"
+msgid "Depictions or references to historical slavery"
+msgstr "Depictions or references to historical slavery"
+
+msgid "Depictions of modern-day slavery"
+msgstr "Depictions of modern-day slavery"
+
+msgid "Graphic depictions of modern-day slavery"
+msgstr "Graphic depictions of modern-day slavery"
+
+msgid "References to alcoholic beverages"
+msgstr "References to alcoholic beverages"
+
+msgid "Use of alcoholic beverages"
+msgstr "Use of alcoholic beverages"
+
+msgid "References to illicit drugs"
+msgstr "References to illicit drugs"
+
+msgid "Use of illicit drugs"
+msgstr "Use of illicit drugs"
+
+msgid "References to tobacco products"
+msgstr "References to tobacco products"
+
+msgid "Use of tobacco products"
+msgstr "Use of tobacco products"
+
+msgid "Brief artistic nudity"
+msgstr "Brief artistic nudity"
+
+msgid "Prolonged nudity"
+msgstr "Prolonged nudity"
+
+msgid "Explicit nudity showing nipples or sexual organs"
+msgstr "Explicit nudity showing nipples or sexual organs"
+
+msgid "Provocative references or depictions"
+msgstr "Provocative references or depictions"
+
+msgid "Sexual references or depictions"
+msgstr "Sexual references or depictions"
+
+msgid "Graphic sexual behavior"
+msgstr "Graphic sexual behavior"
+
+msgid "Mild or infrequent use of profanity"
+msgstr "Mild or infrequent use of profanity"
+
+msgid "Moderate use of profanity"
+msgstr "Moderate use of profanity"
+
+msgid "Strong or frequent use of profanity"
+msgstr "Strong or frequent use of profanity"
+
+msgid "Slapstick humor"
+msgstr "Slapstick humor"
+
+msgid "Vulgar or bathroom humor"
+msgstr "Vulgar or bathroom humor"
+
+msgid "Mature or sexual humor"
+msgstr "Mature or sexual humor"
+
+msgid "Negativity towards a specific group of people, e.g. ethnic jokes"
+msgstr "Negativity towards a specific group of people, e.g. ethnic jokes"
 
 msgid ""
-"The OpenStore a non-profit volunteer project. "
-"Although every effort is made to ensure that everything in the repository is "
-"safe to install, you use it AT YOUR OWN RISK. "
-"Apps uploaded to the OpenStore will be subject to an automated review "
-"process or "
-"a manual review process to check for potential security or privacy issues. "
-"This checking is far from exhaustive though, and there are no guarantees."
+"Discrimination designed to cause emotional harm, e.g. racism or homophobia"
 msgstr ""
-"OpenStore è un progetto di volontariato senza scopo di lucro. Anche se viene "
-"fatto ogni sforzo per garantire che tutto nel repository sia sicuro da "
-"installare, lo si utilizza A PROPRIO RISCHIO. Le app caricate su OpenStore "
-"saranno soggette a un processo di revisione automatizzato o un processo di "
-"revisione manuale per verificare potenziali problemi di sicurezza o privacy. "
-"Questo controllo è tutt'altro che esaustivo e non ci sono garanzie."
+"Discrimination designed to cause emotional harm, e.g. racism or homophobia"
+
+msgid "Explicit discrimination based on gender, sexuality, race or religion"
+msgstr "Explicit discrimination based on gender, sexuality, race or religion"
+
+msgid "User-to-user interactions without chat functionality"
+msgstr "User-to-user interactions without chat functionality"
+
+msgid "Moderated messaging between users"
+msgstr "Moderated messaging between users"
+
+msgid "Uncontrolled chat functionality between users"
+msgstr "Uncontrolled chat functionality between users"
+
+msgid "Using any online API, e.g. a user-counter"
+msgstr "Using any online API, e.g. a user-counter"
+
+msgid "Sharing diagnostic data not identifiable to the user"
+msgstr "Sharing diagnostic data not identifiable to the user"
+
+msgid "Sharing information identifiable to the user, e.g. crash dumps"
+msgstr "Sharing information identifiable to the user, e.g. crash dumps"
+
+msgid "Moderated audio or video chat between users"
+msgstr "Moderated audio or video chat between users"
+
+msgid "Uncontrolled audio or video chat between users"
+msgstr "Uncontrolled audio or video chat between users"
+
+msgid "Sharing physical location to other users"
+msgstr "Sharing physical location to other users"
+
+msgid "Sharing contact details with other users"
+msgstr "Sharing contact details with other users"
+
+msgid "Users are encouraged to donate real money, e.g. using Patreon"
+msgstr "Users are encouraged to donate real money, e.g. using Patreon"
 
 msgid ""
-"The OpenStore app is installed by default on the UBports builds of Ubuntu "
-"Touch. "
-"But if you need to install the OpenStore manually, follow these steps:"
+"Ability to spend real money in-app, e.g. buying new content or new levels"
 msgstr ""
-"L'app OpenStore è installata per impostazione predefinita sulle build "
-"UBports di Ubuntu Touch. Ma se è necessario installare OpenStore "
-"manualmente, attenersi alla seguente procedura:"
+"Ability to spend real money in-app, e.g. buying new content or new levels"
 
-msgid "The OpenStore is made possible by many amazing contributors:"
-msgstr "OpenStore è reso possibile da molti straordinari collaboratori:"
+msgid "Product placement, e.g. billboards in a football game"
+msgstr "Product placement, e.g. billboards in a football game"
+
+msgid "Explicit references to specific brands or trademarked products"
+msgstr "Explicit references to specific brands or trademarked products"
+
+msgid "Users are encouraged to purchase specific real-world items"
+msgstr "Users are encouraged to purchase specific real-world items"
+
+msgid "Gambling on random events using tokens or credits"
+msgstr "Gambling on random events using tokens or credits"
+
+msgid "Gambling using fictional money"
+msgstr "Gambling using fictional money"
+
+msgid "Gambling using real money"
+msgstr "Gambling using real money"
+
+msgid "Mild"
+msgstr "Mild"
+
+msgid "Moderate"
+msgstr "Moderate"
+
+msgid "Intense"
+msgstr "Intense"
+
+#, fuzzy
+#| msgid "Content Exchange"
+msgid "Content Rating"
+msgstr "Scambio di Contenuto"
+
+msgid "This app has not been rated"
+msgstr "This app has not been rated"
+
+#, fuzzy
+#| msgid "All Types"
+msgid "All Ages"
+msgstr "Tutti i Tipi"
+
+msgid "No concerning content"
+msgstr "No concerning content"
+
+msgid "Self reported rating using Open Age Rating Service"
+msgstr "Self reported rating using Open Age Rating Service"
+
+msgid "Reviewed %{date} for version %{version}"
+msgstr "Reviewed %{date} for version %{version}"
+
+#, fuzzy
+#| msgid "Version"
+msgid "(older version)"
+msgstr "Versione"
+
+msgid "The open source app store for Ubuntu Touch"
+msgstr "The open source app store for Ubuntu Touch"
+
+#, fuzzy
+#| msgid "Page Not Found"
+msgid "Not Found"
+msgstr "Pagina non trovata"
 
 msgid ""
-"The OpenStore is the official app store for Ubuntu Touch. "
-"It is an open source project run by a team of volunteers with help from the "
-"community. "
-"You can discover and install new apps on your Ubuntu Touch device. "
-"You can also upload and manage your own apps for publication. "
-"The OpenStore encourages the apps published within to be open source, but "
-"also accepts proprietary apps."
+"The app or page you are looking for could not be found. Try using the search "
+"bar."
+msgstr ""
+"The app or page you are looking for could not be found. Try using the search "
+"bar."
+
+#, fuzzy
+#| msgid "Download the OpenStore App"
+msgid "About the OpenStore"
+msgstr "Scarica l'app OpenStore"
+
+#, fuzzy
+#| msgid ""
+#| "The OpenStore is the official app store for Ubuntu Touch. It is an open "
+#| "source project run by a team of volunteers with help from the community. "
+#| "You can discover and install new apps on your Ubuntu Touch device. You "
+#| "can also upload and manage your own apps for publication. The OpenStore "
+#| "encourages the apps published within to be open source, but also accepts "
+#| "proprietary apps."
+msgid ""
+"The OpenStore is the official app repository for Ubuntu Touch. It is an open "
+"source project run by a team of volunteers with help from the community. You "
+"can discover and install new apps on your Ubuntu Touch device. You can also "
+"upload and manage your own apps for publication. The OpenStore encourages "
+"the apps published within to be open source, but also accepts proprietary "
+"apps."
 msgstr ""
 "OpenStore è l'app store ufficiale per Ubuntu Touch. È un progetto open "
 "source gestito da un team di volontari con l'aiuto della comunità. Puoi "
@@ -918,18 +421,146 @@ msgstr ""
 "proprietarie."
 
 msgid ""
-"The OpenStore respects your privacy. "
-"We don't track you or your device. "
-"You do not need an account to download and install apps and we do not track "
-"your downloads. "
-"For developer information we count the number of downloads per app "
-"revision. "
+"The OpenStore is the official app repository for Ubuntu Touch and also a "
+"software manager for any Debian based Linux distribution. It is an open "
+"source project run by a team of volunteers with help from the community."
+msgstr ""
+"The OpenStore is the official app repository for Ubuntu Touch and also a "
+"software manager for any Debian based Linux distribution. It is an open "
+"source project run by a team of volunteers with help from the community."
+
+msgid "Learn more about Ubuntu Touch"
+msgstr "Learn more about Ubuntu Touch"
+
+msgid "Badges"
+msgstr "Badge"
+
+msgid "Promote your app on the OpenStore!"
+msgstr "Promuovi la tua app sull'OpenStore!"
+
+msgid "Get your badge"
+msgstr "Ottieni il tuo badge"
+
+msgid "Install"
+msgstr "Installa"
+
+msgid ""
+"The OpenStore app is installed by default on the UBports builds of Ubuntu "
+"Touch. But if you need to install the OpenStore manually, follow these steps:"
+msgstr ""
+"L'app OpenStore è installata per impostazione predefinita sulle build "
+"UBports di Ubuntu Touch. Ma se è necessario installare OpenStore "
+"manualmente, attenersi alla seguente procedura:"
+
+msgid "Download the OpenStore App"
+msgstr "Scarica l'app OpenStore"
+
+#, fuzzy
+#| msgid "Open the terminal app"
+msgid "Open the terminal app on your Ubuntu Touch device"
+msgstr "Apri l'app terminale"
+
+msgid "Navigate to the downloads folder"
+msgstr "Passare alla cartella dei download"
+
+msgid "Run the command:"
+msgstr "Esegui il comando:"
+
+msgid "Contact"
+msgstr "Contatto"
+
+msgid ""
+"For any questions you may have or help you may need just chat with us in our "
+"telegram group. You can also submit issues, bugs, and feature requests to "
+"our GitLab bug tracker."
+msgstr ""
+"Per ogni domanda che hai o per chiedere l'aiuto puoi chattare con noi nel "
+"nostro gruppo telegram. Puoi anche inviare problemi, bug e richieste di "
+"funzionalità al nostro bug tracker su GitLab."
+
+msgid "OpenStore group on Telegram"
+msgstr "Gruppo OpenStore su Telegram"
+
+msgid "Bug Tracker"
+msgstr "Bug Tracker"
+
+msgid "License"
+msgstr "Licenza"
+
+#, fuzzy
+#| msgid ""
+#| "The source code for OpenStore related projects is available under the GPL "
+#| "v3. You can find the code on the OpenStore GitLab page."
+msgid ""
+"The source code for OpenStore related projects is available under the GPL v3 "
+"and AGPL. You can find the code on the OpenStore GitLab page."
+msgstr ""
+"Il codice sorgente per i progetti correlati a OpenStore è disponibile sotto "
+"GPL v3. Puoi trovare il codice nella pagina GitLab di OpenStore."
+
+msgid "GPL v3 License"
+msgstr "Licenza GPL v3"
+
+#, fuzzy
+#| msgid "GPL v3 License"
+msgid "AGPL License"
+msgstr "Licenza GPL v3"
+
+msgid "OpenStore source on GitLab"
+msgstr "OpenStore codice sorgente su GitLab"
+
+msgid ""
+"The apps available for download from the OpenStore have their own licensing "
+"and terms. Consult each individual app's page for more information."
+msgstr ""
+"Le app disponibili per il download dall'OpenStore hanno le proprie "
+"concessioni e condizioni. Consulta la pagina di ogni singola app per "
+"ulteriori informazioni."
+
+msgid "Terms"
+msgstr "Termini"
+
+msgid ""
+"The OpenStore a non-profit volunteer project. Although every effort is made "
+"to ensure that everything in the repository is safe to install, you use it "
+"AT YOUR OWN RISK. Apps uploaded to the OpenStore will be subject to an "
+"automated review process or a manual review process to check for potential "
+"security or privacy issues. This checking is far from exhaustive though, and "
+"there are no guarantees."
+msgstr ""
+"OpenStore è un progetto di volontariato senza scopo di lucro. Anche se viene "
+"fatto ogni sforzo per garantire che tutto nel repository sia sicuro da "
+"installare, lo si utilizza A PROPRIO RISCHIO. Le app caricate su OpenStore "
+"saranno soggette a un processo di revisione automatizzato o un processo di "
+"revisione manuale per verificare potenziali problemi di sicurezza o privacy. "
+"Questo controllo è tutt'altro che esaustivo e non ci sono garanzie."
+
+msgid ""
+"The OpenStore respects your privacy. We don't track you or your device. You "
+"do not need an account to download and install apps and we do not track your "
+"downloads."
+msgstr ""
+"The OpenStore respects your privacy. We don't track you or your device. You "
+"do not need an account to download and install apps and we do not track your "
+"downloads."
+
+#, fuzzy
+#| msgid ""
+#| "The OpenStore respects your privacy. We don't track you or your device. "
+#| "You do not need an account to download and install apps and we do not "
+#| "track your downloads. For developer information we count the number of "
+#| "downloads per app revision. Information about your device (the cpu "
+#| "architecture, framework versions, OS version, and OS language) are sent "
+#| "to the server to allow it to filter apps to only what you can install and "
+#| "present your native language where possible. This information is not "
+#| "logged or stored and cannot be used to uniquely identify you."
+msgid ""
+"For developer information we count the number of downloads per app revision. "
 "Information about your device (the cpu architecture, framework versions, OS "
-"version, and OS language) "
-"are sent to the server to allow it to filter apps to only what you can "
-"install and present your native language where possible. "
-"This information is not logged or stored and cannot be used to uniquely "
-"identify you."
+"version, and OS language) are sent to the server to allow it to filter apps "
+"to only what you can install and present your native language where "
+"possible. This information is not logged or stored and cannot be used to "
+"uniquely identify you."
 msgstr ""
 "OpenStore rispetta la tua privacy. Non tracciamo né te né il tuo "
 "dispositivo. Non è necessario un account per scaricare e installare app e "
@@ -942,74 +573,436 @@ msgstr ""
 "vengono registrate o memorizzate e non possono essere utilizzate per "
 "identificarti in modo univoco."
 
-msgid "The page you are looking for has been removed or does not exist"
-msgstr "La pagina che stai cercando è stata rimossa o non esiste"
-
+#, fuzzy
+#| msgid ""
+#| "Any personal data you decide to give us (e.g. your email address when "
+#| "registering for an account to upload your apps) goes no further than us, "
+#| "and will not be used for anything other than allowing you to maintain "
+#| "your apps and, in rare cases, contact you in the event there is an issue "
+#| "with your app. Additionally, this site uses cookies to keep you logged in "
+#| "to your account."
 msgid ""
-"The source code for OpenStore related projects is available under the GPL "
-"v3. "
-"You can find the code on the OpenStore GitLab page."
+"Any personal data you decide to give us (e.g. your email address when "
+"registering for an account to upload your apps or leave a review) goes no "
+"further than us, and will not be used for anything other than allowing you "
+"to maintain your apps and, in rare cases, contact you in the event there is "
+"an issue with your app. Additionally, this site uses cookies to keep you "
+"logged in to your account."
 msgstr ""
-"Il codice sorgente per i progetti correlati a OpenStore è disponibile sotto "
-"GPL v3. Puoi trovare il codice nella pagina GitLab di OpenStore."
+"Tutti i dati personali che decidi di fornirci (ad es. Il tuo indirizzo email "
+"quando registri un account per caricare le tue app) non verranno ceduti ad "
+"altri, e non verranno utilizzati per altro se non per permetterti di "
+"mantenere le tue app e, in rari casi, contattarti qualora riscontrassimo "
+"problemi con la tua app. Inoltre, questo sito utilizza i cookie per "
+"mantenere l'accesso al tuo account."
 
+#, fuzzy
+#| msgid ""
+#| "Any personal data you decide to give us (e.g. your email address when "
+#| "registering for an account to upload your apps) goes no further than us, "
+#| "and will not be used for anything other than allowing you to maintain "
+#| "your apps and, in rare cases, contact you in the event there is an issue "
+#| "with your app. Additionally, this site uses cookies to keep you logged in "
+#| "to your account."
 msgid ""
-"There was an error trying to find this app, please refresh and try again."
+"Any personal data you decide to give us (e.g. your email address when "
+"registering for an account to leave a review) goes no further than us. "
+"Additionally, this site uses cookies to keep you logged in to your account."
 msgstr ""
-"Si è verificato un errore durante il tentativo di trovare questa app. "
-"Aggiorna e riprova."
+"Tutti i dati personali che decidi di fornirci (ad es. Il tuo indirizzo email "
+"quando registri un account per caricare le tue app) non verranno ceduti ad "
+"altri, e non verranno utilizzati per altro se non per permetterti di "
+"mantenere le tue app e, in rari casi, contattarti qualora riscontrassimo "
+"problemi con la tua app. Inoltre, questo sito utilizza i cookie per "
+"mantenere l'accesso al tuo account."
 
 msgid ""
-"There was an error trying to load the app list, please refresh and try again."
+"Apps uploaded to the OpenStore are subject to our submission rules and "
+"content policy. You can review the rules and policies before uploading your "
+"app."
+msgstr ""
+"Le app caricate sul OpenStore sono soggette alle nostre regole di "
+"sottoscrizione e alla nostra politica sui contenuti. Puoi vedere le regole e "
+"la politiche prima di caricare la tua app."
+
+msgid "Submit your app"
+msgstr "Invia la tua app"
+
+msgid "UBports Code of Conduct"
+msgstr "UBports Code of Conduct"
+
+msgid "App Submission Tutorial"
+msgstr ""
+
+msgid "Contributors"
+msgstr "Contributori"
+
+msgid "The OpenStore is made possible by many amazing contributors:"
+msgstr "OpenStore è reso possibile da molti straordinari collaboratori:"
+
+msgid "OpenStore API/Server Contributors"
+msgstr "OpenStore API / Collaboratori server"
+
+msgid "OpenStore Website Contributors"
+msgstr "OpenStore Website volontari"
+
+msgid "OpenStore App Contributors"
+msgstr "Collaboratori dell'app OpenStore"
+
+msgid ""
+"And many amazing developers, testers, and users from the OpenStore community!"
+msgstr ""
+"Ed altri fantastici sviluppatori, tester, e utenti dalla comunità di "
+"OpenStore!"
+
+msgid "Accounts"
+msgstr "Account"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Calendar"
+msgstr "Calendario"
+
+msgid "Camera"
+msgstr "Fotocamera"
+
+msgid "Connectivity"
+msgstr "Connettività"
+
+msgid "Contacts"
+msgstr "Contatti"
+
+msgid "Content Exchange Source"
+msgstr "Sorgente di Scambio di Contenuto"
+
+msgid "Content Exchange"
+msgstr "Scambio di Contenuto"
+
+msgid "Debug"
+msgstr "Debug"
+
+#, fuzzy
+#| msgid "Read Picture Files"
+msgid "Read Document Files"
+msgstr "Leggere file di immagini"
+
+#, fuzzy
+#| msgid "Picture Files"
+msgid "Document Files"
+msgstr "File di immagini"
+
+msgid "History"
+msgstr "Cronologia"
+
+msgid "In App Purchases"
+msgstr "Acquisti in-app"
+
+msgid "Keep Display On"
+msgstr "Mantieni attivo il display"
+
+msgid "Location"
+msgstr "Posizione"
+
+msgid "Microphone"
+msgstr "Microfono"
+
+msgid "Read Music Files"
+msgstr "Leggere file musicali"
+
+msgid "Music Files"
+msgstr "File musicali"
+
+msgid "NFC"
+msgstr ""
+
+msgid "Networking"
+msgstr "Rete"
+
+msgid "Read Picture Files"
+msgstr "Leggere file di immagini"
+
+msgid "Picture Files"
+msgstr "File di immagini"
+
+msgid "Push Notifications"
+msgstr "Notifiche Push"
+
+msgid "Sensors"
+msgstr "Sensori"
+
+msgid "User Metrics"
+msgstr "Metriche utente"
+
+msgid "Read Video Files"
+msgstr "Leggere file video"
+
+msgid "Video Files"
+msgstr "File video"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Webview"
+msgstr "Webview"
+
+msgid "Full System Access"
+msgstr "Accesso al sistema illimitato"
+
+#, fuzzy
+#| msgid "Permissions"
+msgid "Unknown Permissions"
+msgstr "Autorizzazioni"
+
+msgid "Contains AI-generated content and/or code (reported by publisher)."
+msgstr "Contains AI-generated content and/or code (reported by publisher)."
+
+msgid ""
+"Does not contain AI-generated content and/or code (reported by publisher)."
+msgstr ""
+"Does not contain AI-generated content and/or code (reported by publisher)."
+
+msgid "Not reported by the publisher."
+msgstr "Not reported by the publisher."
+
+msgid "New!"
+msgstr "New!"
+
+msgid "App"
+msgstr "App"
+
+msgid "Bookmark"
+msgstr ""
+
+msgid "Web App"
+msgstr "Applicazione Web"
+
+msgid "Download"
+msgstr "Scarica"
+
+#, fuzzy
+#| msgid "Download"
+msgid "Download %{app}"
+msgstr "Scarica"
+
+#, fuzzy
+#| msgid "Version"
+msgid "Older versions"
+msgstr "Versione"
+
+msgid "Install via the OpenStore app"
+msgstr "Installa tramite app OpenStore"
+
+msgid "AI usage"
+msgstr "AI usage"
+
+#, fuzzy
+#| msgid ""
+#| "*This app contains NSFW content, to view the description and screenshots, "
+#| "click the above button."
+msgid "This app contains NSFW content, to click to reveal the screenshots."
+msgstr ""
+"*Quest'app contiene contenuti NSFW, per visualizzare la descrizione e le "
+"schermate, clicca il pulsante qui sopra."
+
+#, fuzzy
+#| msgid "About Us"
+msgid "About %{app}"
+msgstr "Su di noi"
+
+#, fuzzy
+#| msgid "Content Exchange"
+msgid "Recent Changes"
+msgstr "Scambio di Contenuto"
+
+msgid "Permissions"
+msgstr "Autorizzazioni"
+
+#, fuzzy
+#| msgid "Restricted permission"
+msgid "Unrestricted write access to:"
+msgstr "Permissioni ristrette"
+
+msgid "Unrestricted read access to:"
+msgstr ""
+
+#, fuzzy
+#| msgid "Permissions"
+msgid "No permissions needed"
+msgstr "Autorizzazioni"
+
+msgid "Proprietary"
+msgstr "Proprietary"
+
+msgid ""
+"This app's source code is not available and has not been reviewed by the "
+"community. There is no accountability for what this app does or how it is "
+"developed. Please install at your own risk"
+msgstr ""
+"This app's source code is not available and has not been reviewed by the "
+"community. There is no accountability for what this app does or how it is "
+"developed. Please install at your own risk"
+
+msgid "Proprietary, Source Available"
+msgstr "Proprietary, Source Available"
+
+msgid ""
+"This app's source code is available for transparent viewing. However, the "
+"license may restrict modification and redistribution unlike open source "
+"software."
+msgstr ""
+"This app's source code is available for transparent viewing. However, the "
+"license may restrict modification and redistribution unlike open source "
+"software."
+
+msgid ""
+"This app's source code may be available for transparent viewing. However, "
+"the license may restrict modification and redistribution unlike open source "
+"software."
+msgstr ""
+"This app's source code may be available for transparent viewing. However, "
+"the license may restrict modification and redistribution unlike open source "
+"software."
+
+msgid "View source"
+msgstr "View source"
+
+msgid "Community Built"
+msgstr "Community Built"
+
+msgid "This app has been released under the %{license} license."
+msgstr "This app has been released under the %{license} license."
+
+msgid "It is developed in the open and you can review the source code."
+msgstr "It is developed in the open and you can review the source code."
+
+msgid "Get involved"
+msgstr "Get involved"
+
+msgid "Info"
+msgstr "Informazioni"
+
+msgid "Published Date"
+msgstr "data di pubblicazione"
+
+msgid "Updated Date"
+msgstr "Data aggiornata"
+
+#, fuzzy
+#| msgid "Version"
+msgid "Current Version"
+msgstr "Versione"
+
+#, fuzzy
+#| msgid "Downloads"
+msgid "Total Downloads"
+msgstr "Scaricamenti"
+
+msgid "Latest Version Downloads"
+msgstr "Latest Version Downloads"
+
+#, fuzzy
+#| msgid "Architecture"
+msgid "Supported Architectures"
+msgstr "Architettura"
+
+msgid "Translation Languages"
+msgstr "Lingue di traduzione"
+
+msgid "Links"
+msgstr "Links"
+
+#, fuzzy
+#| msgid "Source"
+msgid "Source Code"
+msgstr "Sorgente"
+
+msgid "Support"
+msgstr "Supporto"
+
+msgid "Donate"
+msgstr "Dona"
+
+#, fuzzy
+#| msgid "Translation Languages"
+msgid "Translations"
+msgstr "Lingue di traduzione"
+
+#, fuzzy
+#| msgid "Webview"
+msgid "Reviews"
+msgstr "Webview"
+
+msgid "No reviews yet!"
+msgstr "No reviews yet!"
+
+#, fuzzy
+#| msgid "Version"
+msgid "Versions"
+msgstr "Versione"
+
+msgid "All Types"
+msgstr "Tutti i Tipi"
+
+msgid "Apps"
+msgstr "App"
+
+msgid "Bookmarks"
+msgstr ""
+
+msgid "Web Apps"
+msgstr "Apps web"
+
+msgid "Filters"
+msgstr "Filtri"
+
+#, fuzzy
+#| msgid "Show NSFW Content"
+msgid "Show NSFW Apps"
+msgstr "Mostra contenuto NSFW"
+
+#, fuzzy
+#| msgid "No apps found."
+msgid "No apps found"
+msgstr "Nessuna app trovata."
+
+msgid "Go back a page"
+msgstr "Vai indietro una pagina"
+
+msgid "Go to the next page"
+msgstr "Vai alla prossima pagina"
+
+#, fuzzy
+#| msgid ""
+#| "There was an error trying to load the app list, please refresh and try "
+#| "again."
+msgid "There was an error loading the app list. Please try again later."
 msgstr ""
 "Si è verificato un errore durante il tentativo di caricare l'elenco delle "
 "app. Aggiorna e riprova."
 
-msgid ""
-"There was an error trying to load the stats, please refresh and try again."
-msgstr ""
-"Si è verificato un errore durante il tentativo di caricare le statistiche. "
-"Aggiorna e riprova."
+msgid "Search"
+msgstr "Cerca"
 
-msgid "This app contains NSFW material"
-msgstr "Questa app contiene materiale NSFW"
+#, fuzzy
+#| msgid "Sort By"
+msgid "Sort by:"
+msgstr "Ordina Per"
 
-msgid ""
-"This app does not have access to restricted system data, see permissions for "
-"more details"
-msgstr ""
-"Questa app non ha accesso ai dati di sistema con restrizioni, vedere le "
-"autorizzazioni per maggiori dettagli"
+msgid "Sort Options"
+msgstr "Sort Options"
 
-msgid ""
-"This app has access to restricted system data, see permissions for more "
-"details"
-msgstr ""
-"Questa app ha accesso a dati di sistema con restrizioni, vedere le "
-"autorizzazioni per maggiori dettagli"
+msgid "Relevance"
+msgstr "Rilevanza"
 
-msgid ""
-"This is the unique identifier for your app. "
-"It must match exactly the \"name\" field in your click's manifest.json and "
-"must be all lowercase letters. "
-"For example: \"openstore.openstore-team\", where \"openstore\" is the app "
-"and \"openstore-team\" "
-"is the group or individual authoring the app."
-msgstr ""
-"Questo è l'identificatore univoco per la tua app. Deve corrispondere "
-"esattamente al campo \"nome\" nel tuo click file manifest.json e deve essere "
-"composto da lettere minuscole. Ad esempio: \"openstore.openstore-team\", "
-"dove \"openstore\" è l'app e \"openstore-team\" è il gruppo o il singolo "
-"autore dell'app."
-
-msgid "This revision is still available"
+msgid "Most Popular"
 msgstr ""
 
-msgid "This will be added to the beginning of your current changelog"
-msgstr "Questo verrà aggiunto all'inizio del tuo attuale log delle modifiche"
-
-msgid "Title"
-msgstr "Titolo"
+msgid "Least Popular"
+msgstr ""
 
 msgid "Title (A-Z)"
 msgstr "Titolo (A-Z)"
@@ -1017,119 +1010,476 @@ msgstr "Titolo (A-Z)"
 msgid "Title (Z-A)"
 msgstr "Titolo (Z-A)"
 
-msgid "Total"
-msgstr "Totale"
+msgid "Newest"
+msgstr "Il più recente"
+
+msgid "Oldest"
+msgstr "Più vecchio"
+
+msgid "Latest Update"
+msgstr "Ultimo Aggiornamento"
+
+msgid "Oldest Update"
+msgstr "Aggiornamento più vecchio"
+
+msgid "This feature requires JavaScript"
+msgstr "This feature requires JavaScript"
+
+msgid "Badge"
+msgstr "Badge"
+
+msgid "OpenStore Badges"
+msgstr "Badge OpenStore"
+
+msgid ""
+"Promote your app on the OpenStore! Add these badges to your website, code "
+"repository, social media, or anywhere on the internet. The badges are "
+"available in several different languages and in both PNG and SVG formats."
+msgstr ""
+"Promuovi la tua app su OpenStore! Aggiungi questi badge al tuo sito Web, "
+"repository di codice, social media o ovunque su Internet. I badge sono "
+"disponibili in diverse lingue e nei formati PNG e SVG."
+
+msgid "Login via GitHub"
+msgstr "Accedi tramite GitHub"
+
+msgid "Login via GitLab"
+msgstr "Accedi tramite GitLab"
 
 #, fuzzy
-#| msgid "Downloads"
-msgid "Total downloads"
-msgstr "Scaricamenti"
+#| msgid "Login via Ubuntu"
+msgid "Login via Ubuntu One"
+msgstr "Accedi tramite Ubuntu"
 
-msgid "Total:"
-msgstr "Totale:"
+msgid "Manage"
+msgstr "Gestisci"
 
-msgid "Translation Languages"
-msgstr "Lingue di traduzione"
+msgid "Edit"
+msgstr "Modifica"
 
-#, fuzzy
-#| msgid "Translation Languages"
-msgid "Translation URL"
-msgstr "Lingue di traduzione"
+msgid "New Revision"
+msgstr "Nuova revisione"
 
 #, fuzzy
-#| msgid "Translation Languages"
-msgid "Translations"
-msgstr "Lingue di traduzione"
+#| msgid "The app you are looking for has been removed or does not exist"
+msgid "The app you are looking for does not exist"
+msgstr "L' App che stai cercando è stata rimossa o non esiste"
 
-msgid "Try searching for something else"
-msgstr "Prova a cercare qualcos'altro"
+msgid "You are not allowed to access this app"
+msgstr "You are not allowed to access this app"
 
-msgid "Type"
-msgstr "Tipo"
+msgid "You must be logged in to see this app"
+msgstr "You must be logged in to see this app"
 
-msgid "Ubuntu Touch"
-msgstr "Ubuntu Touch"
+#, fuzzy
+#| msgid ""
+#| "There was an error trying to load the stats, please refresh and try again."
+msgid "There was an issue with you request, please try again later"
+msgstr ""
+"Si è verificato un errore durante il tentativo di caricare le statistiche. "
+"Aggiorna e riprova."
 
-msgid "Ubuntu Touch Apps"
-msgstr "Apps Ubuntu Touch"
+msgid "There was an issue with our server, please try again later"
+msgstr "There was an issue with our server, please try again later"
 
-msgid "Uncategorized"
-msgstr "Non categorizzato"
+msgid "Package Details"
+msgstr "Package Details"
 
-msgid "Unrestricted read access to:"
+msgid "ID"
+msgstr "ID"
+
+#, fuzzy
+#| msgid "Package Info"
+msgid "Package Type"
+msgstr "Info pacchetto"
+
+#, fuzzy
+#| msgid "Published"
+msgid "Publisher"
+msgstr "pubblicato"
+
+#, fuzzy
+#| msgid "Architecture"
+msgid "Architectures"
+msgstr "Architettura"
+
+msgid "Architecture"
+msgstr "Architettura"
+
+msgid "None"
+msgstr "Nessun"
+
+#, fuzzy
+#| msgid "Delete"
+msgid "Delete App"
+msgstr "Elimina"
+
+msgid "Delete Application"
+msgstr "Delete Application"
+
+msgid "Cancel"
+msgstr "Annulla"
+
+#, fuzzy
+#| msgid "Delete"
+msgid "Confirm Delete"
+msgstr "Elimina"
+
+msgid "Deleting..."
+msgstr "Deleting..."
+
+msgid "Are you sure you want to delete this app?"
+msgstr "Are you sure you want to delete this app?"
+
+msgid ""
+"This app has revisions which will also be deleted. This action cannot be "
+"undone."
+msgstr ""
+"This app has revisions which will also be deleted. This action cannot be "
+"undone."
+
+msgid "This action cannot be undone."
+msgstr "This action cannot be undone."
+
+msgid "Error"
+msgstr "Errore"
+
+msgid "Failed to delete app"
+msgstr "Failed to delete app"
+
+#, fuzzy
+#| msgid "An error occured loading your app data"
+msgid "An error occurred while deleting the app"
+msgstr ""
+"Si è verificato un errore durante il caricamento dei dati della tua app"
+
+msgid "%{current} / %{max} characters"
+msgstr "%{current} / %{max} characters"
+
+msgid "Description must be 3072 characters or less"
+msgstr "Description must be 3072 characters or less"
+
+msgid "Keywords must be 10 items or less"
+msgstr "Keywords must be 10 items or less"
+
+msgid "Maximum 10 keywords"
+msgstr "Maximum 10 keywords"
+
+msgid "AI Usage Disclosure"
+msgstr "AI Usage Disclosure"
+
+msgid "Contains AI generated content and/or code"
+msgstr "Contains AI generated content and/or code"
+
+msgid "Does not contain AI generated content and/or code"
+msgstr "Does not contain AI generated content and/or code"
+
+msgid "Not yet reported"
+msgstr "Not yet reported"
+
+msgid "Revision"
+msgstr "Revisione"
+
+msgid "AppStream Metainfo"
+msgstr "AppStream Metainfo"
+
+msgid "AppStream Docs"
+msgstr "AppStream Docs"
+
+msgid ""
+"If your click package includes an AppStream metainfo file (usr/share/"
+"metainfo/*.metainfo.xml), the metadata it contains (name, description, "
+"keywords, screenshots, changelogs, URLs, license, category) will overwrite "
+"the values currently saved for this app. Manage those fields in your "
+"metainfo file rather than through the OpenStore."
+msgstr ""
+"If your click package includes an AppStream metainfo file (usr/share/"
+"metainfo/*.metainfo.xml), the metadata it contains (name, description, "
+"keywords, screenshots, changelogs, URLs, license, category) will overwrite "
+"the values currently saved for this app. Manage those fields in your "
+"metainfo file rather than through the OpenStore."
+
+#, fuzzy
+#| msgid "Music Files"
+msgid "Click Files"
+msgstr "File musicali"
+
+msgid "More than one file can be uploaded at a time"
+msgstr "More than one file can be uploaded at a time"
+
+msgid "Changelog"
+msgstr "novità"
+
+#, fuzzy
+#| msgid "File Upload"
+msgid "Upload"
+msgstr "Caricamento File"
+
+msgid "Return"
+msgstr "Return"
+
+msgid "An unknown error has occurred"
+msgstr "Si è verificato un errore sconosciuto"
+
+#, fuzzy
+#| msgid "Networking"
+msgid "Network Error"
+msgstr "Rete"
+
+msgid "Upload Aborted"
+msgstr "Upload Aborted"
+
+msgid "Download Stats"
+msgstr "Statistiche sugli Scaricamenti"
+
+msgid "Channel"
+msgstr "Canale"
+
+msgid "Arch"
 msgstr ""
 
-#, fuzzy
-#| msgid "Restricted permission"
-msgid "Unrestricted write access to:"
-msgstr "Permissioni ristrette"
-
-msgid "Updated"
-msgstr "Aggiornato/a"
-
-msgid "Updated Apps"
-msgstr "App aggiornate"
-
-msgid "Updated Date"
-msgstr "Data aggiornata"
-
-msgid "Upload Revision via:"
-msgstr ""
-
-msgid "URL"
-msgstr "URL"
-
-msgid "URL of App from the Web"
-msgstr "URL dell'app dal Web"
-
-msgid "User Metrics"
-msgstr "Metriche utente"
+msgid "Framework"
+msgstr "Struttura"
 
 msgid "Version"
 msgstr "Versione"
 
-msgid "Video"
-msgstr "Video"
+msgid "Downloads"
+msgstr "Scaricamenti"
 
-msgid "Video Files"
-msgstr "File video"
+msgid "Total"
+msgstr "Totale"
 
-msgid "Video URL"
+msgid "Filter by Type"
+msgstr "Filter by Type"
+
+#, fuzzy
+#| msgid "Site Status"
+msgid "Filter by Status"
+msgstr "Stato Sito"
+
+#, fuzzy
+#| msgid "All Types"
+msgid "All Apps"
+msgstr "Tutti i Tipi"
+
+msgid "Published"
+msgstr "pubblicato"
+
+#, fuzzy
+#| msgid "Not published"
+msgid "Not Published"
+msgstr "Non pubblicato/a"
+
+msgid "Filter by Owner"
+msgstr "Filter by Owner"
+
+msgid "My Apps Only"
+msgstr "My Apps Only"
+
+msgid "Filter by Package Type"
+msgstr "Filter by Package Type"
+
+#, fuzzy
+#| msgid "All Types"
+msgid "All Package Types"
+msgstr "Tutti i Tipi"
+
+msgid "Click"
+msgstr "Click"
+
+msgid "Snap"
+msgstr "Snap"
+
+#, fuzzy
+#| msgid "Package Info"
+msgid "PackageKit"
+msgstr "Info pacchetto"
+
+#, fuzzy
+#| msgid "Sort By"
+msgid "Sort by: "
+msgstr "Ordina Per"
+
+msgid "Switch to list view"
+msgstr "Switch to list view"
+
+msgid "Switch to grid view"
+msgstr "Switch to grid view"
+
+#, fuzzy
+#| msgid "Downloads"
+msgid "Total Downloads:"
+msgstr "Scaricamenti"
+
+#, fuzzy
+#| msgid "Latest Update"
+msgid "Latest:"
+msgstr "Ultimo Aggiornamento"
+
+msgid "Manage your OpenStore profile information"
+msgstr "Manage your OpenStore profile information"
+
+msgid "View public profile"
+msgstr "View public profile"
+
+#, fuzzy
+#| msgid "An error occured loading your app data"
+msgid "An error occurred while saving your profile"
+msgstr ""
+"Si è verificato un errore durante il caricamento dei dati della tua app"
+
+msgid "Username"
+msgstr "Username"
+
+msgid "Username cannot be changed"
+msgstr "Username cannot be changed"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Email is managed by your login provider"
+msgstr "Email is managed by your login provider"
+
+msgid "Avatar"
+msgstr "Avatar"
+
+msgid "Upload new avatar"
+msgstr "Upload new avatar"
+
+msgid "Profile picture"
+msgstr "Profile picture"
+
+msgid "JPG or PNG, max 2MB"
+msgstr "JPG or PNG, max 2MB"
+
+msgid "Biography"
+msgstr "Biography"
+
+#, fuzzy
+#| msgid "Sort By"
+msgid "Short bio"
+msgstr "Ordina Per"
+
+msgid "Description must be 200 characters or less"
+msgstr "Description must be 200 characters or less"
+
+#, fuzzy
+#| msgid "Contacts"
+msgid "Contact Links"
+msgstr "Contatti"
+
+#, fuzzy
+#| msgid "Video URL"
+msgid "Website URL"
 msgstr "URL del video"
 
-msgid "View Install Instructions"
-msgstr "Vedi le istruzioni dI installazione"
+msgid "GitHub Profile URL"
+msgstr "GitHub Profile URL"
 
-msgid "Violence"
-msgstr "Violenza"
+msgid "GitLab Profile URL"
+msgstr "GitLab Profile URL"
 
-msgid "Web App"
-msgstr "Applicazione Web"
+msgid "UBports Forum Username"
+msgstr "UBports Forum Username"
 
-msgid "Web Apps"
-msgstr "Apps web"
+#, fuzzy
+#| msgid "Donate URL"
+msgid "Donation URL"
+msgstr "URL Donazioni"
 
-msgid "Webview"
-msgstr "Webview"
+msgid "Saving..."
+msgstr "Saving..."
 
-msgid "Welcome %{name}!"
-msgstr "Benvenuto %{nome}!"
+msgid "Save"
+msgstr "Salva"
 
-msgid "Xenial"
-msgstr "Xenial"
+msgid "API Key"
+msgstr "Chiave API"
 
-msgid "Yes"
-msgstr "Si"
+#, fuzzy
+#| msgid "API Key"
+msgid "Your API Key"
+msgstr "Chiave API"
 
-msgid "You are not allowed to impersonate someone else or another app."
+#, fuzzy
+#| msgid "API Key"
+msgid "Show API Key"
+msgstr "Chiave API"
+
+#, fuzzy
+#| msgid "API Key"
+msgid "Hide API Key"
+msgstr "Chiave API"
+
+msgid "Copy to clipboard"
+msgstr "Copia negli appunti"
+
+msgid "Copied!"
+msgstr "Copied!"
+
+msgid "Keep your API key secure and do not share it with others"
+msgstr "Keep your API key secure and do not share it with others"
+
+msgid "This key allows access to your account"
+msgstr "This key allows access to your account"
+
+#, fuzzy
+#| msgid "OpenStore Badges"
+msgid "OpenStore statistics"
+msgstr "Badge OpenStore"
+
+#, fuzzy
+#| msgid "OpenStore Badges"
+msgid "OpenStore Statistics"
+msgstr "Badge OpenStore"
+
+#, fuzzy
+#| msgid "Total"
+msgid "Total Apps"
+msgstr "Totale"
+
+#, fuzzy
+#| msgid "App Type"
+msgid "Apps by Type"
+msgstr "Tipo di App"
+
+#, fuzzy
+#| msgid "Architecture"
+msgid "Apps by Architecture"
+msgstr "Architettura"
+
+#, fuzzy
+#| msgid "Category"
+msgid "Apps by Category"
+msgstr "Categoria"
+
+#, fuzzy
+#| msgid "Framework"
+msgid "Apps by Framework"
+msgstr "Struttura"
+
+#, fuzzy
+#| msgid "Promote your app on the OpenStore!"
+msgid "Submit Your App to the OpenStore"
+msgstr "Promuovi la tua app sull'OpenStore!"
+
+msgid "Rules for Submission"
+msgstr "Regole per l'invio"
+
+msgid ""
+"Apps not requiring manual review can be submitted by logging in with the "
+"\"Log In\" link above."
 msgstr ""
+"App che non richiedono la revisione manuale possono essere caricate "
+"accedendo con il link \"Accedi\" in alto."
 
 msgid ""
 "You are only allowed to publish apps that you have permission to distribute."
 msgstr "Puoi pubblicare solo app che sei autorizzato a distribuire."
 
-msgid "You must read over the content policy detailed below."
-msgstr "Devi leggere le norme sui contenuti descritte di seguito."
+msgid "You are not allowed to impersonate someone else or another app."
+msgstr ""
 
 msgid ""
 "Your app can be pulled without warning at the discretion of our admins. "
@@ -1138,35 +1488,270 @@ msgstr ""
 "La tua app può essere eliminata senza preavviso a discrezione dei nostri "
 "amministratori. Ove possibile, ti contatteremo in merito a tali azioni."
 
-#~ msgid "Author"
-#~ msgstr "Autore"
+msgid ""
+"Users using the OpenStore are expected to follow the UBports Code of Conduct."
+msgstr ""
+"Users using the OpenStore are expected to follow the UBports Code of Conduct."
 
-#~ msgid "Chat with us on Telegram"
-#~ msgstr "Conversa con noi su Telegram"
+msgid ""
+"Apps requiring manual review must be submitted by contacting an admin in our "
+"telegram group."
+msgstr ""
+"Le app che richiedano la revisione manuale devono essere inviate contattando "
+"un amministratore nel nostro gruppo telegram."
 
-#~ msgid "Fork us on GitLab"
-#~ msgstr "Fai una fork su GitLab"
+msgid "You must read over the content policy detailed below."
+msgstr "Devi leggere le norme sui contenuti descritte di seguito."
 
-#~ msgid "Framework"
-#~ msgstr "Struttura"
+msgid "Rules for Submissions Requiring Manual Review"
+msgstr "Regole per l'invio. Richiede revisione manuale"
 
-#~ msgid "OR"
-#~ msgstr "O"
+msgid ""
+"Send us a link to a repository for your app to our telegram group along with "
+"some instructions on how to build it."
+msgstr ""
+"Inviaci un link a un repository per la tua app al nostro gruppo di telegram, "
+"insieme ad alcune istruzioni su come compilarla."
 
-#~ msgid "Packager/Publisher"
-#~ msgstr "Manutentore/Editore"
+#, fuzzy
+#| msgid ""
+#| "Give a short explanation why you can’t publish the app without extra "
+#| "privileges. No need to go into details, a one liner like \"needs to run a "
+#| "daemon in the background\" will do. List all the special features you "
+#| "have, if there are more."
+msgid ""
+"Give a short explanation why you can\\'t publish the app without extra "
+"privileges. No need to go into details, a one liner like \"needs to run a "
+"daemon in the background\" will do. List all the special features you have, "
+"if there are more."
+msgstr ""
+"Fornisci una breve spiegazione del perché non puoi pubblicare l'app senza "
+"ulteriori privilegi. Non c'è bisogno di entrare nei dettagli, una sola frase "
+"come \"ha bisogno di eseguire un demone in background\" andrà bene. Elenca "
+"tutte le funzioni speciali che hai, se ce ne sono altre."
 
-#~ msgid "Scope"
-#~ msgstr "Scope"
+#, fuzzy
+#| msgid ""
+#| "If an application could be published without manual review if it wouldn’t "
+#| "be for that one cool feature, publish a stripped down version! Not "
+#| "everyone will want to install apps with less confinement."
+msgid ""
+"If an application could be published without manual review if it wouldn't be "
+"for that one cool feature, publish a stripped down version! Not everyone "
+"will want to install apps with less confinement."
+msgstr ""
+"Se un applicazione potrebbe essere pubblicata senza revisione manuale se non "
+"fosse per quella fantastica funzionalità, pubblica una versione ridotta! Non "
+"tutti vorranno installare applicazioni senza restrizioni."
 
-#~ msgid "Scopes"
-#~ msgstr "Scope"
+msgid ""
+"Only open source applications allowed for manual review: As the applications "
+"might have arbitrary access to the device, every manually reviewed app will "
+"get a source code review."
+msgstr ""
+"Solo le applicazioni open source sono consentite per la revisione manuale: "
+"Poiché le applicazioni potrebbero avere un accesso arbitrario al "
+"dispositivo, ogni app revisionata manualmente riceverà una revisione del "
+"codice sorgente."
 
-#~ msgid "Web App+"
-#~ msgstr "Applicazione web+"
+msgid "OpenStore App Content Policy"
+msgstr "Politica sui contenuti dell'app OpenStore"
 
-#~ msgid "Filters"
-#~ msgstr "Filtri"
+#, fuzzy
+#| msgid ""
+#| "One of the main goals of the OpenStore is to provide a safe app store for "
+#| "people of all ages. To accomplish this goal we do not allow certain types "
+#| "of app to be published. Failure to follow the guidelines will result in "
+#| "your app being removed. Any account with serious infractions may be "
+#| "subject to termination. The OpenStore team thanks you for helping us "
+#| "promote a better environment for everyone."
+msgid ""
+"One of the main goals of the OpenStore is to provide a safe app store for "
+"people of all ages. To accomplish this goal we do not allow certain types of "
+"app to be published. Failure to follow the guidelines will result in your "
+"app being removed. Any account with serious infractions may be subject to "
+"termination. The OpenStore team thanks you for helping us promote a better "
+"environment for everyone."
+msgstr ""
+"Uno degli obiettivi principali di OpenStore è fornire un app store sicuro "
+"per persone di tutte le età. Per raggiungere questo obiettivo non "
+"consentiamo la pubblicazione di determinati tipi di app. La mancata "
+"osservanza delle linee guida comporterà la rimozione dell'app. Qualsiasi "
+"account con gravi infrazioni può essere soggetto a chiusura. Il team "
+"OpenStore ti ringrazia per aiutarci a promuovere un ambiente migliore per "
+"tutti."
+
+msgid "Prohibited Apps"
+msgstr "App proibite"
+
+msgid "Sexually Explicit Content"
+msgstr "Contenuti sessuali espliciti"
+
+#, fuzzy
+#| msgid ""
+#| "Apps containing or promoting sexually explicit content are not allowed. "
+#| "This includes, but is not limited to, pornography and services promoting "
+#| "sexually explicit content."
+msgid ""
+"Apps containing or promoting sexually explicit content are not allowed. This "
+"includes, but is not limited to, pornography and services promoting sexually "
+"explicit content."
+msgstr ""
+"Non sono permesse app che contengano o promuovano contenuti sessualmente "
+"espliciti. Ciò include, ma non si limita a, pornografia e servizi di "
+"promozione di contenuti sessualmente espliciti."
+
+msgid "Child Endangerment"
+msgstr "Pericolo per bambini"
+
+msgid ""
+"Apps containing or promoting child abuse or child sexual abuse are strictly "
+"prohibited."
+msgstr ""
+"App che contengono o promuovono abusi su minori o abusi sessuali su minori "
+"sono severamente proibite."
+
+msgid "Violence"
+msgstr "Violenza"
+
+#, fuzzy
+#| msgid ""
+#| "Apps containing or promoting gratuitous violence are not allowed. This "
+#| "includes, but is not limited to, violence, terrorism, bomb/weapon making, "
+#| "self harm, and grotesque imagery."
+msgid ""
+"Apps containing or promoting gratuitous violence are not allowed. This "
+"includes, but is not limited to, violence, terrorism, bomb/weapon making, "
+"self harm, and grotesque imagery."
+msgstr ""
+"App che contengono o promuovono violenza gratuita non sono permesse. Questo "
+"include, ma non è limitato a, violenza, terrorismo, creazione di armi/bombe, "
+"autolesionismo e immagini grottesche."
+
+msgid "Harassment, Bullying, or Hate Speech"
+msgstr "Discorso di molestie, bullismo o odio"
+
+msgid "App containing or promoting any of the above are strictly prohibited."
+msgstr ""
+"App che contiene o promuove qualsiasi di questi sopra sono severamente "
+"proibite."
+
+#, fuzzy
+#| msgid ""
+#| "Apps containing gambling involving real world money transactions are not "
+#| "allowed. This includes, but is not limited to, online casinos, betting, "
+#| "and lotteries."
+msgid ""
+"Apps containing gambling involving real world money transactions are not "
+"allowed. This includes, but is not limited to, online casinos, betting, and "
+"lotteries."
+msgstr ""
+"Non sono consentite app contenenti giochi che utilizzano soldi reali, ed "
+"implicano transazioni di denaro. Questo include, ma non limitato a: casinò "
+"online, scommesse e lotterie."
+
+msgid "Illegal Activities"
+msgstr "Attività illegali"
+
+msgid "Apps promoting illegal activities (based on USA law) are not allowed."
+msgstr ""
+"App che promuovono attività illegali (in base alle leggi USA) non sono "
+"permesse."
+
+msgid "Malware"
+msgstr "Malware"
+
+#, fuzzy
+#| msgid ""
+#| "Apps that are found to be stealing the users data, trying to escalate "
+#| "their privileges without user consent, or executing malicious process are "
+#| "strictly prohibited."
+msgid ""
+"Apps that are found to be stealing the users data, trying to escalate their "
+"privileges without user consent, or executing malicious process are strictly "
+"prohibited."
+msgstr ""
+"Le app che rubando i dati degli utenti, cercando di aumentare i propri "
+"privilegi senza il consenso dell'utente, o l'esecuzione di processi dannosi "
+"sono severamente proibiti."
+
+msgid "Submit App"
+msgstr "Invia App"
+
+msgid "App Name"
+msgstr "Nome dell'App"
+
+#, fuzzy
+#| msgid ""
+#| "This is the unique identifier for your app. It must match exactly the "
+#| "\"name\" field in your click's manifest.json and must be all lowercase "
+#| "letters. For example: \"openstore.openstore-team\", where \"openstore\" "
+#| "is the app and \"openstore-team\" is the group or individual authoring "
+#| "the app."
+msgid ""
+"This is the unique identifier for your app. It must match exactly the "
+"\"name\" field in your click\\'s manifest.json and must be all lowercase "
+"letters. For example: \"openstore.openstore-team\", where \"openstore\" is "
+"the app and \"openstore-team\" is the group or individual authoring the app."
+msgstr ""
+"Questo è l'identificatore univoco per la tua app. Deve corrispondere "
+"esattamente al campo \"nome\" nel tuo click file manifest.json e deve essere "
+"composto da lettere minuscole. Ad esempio: \"openstore.openstore-team\", "
+"dove \"openstore\" è l'app e \"openstore-team\" è il gruppo o il singolo "
+"autore dell'app."
+
+msgid "App Title"
+msgstr "Titolo dell'app"
+
+msgid "Source URL"
+msgstr "URL Sorgente"
+
+msgid "AI Usage"
+msgstr "AI Usage"
+
+#, fuzzy
+#| msgid "Login to submit your app"
+msgid "Failed to update your app:"
+msgstr "Accedi per inviare la tua app"
+
+#, fuzzy
+#| msgid "Login to submit your app"
+msgid "You must be logged in to submit your app."
+msgstr "Accedi per inviare la tua app"
+
+#, fuzzy
+#| msgid "Promote your app on the OpenStore!"
+msgid "User profile on the OpenStore"
+msgstr "Promuovi la tua app sull'OpenStore!"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "GitLab"
+msgstr "GitLab"
+
+msgid "UBports Forum"
+msgstr "UBports Forum"
+
+msgid "new"
+msgstr "new"
+
+#, fuzzy
+#| msgid "App"
+msgid "app"
+msgstr "App"
+
+msgid "bookmark"
+msgstr "bookmark"
+
+msgid "webapp"
+msgstr "webapp"
+
+msgid "View all apps by this user"
+msgstr "View all apps by this user"
 
 msgid "Accessibility"
 msgstr "Accessibilità"
@@ -1233,3 +1818,276 @@ msgstr "Viaggi e meteo"
 
 msgid "Utilities"
 msgstr "Utilità"
+
+#~ msgid "%{name} was successfully deleted"
+#~ msgstr "%{name} è stato eliminato con successo"
+
+#~ msgid "A comma separated list of keywords"
+#~ msgstr "Una lista di parole chiave separate da una virgola"
+
+#, fuzzy
+#~| msgid "Architecture"
+#~ msgid "Add Another Architecture"
+#~ msgstr "Architettura"
+
+#~ msgid "All Channels"
+#~ msgstr "Tutti i Canali"
+
+#~ msgid "An account is not needed to download or install apps."
+#~ msgstr "Non è richiesto un account per scaricare o installare applicazioni."
+
+#~ msgid "App Stats"
+#~ msgstr "Statistiche dell'App"
+
+#~ msgid "App Types"
+#~ msgstr "Tipi di App"
+
+#~ msgid "Back"
+#~ msgstr "Indietro"
+
+#~ msgid "Browse Apps"
+#~ msgstr "Sfoglia App"
+
+#~ msgid "Channels"
+#~ msgstr "Canali"
+
+#~ msgid "Choose a category"
+#~ msgstr "Scegli una categoria"
+
+#~ msgid "Choose a license"
+#~ msgstr "Scegli una licenza"
+
+#~ msgid "Choose a maintainer"
+#~ msgstr "Scegli un manutentore"
+
+#~ msgid "Count"
+#~ msgstr "Totale"
+
+#~ msgid "Create"
+#~ msgstr "Crea"
+
+#~ msgid "Discovery"
+#~ msgstr "Scopri"
+
+#~ msgid "Drag and drop to sort screenshots."
+#~ msgstr "Trascina e rilascia per ordinare le schermate."
+
+#~ msgid "Feeds"
+#~ msgstr "Feed"
+
+#, fuzzy
+#~| msgid "File Size"
+#~ msgid "File"
+#~ msgstr "Dimensione File"
+
+#~ msgid "Icon"
+#~ msgstr "Icona"
+
+#~ msgid "Jump to the first page"
+#~ msgstr "Salta alla prima pagina"
+
+#~ msgid "Jump to the last page"
+#~ msgstr "Salta all'ultima pagina"
+
+#~ msgid "Keep your api key private!"
+#~ msgstr "Tieni la tua chiave api privata!"
+
+#~ msgid "Keywords"
+#~ msgstr "Parole chiavi"
+
+#~ msgid "Language"
+#~ msgstr "Lingua"
+
+#~ msgid "Log In"
+#~ msgstr "Accesso"
+
+#~ msgid "Log in to the OpenStore to be able to manage your apps."
+#~ msgstr "Accedi a OpenStore per poter gestire le tue app."
+
+#~ msgid "Log Out"
+#~ msgstr "Disconnessione"
+
+#~ msgid "Maintainer"
+#~ msgstr "Manutentore"
+
+#~ msgid "Name"
+#~ msgstr "Nome"
+
+#~ msgid "New Apps"
+#~ msgstr "Nuove App"
+
+#~ msgid "New revision for %{channel} was created!"
+#~ msgstr "Nuova revisione per %{channel} è stata creata!"
+
+#~ msgid "New Revision for %{name}"
+#~ msgstr "Nessuna revisione per %{name}"
+
+#, fuzzy
+#~| msgid "New revision for %{channel} was created!"
+#~ msgid "New revisions for %{channel} were created!"
+#~ msgstr "Nuova revisione per %{channel} è stata creata!"
+
+#~ msgid "No"
+#~ msgstr "No"
+
+#~ msgid "NSFW"
+#~ msgstr "NSFW"
+
+#~ msgid "NSFW content"
+#~ msgstr "Contenuto NSFW"
+
+#, fuzzy
+#~| msgid ""
+#~| "Only YouTube videos are supported at this time. Make sure the url is for "
+#~| "the embedded video!"
+#~ msgid ""
+#~ "Only YouTube and Odysee videos are supported at this time. Make sure the "
+#~ "url is for the embedded video!"
+#~ msgstr ""
+#~ "Al momento solo i video YouTube sono supportati. Accertati che lo url é "
+#~ "per un video \"embedded\"!"
+
+#~ msgid "Presentation"
+#~ msgstr "Presentazione"
+
+#~ msgid "Public Link"
+#~ msgstr "Collegamento pubblico"
+
+#~ msgid "Publish"
+#~ msgstr "Pubblica"
+
+#~ msgid "Restricted permission"
+#~ msgstr "Permissioni ristrette"
+
+#~ msgid "RSS Feeds"
+#~ msgstr "RSS Feeds"
+
+#~ msgid "Screenshots"
+#~ msgstr "Schermate"
+
+#~ msgid "Screenshots (Limit 5)"
+#~ msgstr "Screenshots (Limite 5)"
+
+#, fuzzy
+#~| msgid "New Revision"
+#~ msgid "Show All Revisions"
+#~ msgstr "Nuova revisione"
+
+#~ msgid "Source"
+#~ msgstr "Sorgente"
+
+#~ msgid "Status"
+#~ msgstr "Stato"
+
+#~ msgid "Success"
+#~ msgstr "Riuscito"
+
+#~ msgid "Support URL"
+#~ msgstr "URL Supporto"
+
+#~ msgid "Tag Line"
+#~ msgstr "Tag Linea"
+
+#~ msgid "The changes to %{name} were saved!"
+#~ msgstr "Le modifiche %{name} sono state salvate!"
+
+#~ msgid "The page you are looking for has been removed or does not exist"
+#~ msgstr "La pagina che stai cercando è stata rimossa o non esiste"
+
+#~ msgid ""
+#~ "There was an error trying to find this app, please refresh and try again."
+#~ msgstr ""
+#~ "Si è verificato un errore durante il tentativo di trovare questa app. "
+#~ "Aggiorna e riprova."
+
+#~ msgid "This app contains NSFW material"
+#~ msgstr "Questa app contiene materiale NSFW"
+
+#~ msgid ""
+#~ "This app does not have access to restricted system data, see permissions "
+#~ "for more details"
+#~ msgstr ""
+#~ "Questa app non ha accesso ai dati di sistema con restrizioni, vedere le "
+#~ "autorizzazioni per maggiori dettagli"
+
+#~ msgid ""
+#~ "This app has access to restricted system data, see permissions for more "
+#~ "details"
+#~ msgstr ""
+#~ "Questa app ha accesso a dati di sistema con restrizioni, vedere le "
+#~ "autorizzazioni per maggiori dettagli"
+
+#~ msgid "This will be added to the beginning of your current changelog"
+#~ msgstr ""
+#~ "Questo verrà aggiunto all'inizio del tuo attuale log delle modifiche"
+
+#~ msgid "Title"
+#~ msgstr "Titolo"
+
+#~ msgid "Total:"
+#~ msgstr "Totale:"
+
+#, fuzzy
+#~| msgid "Translation Languages"
+#~ msgid "Translation URL"
+#~ msgstr "Lingue di traduzione"
+
+#~ msgid "Try searching for something else"
+#~ msgstr "Prova a cercare qualcos'altro"
+
+#~ msgid "Type"
+#~ msgstr "Tipo"
+
+#~ msgid "Ubuntu Touch"
+#~ msgstr "Ubuntu Touch"
+
+#~ msgid "Ubuntu Touch Apps"
+#~ msgstr "Apps Ubuntu Touch"
+
+#~ msgid "Uncategorized"
+#~ msgstr "Non categorizzato"
+
+#~ msgid "Updated"
+#~ msgstr "Aggiornato/a"
+
+#~ msgid "Updated Apps"
+#~ msgstr "App aggiornate"
+
+#~ msgid "URL"
+#~ msgstr "URL"
+
+#~ msgid "URL of App from the Web"
+#~ msgstr "URL dell'app dal Web"
+
+#~ msgid "View Install Instructions"
+#~ msgstr "Vedi le istruzioni dI installazione"
+
+#~ msgid "Welcome %{name}!"
+#~ msgstr "Benvenuto %{nome}!"
+
+#~ msgid "Xenial"
+#~ msgstr "Xenial"
+
+#~ msgid "Yes"
+#~ msgstr "Si"
+
+#~ msgid "Author"
+#~ msgstr "Autore"
+
+#~ msgid "Fork us on GitLab"
+#~ msgstr "Fai una fork su GitLab"
+
+#~ msgid "OR"
+#~ msgstr "O"
+
+#~ msgid "Packager/Publisher"
+#~ msgstr "Manutentore/Editore"
+
+#~ msgid "Scope"
+#~ msgstr "Scope"
+
+#~ msgid "Scopes"
+#~ msgstr "Scope"
+
+#~ msgid "Web App+"
+#~ msgstr "Applicazione web+"

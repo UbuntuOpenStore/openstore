@@ -14,965 +14,406 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit Plural-Forms: nplurals=3; plural=n%10==1 && "
 "n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2; X-"
 "Generator: Weblate 3.11.3\n"
+"POT-Creation-Date: 2026-12-16T04:34:51.742Z\n"
 "PO-Revision-Date: 2026-09-10 03:54+0000\n"
 "Last-Translator: GitLab webhook <noreply-webhook-gitlab@weblate.org>\n"
 "Language-Team: Belarusian <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-web-next/be/>\n"
 "Language: be\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.9.1\n"
-"Content-Transfer-Encoding: 8bit\n"
-
-#, fuzzy
-#| msgid ""
-#| "*This app contains NSFW content, to view the description and "
-#| "screenshots, click the above button."
-msgid ""
-"*This app contains NSFW content, to view the description and "
-"screenshots, click the above button."
-msgstr ""
-"*Гэтая праграма мае змесціва для дарослых. Каб праглядзець апісанне і  "
-"здымкі, пстрыкніце на кнопку ніжэй."
-
-msgid "%{name} was successfully deleted"
-msgstr "%{name} паспяхова выдалена"
-
-msgid "A comma separated list of keywords"
-msgstr "Спіс ключавых слоў, падзеленых коскамі"
-
-msgid "About"
-msgstr "Пра OpenStore"
-
-msgid "About Us"
-msgstr "Пра нас"
-
-msgid "Accounts"
-msgstr "Акаўнты"
-
-msgid "Add Another Architecture"
-msgstr "Дадаць іншую архітэктуру"
-
-msgid "Admin"
-msgstr "Адміністратар"
-
-msgid "All Categories"
-msgstr "Усе катэгорыі"
-
-#, fuzzy
-#| msgid "Channels"
-msgid "All Channels"
-msgstr "Каналы"
-
-msgid "All Types"
-msgstr "Усе тыпы"
-
-msgid "An account is not needed to download or install apps."
-msgstr "Каб спампоўваць альбо ўсталёўваць праграмы, няма патрэбы мець акаўнт."
-
-msgid "An error occured loading your app data"
-msgstr "Падчас загрузкі даных праграмы адбылася памылка"
-
-msgid "An unknown error has occurred"
-msgstr "Адбылася невядомая памылка"
-
-msgid ""
-"And many amazing developers, testers, and users from the OpenStore community!"
-msgstr ""
-"І шмат цудоўных распрацоўнікаў, тэставальнікаў і карыстальнікаў з "
-"супольнасці OpenStore!"
-
-#, fuzzy
-#| msgid ""
-#| "Any personal data you decide to give us (e.g. your email address when "
-#| "registering for an account to upload your apps) "
-#| "goes no further than us, "
-#| "and will not be used for anything other than allowing you to maintain "
-#| "your apps and, in rare cases, "
-#| "contact you in the event there is an issue with your app. "
-#| "Additionally, this site uses cookies to keep you logged in to your "
-#| "account."
-msgid ""
-"Any personal data you decide to give us (e.g. your email address when "
-"registering for an account to upload your apps) "
-"goes no further than us, "
-"and will not be used for anything other than allowing you to maintain your "
-"apps and, in rare cases, "
-"contact you in the event there is an issue with your app. "
-"Additionally, this site uses cookies to keep you logged in to your account."
-msgstr ""
-"Любыя асабістыя даныя, якія вы вырашыце нам даць (напрыклад, ваш адрас "
-"электроннай пошты пры рэгістрацыі акаўнта) будзе толькі ў нас, і будзе "
-"выкарыстоўвацца толькі па пытаннях падтрымкі вашай праграмы. Звяжыцеся з "
-"намі, калі ў вас узніклі праблемы. Акрамя таго, гэты сайт выкарыстоўвае "
-"файлы cookie."
-
-msgid "API Key"
-msgstr "Ключ API"
-
-msgid "App"
-msgstr "Праграма"
-
-msgid "App containing or promoting any of the above are strictly prohibited."
-msgstr ""
-"Праграмы, якія змяшчаюць ці рэкламуюць што-небудзь з вышэй згаданага, "
-"забароненыя."
-
-msgid "App Name"
-msgstr "Назва праграмы"
-
-msgid "App Stats"
-msgstr "Статыстыка праграмы"
-
-msgid "App Submission Tutorial"
-msgstr ""
-
-msgid "App Title"
-msgstr "Назва праграмы"
-
-msgid "App Type"
-msgstr "Тып праграмы"
-
-msgid "App Types"
-msgstr "Тыпы праграм"
-
-msgid "Apps"
-msgstr "Праграмы"
-
-#, fuzzy
-#| msgid ""
-#| "Apps containing gambling involving real world money transactions are not "
-#| "allowed. "
-#| "This includes, but is not limited to, online casinos, betting, and "
-#| "lotteries."
-msgid ""
-"Apps containing gambling involving real world money transactions are not "
-"allowed. "
-"This includes, but is not limited to, online casinos, betting, and "
-"lotteries."
-msgstr ""
-"Праграмы, якія змяшчаюць азартныя гульні, звязаныя з рэальнымі грашовымі "
-"аперацыямі, забароненыя.  Сюды таксама ўваходзяць інтэрнэт-казіно, стаўкі і "
-"латарэі."
-
-msgid ""
-"Apps containing or promoting child abuse or child sexual abuse are strictly "
-"prohibited."
-msgstr ""
-"Праграмы, якія змяшчаюць альбо прапагандуюць жорсткае абыходжанне з дзецьмі "
-"альбо сэксуальны гвалт над дзецьмі, катэгарычна забароненыя."
-
-#, fuzzy
-#| msgid ""
-#| "Apps containing or promoting gratuitous violence are not allowed. "
-#| "This includes, but is not limited to, violence, terrorism, bomb/weapon "
-#| "making, self harm, and grotesque imagery."
-msgid ""
-"Apps containing or promoting gratuitous violence are not allowed. "
-"This includes, but is not limited to, violence, terrorism, bomb/weapon "
-"making, self harm, and grotesque imagery."
-msgstr ""
-"Праграмы, якія змяшчаюць альбо прапагандуюць гвалт, забароненыя. Сюды "
-"ўваходзяць гвалт, тэрарызм, выраб бомбаў / зброі, нанясенне сабе шкоды і "
-"гратэскныя выявы."
-
-#, fuzzy
-#| msgid ""
-#| "Apps containing or promoting sexually explicit content are not allowed. "
-#| "This includes, but is not limited to, pornography and services promoting "
-#| "sexually explicit content."
-msgid ""
-"Apps containing or promoting sexually explicit content are not allowed. "
-"This includes, but is not limited to, pornography and services promoting "
-"sexually explicit content."
-msgstr ""
-"Праграмы, якія змяшчаюць альбо прасоўваюць змесціва сэксуальнага плану, "
-"забароненыя. Сюды ўваходзяць парнаграфія і сэксуальныя паслугі."
-
-msgid ""
-"Apps not requiring manual review can be submitted by logging in with the "
-"\"Log In\" link above."
-msgstr ""
-"Праграмы, якія няма патрэбы правяраць, можна размясціць, калі перайсці па "
-"спасылцы \"Увайсці\"."
-
-msgid "Apps promoting illegal activities (based on USA law) are not allowed."
-msgstr ""
-"Праграмы, якія рэкламуюць незаконную дзейнасць (паводле заканадаўства ЗША), "
-"забароненыя."
-
-msgid ""
-"Apps requiring manual review must be submitted by contacting an admin in our "
-"telegram group."
-msgstr ""
-"Праграмы, якім патрэбная праверка, можна размясціць, калі звярнуцца да "
-"адміністратараў у нашай суполцы ў Тэлеграме."
-
-#, fuzzy
-#| msgid ""
-#| "Apps that are found to be stealing the users data, trying to escalate "
-#| "their privileges without user consent, "
-#| "or executing malicious process are strictly prohibited."
-msgid ""
-"Apps that are found to be stealing the users data, trying to escalate their "
-"privileges without user consent, "
-"or executing malicious process are strictly prohibited."
-msgstr ""
-"Праграмы, за якімі былі заўважаныя спробы крадзяжу карыстальніцкіх даных, "
-"павышэння сваіх правоў доступу без згоды карыстальніка, альбо запуску "
-"шкоднасных працэсаў, будуць выдаленыя."
-
-#, fuzzy
-#| msgid ""
-#| "Apps uploaded to the OpenStore are subject to our submission rules and "
-#| "content policy. "
-#| "You can review the rules and policies before uploading your app."
-msgid ""
-"Apps uploaded to the OpenStore are subject to our submission rules and "
-"content policy. "
-"You can review the rules and policies before uploading your app."
-msgstr ""
-"На праграмы, размешчаныя на OpenStore, распаўсюджваюцца нашыя правілы і "
-"палітыка. Вы можаце азнаёміцца з імі перад запампоўваннем праграмы."
-
-msgid "Arch"
-msgstr "Архітэктура"
-
-msgid "Architecture"
-msgstr "Архітэктура"
-
-msgid "Audio"
-msgstr "Аўдыё"
-
-msgid "Back"
-msgstr "Назад"
-
-msgid "Badge"
-msgstr "Банер"
-
-msgid "Badges"
-msgstr "Банеры"
-
-msgid "Bluetooth"
-msgstr "Bluetooth"
-
-msgid "Bookmark"
-msgstr ""
-
-msgid "Bookmarks"
-msgstr ""
-
-msgid "Browse"
-msgstr "Агляд"
-
-msgid "Browse Apps"
-msgstr "Агляд праграм"
-
-msgid "Bug Tracker"
-msgstr "Трэкер хібаў"
-
-msgid "Calendar"
-msgstr "Каляндар"
-
-msgid "Camera"
-msgstr "Камера"
-
-msgid "Cancel"
-msgstr "Скасаваць"
-
-msgid "Category"
-msgstr "Катэгорыя"
-
-msgid "Changelog"
-msgstr "Спіс змен"
-
-msgid "Channel"
-msgstr "Канал"
-
-msgid "Channels"
-msgstr "Каналы"
-
-msgid "Child Endangerment"
-msgstr "Абмежаванне для дзяцей"
-
-msgid "Choose a category"
-msgstr "Абярыце катэгорыю"
-
-msgid "Choose a license"
-msgstr "Абярыце ліцэнзію"
-
-msgid "Choose a maintainer"
-msgstr "Абярыце суправаджальніка"
-
-msgid "Completed"
-msgstr ""
-
-msgid "Connectivity"
-msgstr "Сувязь"
-
-msgid "Contact"
-msgstr "Кантакт"
-
-msgid "Contacts"
-msgstr "Кантакты"
-
-msgid "Content Exchange"
-msgstr "Абмен змесцівам"
-
-msgid "Content Exchange Source"
-msgstr "Крыніца абмену змесцівам"
-
-msgid "Contributors"
-msgstr "Удзельнікі"
-
-msgid "Copy to clipboard"
-msgstr "Скапіяваць у буфер абмену"
-
-msgid "Count"
-msgstr "Колькасць"
-
-msgid "Create"
-msgstr "Стварыць"
-
-msgid "Debug"
-msgstr "Адладка"
-
-msgid "Delete"
-msgstr "Выдаліць"
-
-msgid "Description"
-msgstr "Апісанне"
-
-msgid "Discovery"
-msgstr "Агляд"
-
-#, fuzzy
-#| msgid "Picture Files"
-msgid "Document Files"
-msgstr "Файлы выяў"
-
-msgid "Donate"
-msgstr "Ахвяраванне"
-
-msgid "Donate URL"
-msgstr "URL ахвяравання"
-
-msgid "Download"
-msgstr "Спампаваць"
-
-msgid "Download Stats"
-msgstr "Колькасць спампоўванняў"
-
-msgid "Download the OpenStore App"
-msgstr "Спампаваць праграму OpenStore"
-
-msgid "Downloads"
-msgstr "Спампоўкі"
-
-msgid "Downloads of the latest version"
-msgstr "Спампоўванне апошняй версіі"
-
-msgid "Drag and drop to sort screenshots."
-msgstr "Каб адсартаваць здымкі экрана, націсніце і перацягніце адно з іх."
-
-msgid "Edit"
-msgstr "Рэдагаваць"
-
-msgid "Error"
-msgstr "Памылка"
-
-msgid "Feeds"
-msgstr "Стужкі"
-
-msgid "File"
-msgstr "Файл"
-
-msgid "File Upload"
-msgstr "Запампоўванне файла"
-
-msgid "Focal"
-msgstr ""
-
-#, fuzzy
-#| msgid ""
-#| "For any questions you may have or help you may need just chat with us in "
-#| "our telegram group. "
-#| "You can also submit issues, bugs, and feature requests to our GitLab "
-#| "bug tracker."
-msgid ""
-"For any questions you may have or help you may need just chat with us in our "
-"telegram group. "
-"You can also submit issues, bugs, and feature requests to our GitLab bug "
-"tracker."
-msgstr ""
-"Па любых пытаннях вы можаце звязацца з намі ў нашай суполцы ў тэлеграме. Вы "
-"таксама можаце адпраўляць прапановы і справаздачы пра хібы ў нашым трэкеры "
-"хібаў на GitLab."
-
-msgid "Full System Access"
-msgstr "Поўны доступ да сістэмы"
-
-msgid "Gambling"
-msgstr "Азартныя гульні"
-
-msgid "Get your badge"
-msgstr "Атрымайце свой банер"
-
-#, fuzzy
-#| msgid ""
-#| "Give a short explanation why you can’t publish the app without extra "
-#| "privileges. "
-#| "No need to go into details, a one liner like \"needs to run a daemon in "
-#| "the background\" will do. "
-#| "List all the special features you have, if there are more."
-msgid ""
-"Give a short explanation why you can’t publish the app without extra "
-"privileges. "
-"No need to go into details, a one liner like \"needs to run a daemon in the "
-"background\" will do. "
-"List all the special features you have, if there are more."
-msgstr ""
-"Дайце кароткае тлумачэнне, чаму вы не можаце апублікаваць праграму без "
-"дадатковых правоў доступу. Няма патрэбы апісваць вельмі падрабязна, "
-"дастаткова кароткага апісання кшталту \"патрэбна запускаць у фонавым "
-"рэжыме\". Пералічыце ўсе адмысловыя функцыі, калі іх больш за адну."
-
-msgid "Go back a page"
-msgstr "Вярнуцца да папярэдняй старонкі"
-
-msgid "Go to the next page"
-msgstr "Перайсці да наступнай старонкі"
-
-msgid "GPL v3 License"
-msgstr "Ліцэнзія GPL v3"
-
-msgid "Harassment, Bullying, or Hate Speech"
-msgstr "Пагрозы, цкаванне ці лаянка"
-
-msgid "History"
-msgstr "Гісторыя"
-
-msgid "Icon"
-msgstr "Значок"
-
-msgid "ID"
-msgstr "ID"
-
-#, fuzzy
-#| msgid ""
-#| "If an application could be published without manual review if it wouldn’t "
-#| "be for that one cool feature, "
-#| "publish a stripped down version! "
-#| "Not everyone will want to install apps with less confinement."
-msgid ""
-"If an application could be published without manual review if it wouldn’t be "
-"for that one cool feature, "
-"publish a stripped down version! "
-"Not everyone will want to install apps with less confinement."
-msgstr ""
-"Калі б праграмы можна было б публікаваць без праверкі, то не было б "
-"магчымасці дадаваць праграмы з дадатковымі правамі доступу, і давялося бы "
-"публікаваць абрэзаныя версіі! Ні ўсім даспадобы праграмы з абмежаванымі "
-"магчымасцямі."
-
-msgid "Illegal Activities"
-msgstr "Нелегальная дзейнасць"
-
-msgid "In App Purchases"
-msgstr "Пакупкі ў праграме"
-
-msgid "Info"
-msgstr "Звесткі"
-
-msgid "Install"
-msgstr "Усталяваць"
-
-msgid "Install via the OpenStore app"
-msgstr "Усталяваць праз праграму OpenStore"
-
-msgid "Jump to the first page"
-msgstr "Перайсці да першай старонкі"
-
-msgid "Jump to the last page"
-msgstr "Перайсці да апошняй старонкі"
-
-msgid "Keep Display On"
-msgstr "Забарона выключэння дысплея"
-
-msgid "Keep your api key private!"
-msgstr "Нікому не паказвайце свой ключ api!"
-
-msgid "Keywords"
-msgstr "Ключавыя словы"
-
-msgid "Language"
-msgstr "Мова"
-
-msgid "Latest Update"
-msgstr "Нядаўна абноўленыя"
-
-msgid "Least Popular"
-msgstr ""
-
-msgid "License"
-msgstr "Ліцэнзія"
-
-msgid "Location"
-msgstr "Месцазнаходжанне"
-
-msgid "Locked"
-msgstr "Заблакавана"
-
-msgid "Log In"
-msgstr "Увайсці"
-
-msgid "Log in to the OpenStore to be able to manage your apps."
-msgstr "Каб кіраваць сваімі праграмамі, увайдзіце ў OpenStore."
-
-msgid "Log Out"
-msgstr "Выйсці"
-
-msgid "Login"
-msgstr "Увайсці"
-
-msgid "Login to submit your app"
-msgstr "Увайдзіце, каб апублікаваць сваю праграму"
-
-msgid "Login via GitHub"
-msgstr "Увайсці праз GitHub"
-
-msgid "Login via GitLab"
-msgstr "Увайсці праз GitLab"
-
-msgid "Login via Ubuntu One"
-msgstr "Увайсці праз Ubuntu One"
-
-msgid "Maintainer"
-msgstr "Суправаджальнік"
-
-msgid "Malware"
-msgstr "Шкоднасная праграма"
-
-msgid "Manage"
-msgstr "Кіраванне"
-
-msgid "Manage Apps"
-msgstr "Кіраванне праграмамі"
-
-msgid "Microphone"
-msgstr "Мікрафон"
-
-msgid "Most Popular"
-msgstr ""
-
-msgid "Music Files"
-msgstr "Аўдыяфайлы"
-
-msgid "Name"
-msgstr "Назва"
-
-msgid "Navigate to the downloads folder"
-msgstr "Перайсці ў каталог спамповак"
-
-msgid "Networking"
-msgstr "Сетка"
-
-msgid "New Apps"
-msgstr "Новыя праграмы"
-
-msgid "New Revision"
-msgstr "Новая рэвізія"
-
-msgid "New revision for %{channel} was created!"
-msgstr "Новая рэвізія для %{channel} створаная!"
-
-msgid "New Revision for %{name}"
-msgstr "Новая рэвізія для %{name}"
-
-msgid "New revisions for %{channel} were created!"
-msgstr "Новая рэвізія для %{channel} створаная!"
-
-msgid "Newest"
-msgstr "Ад навейшых да старэйшых"
-
-msgid "NFC"
-msgstr ""
-
-msgid "No"
-msgstr "Не"
-
-msgid "No apps found."
-msgstr "Праграм не знойдзена."
-
-msgid "No longer available"
-msgstr "Недаступна"
-
-msgid "None"
-msgstr "Няма"
-
-msgid "Not published"
-msgstr "Не апублікавана"
-
-msgid "NSFW"
-msgstr "Змесціва 18+"
-
-msgid "NSFW content"
-msgstr "Змесціва 18+"
-
-#, fuzzy
-#| msgid "Version"
-msgid "Older Versions"
-msgstr "Версія"
-
-msgid "Oldest"
-msgstr "Ад старэйшых да навейшых"
-
-msgid "Oldest Update"
-msgstr "Даўно абноўленыя"
-
-#, fuzzy
-#| msgid ""
-#| "One of the main goals of the OpenStore is to provide a safe app store for "
-#| "people of all ages. "
-#| "To accomplish this goal we do not allow certain types of app to be "
-#| "published. "
-#| "Failure to follow the guidelines will result in your app being removed. "
-#| "Any account with serious infractions may be subject to termination. "
-#| "The OpenStore team thanks you for helping us promote a better environment "
-#| "for everyone."
-msgid ""
-"One of the main goals of the OpenStore is to provide a safe app store for "
-"people of all ages. "
-"To accomplish this goal we do not allow certain types of app to be "
-"published. "
-"Failure to follow the guidelines will result in your app being removed. "
-"Any account with serious infractions may be subject to termination. "
-"The OpenStore team thanks you for helping us promote a better environment "
-"for everyone."
-msgstr ""
-"Асноўная мэта OpenStore - стварэнне бяспечнай крамы праграм для ўсіх "
-"катэгорый карыстальнікаў. Таму мы не даем дазволу на размяшчэнне некаторых "
-"праграм. Калі не выконваць гэтыя правілы, то ваша праграма будзе выдаленая. "
-"Любы акаўнт з сур'ёзнымі парушэннямі можа быць знішчаны. Каманда OpenStore "
-"дзякуе вам за дапамогу па стварэнні цудоўнага мабільнага асяроддзя."
-
-#, fuzzy
-#| msgid ""
-#| "Only open source applications allowed for manual review: "
-#| "As the applications might have arbitrary access to the device, every "
-#| "manually reviewed app will get a source code review."
-msgid ""
-"Only open source applications allowed for manual review: "
-"As the applications might have arbitrary access to the device, every "
-"manually reviewed app will get a source code review."
-msgstr ""
-"Можна правяраць толькі праграмы з адкрытым зыходным кодам: Праграмы могуць "
-"мець доступ да закрытых даных прылады, таму ў кожнай праграмы, якая "
-"пераглядаецца, будзе правярацца зыходны код."
-
-#, fuzzy
-#| msgid ""
-#| "Only YouTube videos are supported at this time. Make sure the url is for "
-#| "the embedded video!"
-msgid ""
-"Only YouTube and Odysee videos are supported at this time. Make sure the url "
-"is for the embedded video!"
-msgstr ""
-"На дадзены момант падтрымліваюцца толькі відэа з YouTube. Пераканайцеся, што "
-"па спасылцы відэа з YouTube!"
-
-msgid "Open the terminal app"
-msgstr "Адкрыць тэрмінал"
-
-msgid "OpenStore API/Server Contributors"
-msgstr "Распрацоўнікі API/Server Contributors"
-
-msgid "OpenStore App Content Policy"
-msgstr "Правілы і палітыка OpenStore"
-
-msgid "OpenStore App Contributors"
-msgstr "Распрацоўнікі праграмы OpenStore"
-
-msgid "OpenStore Badges"
-msgstr "Банеры OpenStore"
-
-msgid "OpenStore group on Telegram"
-msgstr "Суполка OpenStore у Telegram"
-
-msgid "OpenStore source on GitLab"
-msgstr "Зыходны код OpenStore на GitLab"
-
-msgid "OpenStore Website Contributors"
-msgstr "У стварэнні сайта OpenStore бралі ўдзел"
-
-msgid "Override Type"
-msgstr "Тып перавызначэння"
-
-msgid "Package Info"
-msgstr "Звесткі пра пакунак"
-
-msgid "Page Not Found"
-msgstr "Старонка не знойдзеная"
-
-msgid "Permissions"
-msgstr "Правы доступу"
-
-msgid "Picture Files"
-msgstr "Файлы выяў"
-
-msgid "Presentation"
-msgstr "Прэзентацыя"
-
-msgid "Processing"
-msgstr ""
-
-msgid "Prohibited Apps"
-msgstr "Забароненыя праграмы"
-
-msgid "Promote your app on the OpenStore!"
-msgstr "Публікуйце і развівайце свае праграмы на OpenStore!"
-
-#, fuzzy
-#| msgid ""
-#| "Promote your app on the OpenStore! Add these badges to your website, "
-#| "code repository, social media, or anywhere on the internet. The badges "
-#| "are available in several different languages and in both PNG and SVG "
-#| "formats."
-msgid ""
-"Promote your app on the OpenStore! Add these badges to your website, "
-"code repository, social media, or anywhere on the internet. The badges "
-"are available in several different languages and in both PNG and SVG "
-"formats."
-msgstr ""
-"Рэкламуйце сваю праграму на OpenStore!Дадайце гэтыя значкі на свой сайт, у "
-"рэпазіторый, у сацыяльныя сеткі і інш.Значкі даступныя на некалькіх розных "
-"мовах ў фарматах  PNG і SVG."
-
-msgid "Public Link"
-msgstr "Публічная спасылка"
-
-msgid "Publish"
-msgstr "Апублікаваць"
-
-msgid "Published"
-msgstr "Апублікавана"
-
-msgid "Published Date"
-msgstr "Дата публікацыі"
-
-#, fuzzy
-#| msgid "Published"
-msgid "Publisher"
-msgstr "Апублікавана"
-
-msgid "Push Notifications"
-msgstr "Push-апавяшчэнні"
-
-#, fuzzy
-#| msgid "Read Picture Files"
-msgid "Read Document Files"
-msgstr "Чытанне выяў"
-
-msgid "Read Music Files"
-msgstr "Чытанне аўдыяфайлаў"
-
-msgid "Read Picture Files"
-msgstr "Чытанне выяў"
-
-msgid "Read Video Files"
-msgstr "Чытанне відэафайлаў"
-
-msgid "Relevance"
-msgstr "Актуальнасць"
 
 msgid "Report an Issue"
 msgstr "Паведаміць пра праблему"
 
-msgid "Restricted permission"
-msgstr "Абмежаваныя правы"
+msgid "Chat with us on Telegram"
+msgstr "Chat with us on Telegram"
 
-msgid "Review Exceptions"
-msgstr ""
-
-#, fuzzy
-#| msgid "Webview"
-msgid "Reviews"
-msgstr "Webview"
-
-msgid "Revision"
-msgstr "Рэвізія"
-
-msgid "RSS Feeds"
-msgstr "Стужкі RSS"
-
-msgid "Rules for Submission"
-msgstr "Правілы публікацыі праграм"
-
-msgid "Rules for Submissions Requiring Manual Review"
-msgstr "Правілы для праграма, якія мусяць правярацца ўласнаручна"
-
-msgid "Run the command:"
-msgstr "Запусціць загад:"
-
-msgid "Save"
-msgstr "Захаваць"
-
-msgid "Screenshots"
-msgstr "Здымкі экрана"
-
-msgid "Screenshots (Limit 5)"
-msgstr "Здымкі экрана (не больш за 5)"
-
-msgid "Search"
-msgstr "Пошук"
-
-msgid ""
-"Send us a link to a repository for your app to our telegram group along with "
-"some instructions on how to build it."
-msgstr ""
-"Адпраўце спасылку на рэпазіторый разам з інструкцыямі па зборцы вашай "
-"праграмы ў нашу суполку ў тэлеграме."
-
-msgid "Sensors"
-msgstr "Датчыкі"
-
-msgid "Sexually Explicit Content"
-msgstr "Змесціва 18+"
-
-msgid "Show All Revisions"
-msgstr "Паказваць усе рэвізіі"
-
-msgid "Show NSFW Content"
-msgstr "Паказваць змесціва 18+"
+msgid "Code of Conduct"
+msgstr "Code of Conduct"
 
 msgid "Site Status"
 msgstr "Статус сайта"
 
-msgid "Sort By"
-msgstr "Сартаванне"
-
-msgid "Source"
-msgstr "Зыходныя даныя"
-
-msgid "Source Code"
-msgstr "Зыходны код"
-
-msgid "Source URL"
-msgstr "Зыходны URL"
-
 msgid "Stats"
 msgstr "Статыстыка"
 
-msgid "Status"
-msgstr "Статус"
+#, fuzzy
+#| msgid "Search"
+msgid "Search..."
+msgstr "Пошук"
 
 msgid "Submit"
 msgstr "Пацвердзіць"
 
-msgid "Submit App"
-msgstr "Апублікваць праграму"
-
-msgid "Submit your app"
-msgstr "Апублікаваць сваю праграму"
-
-msgid "Success"
-msgstr "Выканана"
-
-msgid "Support"
-msgstr "Падтрымка"
-
-msgid "Support URL"
-msgstr "URL падтрымкі"
-
-msgid "Tag Line"
-msgstr "Радок апісання"
-
-msgid "Telegram"
-msgstr "Telegram"
-
-msgid "Terms"
-msgstr "Умовы выкарыстання"
-
-msgid "The app you are looking for has been removed or does not exist"
-msgstr "Праграма, якую вы шукаеце, не існуе альбо была выдаленая"
+msgid "Browse"
+msgstr "Агляд"
 
 #, fuzzy
-#| msgid ""
-#| "The apps available for download from the OpenStore have their own "
-#| "licensing and terms. "
-#| "Consult each individual app's page for more information."
+#| msgid "All Categories"
+msgid "Categories"
+msgstr "Усе катэгорыі"
+
+msgid "About"
+msgstr "Пра OpenStore"
+
+msgid "Profile"
+msgstr "Profile"
+
+msgid "Manage Apps"
+msgstr "Кіраванне праграмамі"
+
+msgid "Logout"
+msgstr "Logout"
+
+msgid "Login"
+msgstr "Увайсці"
+
+#, fuzzy
+#| msgid "Violence"
+msgid "Cartoon Violence"
+msgstr "Гвалт"
+
+#, fuzzy
+#| msgid "Violence"
+msgid "Fantasy Violence"
+msgstr "Гвалт"
+
+#, fuzzy
+#| msgid "Violence"
+msgid "Realistic Violence"
+msgstr "Гвалт"
+
+msgid "Bloodshed"
+msgstr "Bloodshed"
+
+#, fuzzy
+#| msgid "Violence"
+msgid "Sexual Violence"
+msgstr "Гвалт"
+
+#, fuzzy
+#| msgid "Description"
+msgid "Desecration"
+msgstr "Апісанне"
+
+msgid "Human Slavery"
+msgstr "Human Slavery"
+
+msgid "Alcohol"
+msgstr "Alcohol"
+
+msgid "Narcotics"
+msgstr "Narcotics"
+
+msgid "Tobacco"
+msgstr "Tobacco"
+
+msgid "Nudity"
+msgstr "Nudity"
+
+msgid "Sexual Themes"
+msgstr "Sexual Themes"
+
+msgid "Profanity"
+msgstr "Profanity"
+
+msgid "Humor"
+msgstr "Humor"
+
+#, fuzzy
+#| msgid "Description"
+msgid "Discrimination"
+msgstr "Апісанне"
+
+msgid "Online Text Messaging"
+msgstr "Online Text Messaging"
+
+msgid "Information Sharing"
+msgstr "Information Sharing"
+
+#, fuzzy
+#| msgid "Media & Video"
+msgid "Audio & Video Chat"
+msgstr "Медыя і відэа"
+
+#, fuzzy
+#| msgid "Location"
+msgid "Location Sharing"
+msgstr "Месцазнаходжанне"
+
+#, fuzzy
+#| msgid "Content Exchange"
+msgid "Contact Sharing"
+msgstr "Абмен змесцівам"
+
+#, fuzzy
+#| msgid "In App Purchases"
+msgid "In-App Purchases"
+msgstr "Пакупкі ў праграме"
+
+msgid "Advertising"
+msgstr "Advertising"
+
+msgid "Gambling"
+msgstr "Азартныя гульні"
+
+msgid "Cartoon characters in unsafe situations"
+msgstr "Cartoon characters in unsafe situations"
+
+msgid "Cartoon characters in aggressive conflict"
+msgstr "Cartoon characters in aggressive conflict"
+
+msgid "Cartoon characters showing graphic violence"
+msgstr "Cartoon characters showing graphic violence"
+
+msgid "Fantasy characters in unsafe situations"
+msgstr "Fantasy characters in unsafe situations"
+
+msgid "Fantasy characters in aggressive conflict"
+msgstr "Fantasy characters in aggressive conflict"
+
+msgid "Fantasy characters with graphic violence"
+msgstr "Fantasy characters with graphic violence"
+
+msgid "Realistic characters in unsafe situations"
+msgstr "Realistic characters in unsafe situations"
+
+msgid "Realistic characters in depictions of aggressive conflict"
+msgstr "Realistic characters in depictions of aggressive conflict"
+
+msgid "Realistic characters with graphic violence"
+msgstr "Realistic characters with graphic violence"
+
+msgid "Unrealistic bloodshed"
+msgstr "Unrealistic bloodshed"
+
+msgid "Realistic bloodshed"
+msgstr "Realistic bloodshed"
+
+msgid "Depictions of bloodshed and the mutilation of body parts"
+msgstr "Depictions of bloodshed and the mutilation of body parts"
+
+msgid "Rape or other violent sexual behavior"
+msgstr "Rape or other violent sexual behavior"
+
+msgid "Visible dead human remains"
+msgstr "Visible dead human remains"
+
+msgid "Dead human remains that are exposed to the elements"
+msgstr "Dead human remains that are exposed to the elements"
+
 msgid ""
-"The apps available for download from the OpenStore have their own licensing "
-"and terms. "
-"Consult each individual app's page for more information."
+"Graphic depictions of desecration of human bodies, for example being eaten "
+"by wild animals"
 msgstr ""
-"У праграм на OpenStore ўласныя ліцэнзіі і ўмовы выкарыстання. Іх можна "
-"пабачыць на старонцы праграмы."
+"Graphic depictions of desecration of human bodies, for example being eaten "
+"by wild animals"
 
-msgid "The changes to %{name} were saved!"
-msgstr "Змены ў %{name} захаваныя!"
+msgid "Depictions or references to historical slavery"
+msgstr "Depictions or references to historical slavery"
 
-#, fuzzy
-#| msgid ""
-#| "The OpenStore a non-profit volunteer project. "
-#| "Although every effort is made to ensure that everything in the "
-#| "repository is safe to install, you use it AT YOUR OWN RISK. "
-#| "Apps uploaded to the OpenStore will be subject to an automated review "
-#| "process or "
-#| "a manual review process to check for potential security or privacy "
-#| "issues. "
-#| "This checking is far from exhaustive though, and there are no "
-#| "guarantees."
+msgid "Depictions of modern-day slavery"
+msgstr "Depictions of modern-day slavery"
+
+msgid "Graphic depictions of modern-day slavery"
+msgstr "Graphic depictions of modern-day slavery"
+
+msgid "References to alcoholic beverages"
+msgstr "References to alcoholic beverages"
+
+msgid "Use of alcoholic beverages"
+msgstr "Use of alcoholic beverages"
+
+msgid "References to illicit drugs"
+msgstr "References to illicit drugs"
+
+msgid "Use of illicit drugs"
+msgstr "Use of illicit drugs"
+
+msgid "References to tobacco products"
+msgstr "References to tobacco products"
+
+msgid "Use of tobacco products"
+msgstr "Use of tobacco products"
+
+msgid "Brief artistic nudity"
+msgstr "Brief artistic nudity"
+
+msgid "Prolonged nudity"
+msgstr "Prolonged nudity"
+
+msgid "Explicit nudity showing nipples or sexual organs"
+msgstr "Explicit nudity showing nipples or sexual organs"
+
+msgid "Provocative references or depictions"
+msgstr "Provocative references or depictions"
+
+msgid "Sexual references or depictions"
+msgstr "Sexual references or depictions"
+
+msgid "Graphic sexual behavior"
+msgstr "Graphic sexual behavior"
+
+msgid "Mild or infrequent use of profanity"
+msgstr "Mild or infrequent use of profanity"
+
+msgid "Moderate use of profanity"
+msgstr "Moderate use of profanity"
+
+msgid "Strong or frequent use of profanity"
+msgstr "Strong or frequent use of profanity"
+
+msgid "Slapstick humor"
+msgstr "Slapstick humor"
+
+msgid "Vulgar or bathroom humor"
+msgstr "Vulgar or bathroom humor"
+
+msgid "Mature or sexual humor"
+msgstr "Mature or sexual humor"
+
+msgid "Negativity towards a specific group of people, e.g. ethnic jokes"
+msgstr "Negativity towards a specific group of people, e.g. ethnic jokes"
+
 msgid ""
-"The OpenStore a non-profit volunteer project. "
-"Although every effort is made to ensure that everything in the repository is "
-"safe to install, you use it AT YOUR OWN RISK. "
-"Apps uploaded to the OpenStore will be subject to an automated review "
-"process or "
-"a manual review process to check for potential security or privacy issues. "
-"This checking is far from exhaustive though, and there are no guarantees."
+"Discrimination designed to cause emotional harm, e.g. racism or homophobia"
 msgstr ""
-"OpenStore - некамерцыйны праект. Робяцца ўсе намаганні для таго, каб усе "
-"праграмы ў рэпазіторыі былі бяспечнымі, але не даецца АНІЯКІХ ГАРАНТЫЙ. "
-"Праграмы, запампаваныя ў OpenStore, праходзяць аўтаматычную альбо асабістую "
-"праверку на наяўнасць праблем з бяспекаю. Гэтыя працэсы не бездакорныя, таму "
-"гарантый няма."
+"Discrimination designed to cause emotional harm, e.g. racism or homophobia"
 
-#, fuzzy
-#| msgid ""
-#| "The OpenStore app is installed by default on the UBports builds of Ubuntu "
-#| "Touch. "
-#| "But if you need to install the OpenStore manually, follow these steps:"
+msgid "Explicit discrimination based on gender, sexuality, race or religion"
+msgstr "Explicit discrimination based on gender, sexuality, race or religion"
+
+msgid "User-to-user interactions without chat functionality"
+msgstr "User-to-user interactions without chat functionality"
+
+msgid "Moderated messaging between users"
+msgstr "Moderated messaging between users"
+
+msgid "Uncontrolled chat functionality between users"
+msgstr "Uncontrolled chat functionality between users"
+
+msgid "Using any online API, e.g. a user-counter"
+msgstr "Using any online API, e.g. a user-counter"
+
+msgid "Sharing diagnostic data not identifiable to the user"
+msgstr "Sharing diagnostic data not identifiable to the user"
+
+msgid "Sharing information identifiable to the user, e.g. crash dumps"
+msgstr "Sharing information identifiable to the user, e.g. crash dumps"
+
+msgid "Moderated audio or video chat between users"
+msgstr "Moderated audio or video chat between users"
+
+msgid "Uncontrolled audio or video chat between users"
+msgstr "Uncontrolled audio or video chat between users"
+
+msgid "Sharing physical location to other users"
+msgstr "Sharing physical location to other users"
+
+msgid "Sharing contact details with other users"
+msgstr "Sharing contact details with other users"
+
+msgid "Users are encouraged to donate real money, e.g. using Patreon"
+msgstr "Users are encouraged to donate real money, e.g. using Patreon"
+
 msgid ""
-"The OpenStore app is installed by default on the UBports builds of Ubuntu "
-"Touch. "
-"But if you need to install the OpenStore manually, follow these steps:"
+"Ability to spend real money in-app, e.g. buying new content or new levels"
 msgstr ""
-"Праграма OpenStore папярэдне ўсталяваная ў зборках Ubuntu Touch ад UBports. "
-"Калі ж вам патрэбна ўласнаручна ўсталяваць OpenStore, выканайце наступныя "
-"дзеянні:"
+"Ability to spend real money in-app, e.g. buying new content or new levels"
 
-msgid "The OpenStore is made possible by many amazing contributors:"
-msgstr "Ствараць OpenStore дапамагалі шмат цудоўных людзей:"
+msgid "Product placement, e.g. billboards in a football game"
+msgstr "Product placement, e.g. billboards in a football game"
+
+msgid "Explicit references to specific brands or trademarked products"
+msgstr "Explicit references to specific brands or trademarked products"
+
+msgid "Users are encouraged to purchase specific real-world items"
+msgstr "Users are encouraged to purchase specific real-world items"
+
+msgid "Gambling on random events using tokens or credits"
+msgstr "Gambling on random events using tokens or credits"
+
+msgid "Gambling using fictional money"
+msgstr "Gambling using fictional money"
+
+msgid "Gambling using real money"
+msgstr "Gambling using real money"
+
+msgid "Mild"
+msgstr "Mild"
+
+msgid "Moderate"
+msgstr "Moderate"
+
+msgid "Intense"
+msgstr "Intense"
+
+#, fuzzy
+#| msgid "Content Exchange"
+msgid "Content Rating"
+msgstr "Абмен змесцівам"
+
+msgid "This app has not been rated"
+msgstr "This app has not been rated"
+
+#, fuzzy
+#| msgid "All Types"
+msgid "All Ages"
+msgstr "Усе тыпы"
+
+msgid "No concerning content"
+msgstr "No concerning content"
+
+msgid "Self reported rating using Open Age Rating Service"
+msgstr "Self reported rating using Open Age Rating Service"
+
+msgid "Reviewed %{date} for version %{version}"
+msgstr "Reviewed %{date} for version %{version}"
+
+#, fuzzy
+#| msgid "Version"
+msgid "(older version)"
+msgstr "Версія"
+
+msgid "The open source app store for Ubuntu Touch"
+msgstr "The open source app store for Ubuntu Touch"
+
+#, fuzzy
+#| msgid "Page Not Found"
+msgid "Not Found"
+msgstr "Старонка не знойдзеная"
+
+msgid ""
+"The app or page you are looking for could not be found. Try using the search "
+"bar."
+msgstr ""
+"The app or page you are looking for could not be found. Try using the search "
+"bar."
+
+#, fuzzy
+#| msgid "Download the OpenStore App"
+msgid "About the OpenStore"
+msgstr "Спампаваць праграму OpenStore"
 
 #, fuzzy
 #| msgid ""
-#| "The OpenStore is the official app store for Ubuntu Touch. "
-#| "It is an open source project run by a team of volunteers with help from "
-#| "the community. "
-#| "You can discover and install new apps on your Ubuntu Touch device. "
-#| "You can also upload and manage your own apps for publication. "
-#| "The OpenStore encourages the apps published within to be open source, "
-#| "but also accepts proprietary apps."
+#| "The OpenStore is the official app store for Ubuntu Touch. It is an open "
+#| "source project run by a team of volunteers with help from the community. "
+#| "You can discover and install new apps on your Ubuntu Touch device. You "
+#| "can also upload and manage your own apps for publication. The OpenStore "
+#| "encourages the apps published within to be open source, but also accepts "
+#| "proprietary apps."
 msgid ""
-"The OpenStore is the official app store for Ubuntu Touch. "
-"It is an open source project run by a team of volunteers with help from the "
-"community. "
-"You can discover and install new apps on your Ubuntu Touch device. "
-"You can also upload and manage your own apps for publication. "
-"The OpenStore encourages the apps published within to be open source, but "
-"also accepts proprietary apps."
+"The OpenStore is the official app repository for Ubuntu Touch. It is an open "
+"source project run by a team of volunteers with help from the community. You "
+"can discover and install new apps on your Ubuntu Touch device. You can also "
+"upload and manage your own apps for publication. The OpenStore encourages "
+"the apps published within to be open source, but also accepts proprietary "
+"apps."
 msgstr ""
 "OpenStore - афіцыйная крама праграм для Ubuntu Touch. Гэта адкрыты праект, "
 "які падтрымліваецца групай валанцёраў пры дапамозе супольнасці. Вы можаце "
@@ -981,33 +422,168 @@ msgstr ""
 "перавага праграмам з адкрытым зыходным кодам, але дапускаюцца і праграмы з "
 "закрытым кодам."
 
+msgid ""
+"The OpenStore is the official app repository for Ubuntu Touch and also a "
+"software manager for any Debian based Linux distribution. It is an open "
+"source project run by a team of volunteers with help from the community."
+msgstr ""
+"The OpenStore is the official app repository for Ubuntu Touch and also a "
+"software manager for any Debian based Linux distribution. It is an open "
+"source project run by a team of volunteers with help from the community."
+
+msgid "Learn more about Ubuntu Touch"
+msgstr "Learn more about Ubuntu Touch"
+
+msgid "Badges"
+msgstr "Банеры"
+
+msgid "Promote your app on the OpenStore!"
+msgstr "Публікуйце і развівайце свае праграмы на OpenStore!"
+
+msgid "Get your badge"
+msgstr "Атрымайце свой банер"
+
+msgid "Install"
+msgstr "Усталяваць"
+
 #, fuzzy
 #| msgid ""
-#| "The OpenStore respects your privacy. "
-#| "We don't track you or your device. "
-#| "You do not need an account to download and install apps and we do not "
-#| "track your downloads. "
-#| "For developer information we count the number of downloads per app "
-#| "revision. "
-#| "Information about your device (the cpu architecture, framework "
-#| "versions, OS version, and OS language) "
-#| "are sent to the server to allow it to filter apps to only what you can "
-#| "install and present your native language where possible. "
-#| "This information is not logged or stored and cannot be used to uniquely "
-#| "identify you."
+#| "The OpenStore app is installed by default on the UBports builds of Ubuntu "
+#| "Touch. But if you need to install the OpenStore manually, follow these "
+#| "steps:"
 msgid ""
-"The OpenStore respects your privacy. "
-"We don't track you or your device. "
-"You do not need an account to download and install apps and we do not track "
-"your downloads. "
-"For developer information we count the number of downloads per app "
-"revision. "
+"The OpenStore app is installed by default on the UBports builds of Ubuntu "
+"Touch. But if you need to install the OpenStore manually, follow these steps:"
+msgstr ""
+"Праграма OpenStore папярэдне ўсталяваная ў зборках Ubuntu Touch ад UBports. "
+"Калі ж вам патрэбна ўласнаручна ўсталяваць OpenStore, выканайце наступныя "
+"дзеянні:"
+
+msgid "Download the OpenStore App"
+msgstr "Спампаваць праграму OpenStore"
+
+#, fuzzy
+#| msgid "Open the terminal app"
+msgid "Open the terminal app on your Ubuntu Touch device"
+msgstr "Адкрыць тэрмінал"
+
+msgid "Navigate to the downloads folder"
+msgstr "Перайсці ў каталог спамповак"
+
+msgid "Run the command:"
+msgstr "Запусціць загад:"
+
+msgid "Contact"
+msgstr "Кантакт"
+
+#, fuzzy
+#| msgid ""
+#| "For any questions you may have or help you may need just chat with us in "
+#| "our telegram group. You can also submit issues, bugs, and feature "
+#| "requests to our GitLab bug tracker."
+msgid ""
+"For any questions you may have or help you may need just chat with us in our "
+"telegram group. You can also submit issues, bugs, and feature requests to "
+"our GitLab bug tracker."
+msgstr ""
+"Па любых пытаннях вы можаце звязацца з намі ў нашай суполцы ў тэлеграме. Вы "
+"таксама можаце адпраўляць прапановы і справаздачы пра хібы ў нашым трэкеры "
+"хібаў на GitLab."
+
+msgid "OpenStore group on Telegram"
+msgstr "Суполка OpenStore у Telegram"
+
+msgid "Bug Tracker"
+msgstr "Трэкер хібаў"
+
+msgid "License"
+msgstr "Ліцэнзія"
+
+#, fuzzy
+#| msgid ""
+#| "The source code for OpenStore related projects is available under the GPL "
+#| "v3. You can find the code on the OpenStore GitLab page."
+msgid ""
+"The source code for OpenStore related projects is available under the GPL v3 "
+"and AGPL. You can find the code on the OpenStore GitLab page."
+msgstr ""
+"Зыходны код праектаў, звязаных з OpenStore, даступны на ўмовах ліцэнзіі GPL "
+"v3. Вы можаце знайсці яго на старонцы OpenStore на GitLab."
+
+msgid "GPL v3 License"
+msgstr "Ліцэнзія GPL v3"
+
+#, fuzzy
+#| msgid "GPL v3 License"
+msgid "AGPL License"
+msgstr "Ліцэнзія GPL v3"
+
+msgid "OpenStore source on GitLab"
+msgstr "Зыходны код OpenStore на GitLab"
+
+#, fuzzy
+#| msgid ""
+#| "The apps available for download from the OpenStore have their own "
+#| "licensing and terms. Consult each individual app's page for more "
+#| "information."
+msgid ""
+"The apps available for download from the OpenStore have their own licensing "
+"and terms. Consult each individual app's page for more information."
+msgstr ""
+"У праграм на OpenStore ўласныя ліцэнзіі і ўмовы выкарыстання. Іх можна "
+"пабачыць на старонцы праграмы."
+
+msgid "Terms"
+msgstr "Умовы выкарыстання"
+
+#, fuzzy
+#| msgid ""
+#| "The OpenStore a non-profit volunteer project. Although every effort is "
+#| "made to ensure that everything in the repository is safe to install, you "
+#| "use it AT YOUR OWN RISK. Apps uploaded to the OpenStore will be subject "
+#| "to an automated review process or a manual review process to check for "
+#| "potential security or privacy issues. This checking is far from "
+#| "exhaustive though, and there are no guarantees."
+msgid ""
+"The OpenStore a non-profit volunteer project. Although every effort is made "
+"to ensure that everything in the repository is safe to install, you use it "
+"AT YOUR OWN RISK. Apps uploaded to the OpenStore will be subject to an "
+"automated review process or a manual review process to check for potential "
+"security or privacy issues. This checking is far from exhaustive though, and "
+"there are no guarantees."
+msgstr ""
+"OpenStore - некамерцыйны праект. Робяцца ўсе намаганні для таго, каб усе "
+"праграмы ў рэпазіторыі былі бяспечнымі, але не даецца АНІЯКІХ ГАРАНТЫЙ. "
+"Праграмы, запампаваныя ў OpenStore, праходзяць аўтаматычную альбо асабістую "
+"праверку на наяўнасць праблем з бяспекаю. Гэтыя працэсы не бездакорныя, таму "
+"гарантый няма."
+
+msgid ""
+"The OpenStore respects your privacy. We don't track you or your device. You "
+"do not need an account to download and install apps and we do not track your "
+"downloads."
+msgstr ""
+"The OpenStore respects your privacy. We don't track you or your device. You "
+"do not need an account to download and install apps and we do not track your "
+"downloads."
+
+#, fuzzy
+#| msgid ""
+#| "The OpenStore respects your privacy. We don't track you or your device. "
+#| "You do not need an account to download and install apps and we do not "
+#| "track your downloads. For developer information we count the number of "
+#| "downloads per app revision. Information about your device (the cpu "
+#| "architecture, framework versions, OS version, and OS language) are sent "
+#| "to the server to allow it to filter apps to only what you can install and "
+#| "present your native language where possible. This information is not "
+#| "logged or stored and cannot be used to uniquely identify you."
+msgid ""
+"For developer information we count the number of downloads per app revision. "
 "Information about your device (the cpu architecture, framework versions, OS "
-"version, and OS language) "
-"are sent to the server to allow it to filter apps to only what you can "
-"install and present your native language where possible. "
-"This information is not logged or stored and cannot be used to uniquely "
-"identify you."
+"version, and OS language) are sent to the server to allow it to filter apps "
+"to only what you can install and present your native language where "
+"possible. This information is not logged or stored and cannot be used to "
+"uniquely identify you."
 msgstr ""
 "OpenStore паважае вашу прыватнасць. Мы не адсочваем вас і вашу прыладу. Для "
 "спампоўвання і ўсталёўкі праграм няма патрэбы ствараць акаўнт, мы не "
@@ -1018,87 +594,434 @@ msgstr ""
 "ўсталяваць, і наяўнасці моў, якімі вы карыстаецеся. Гэтая інфармацыя не "
 "захоўваецца і не можа быць ужытая для вашай ідэнтыфікацыі."
 
-msgid "The page you are looking for has been removed or does not exist"
-msgstr "Старонка, якую вы шукаеце, не існуе альбо была выдаленая"
+#, fuzzy
+#| msgid ""
+#| "Any personal data you decide to give us (e.g. your email address when "
+#| "registering for an account to upload your apps) goes no further than us, "
+#| "and will not be used for anything other than allowing you to maintain "
+#| "your apps and, in rare cases, contact you in the event there is an issue "
+#| "with your app. Additionally, this site uses cookies to keep you logged in "
+#| "to your account."
+msgid ""
+"Any personal data you decide to give us (e.g. your email address when "
+"registering for an account to upload your apps or leave a review) goes no "
+"further than us, and will not be used for anything other than allowing you "
+"to maintain your apps and, in rare cases, contact you in the event there is "
+"an issue with your app. Additionally, this site uses cookies to keep you "
+"logged in to your account."
+msgstr ""
+"Любыя асабістыя даныя, якія вы вырашыце нам даць (напрыклад, ваш адрас "
+"электроннай пошты пры рэгістрацыі акаўнта) будзе толькі ў нас, і будзе "
+"выкарыстоўвацца толькі па пытаннях падтрымкі вашай праграмы. Звяжыцеся з "
+"намі, калі ў вас узніклі праблемы. Акрамя таго, гэты сайт выкарыстоўвае "
+"файлы cookie."
 
 #, fuzzy
 #| msgid ""
-#| "The source code for OpenStore related projects is available under the GPL "
-#| "v3. "
-#| "You can find the code on the OpenStore GitLab page."
+#| "Any personal data you decide to give us (e.g. your email address when "
+#| "registering for an account to upload your apps) goes no further than us, "
+#| "and will not be used for anything other than allowing you to maintain "
+#| "your apps and, in rare cases, contact you in the event there is an issue "
+#| "with your app. Additionally, this site uses cookies to keep you logged in "
+#| "to your account."
 msgid ""
-"The source code for OpenStore related projects is available under the GPL "
-"v3. "
-"You can find the code on the OpenStore GitLab page."
+"Any personal data you decide to give us (e.g. your email address when "
+"registering for an account to leave a review) goes no further than us. "
+"Additionally, this site uses cookies to keep you logged in to your account."
 msgstr ""
-"Зыходны код праектаў, звязаных з OpenStore, даступны на ўмовах ліцэнзіі GPL "
-"v3. Вы можаце знайсці яго на старонцы OpenStore на GitLab."
+"Любыя асабістыя даныя, якія вы вырашыце нам даць (напрыклад, ваш адрас "
+"электроннай пошты пры рэгістрацыі акаўнта) будзе толькі ў нас, і будзе "
+"выкарыстоўвацца толькі па пытаннях падтрымкі вашай праграмы. Звяжыцеся з "
+"намі, калі ў вас узніклі праблемы. Акрамя таго, гэты сайт выкарыстоўвае "
+"файлы cookie."
+
+#, fuzzy
+#| msgid ""
+#| "Apps uploaded to the OpenStore are subject to our submission rules and "
+#| "content policy. You can review the rules and policies before uploading "
+#| "your app."
+msgid ""
+"Apps uploaded to the OpenStore are subject to our submission rules and "
+"content policy. You can review the rules and policies before uploading your "
+"app."
+msgstr ""
+"На праграмы, размешчаныя на OpenStore, распаўсюджваюцца нашыя правілы і "
+"палітыка. Вы можаце азнаёміцца з імі перад запампоўваннем праграмы."
+
+msgid "Submit your app"
+msgstr "Апублікаваць сваю праграму"
+
+msgid "UBports Code of Conduct"
+msgstr "UBports Code of Conduct"
+
+msgid "App Submission Tutorial"
+msgstr ""
+
+msgid "Contributors"
+msgstr "Удзельнікі"
+
+msgid "The OpenStore is made possible by many amazing contributors:"
+msgstr "Ствараць OpenStore дапамагалі шмат цудоўных людзей:"
+
+msgid "OpenStore API/Server Contributors"
+msgstr "Распрацоўнікі API/Server Contributors"
+
+msgid "OpenStore Website Contributors"
+msgstr "У стварэнні сайта OpenStore бралі ўдзел"
+
+msgid "OpenStore App Contributors"
+msgstr "Распрацоўнікі праграмы OpenStore"
 
 msgid ""
-"There was an error trying to find this app, please refresh and try again."
+"And many amazing developers, testers, and users from the OpenStore community!"
 msgstr ""
-"Падчас пошуку праграмы адбылася памылка. Калі ласка, абнавіце старонку і "
-"паспрабуйце зноў."
+"І шмат цудоўных распрацоўнікаў, тэставальнікаў і карыстальнікаў з "
+"супольнасці OpenStore!"
+
+msgid "Accounts"
+msgstr "Акаўнты"
+
+msgid "Audio"
+msgstr "Аўдыё"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Calendar"
+msgstr "Каляндар"
+
+msgid "Camera"
+msgstr "Камера"
+
+msgid "Connectivity"
+msgstr "Сувязь"
+
+msgid "Contacts"
+msgstr "Кантакты"
+
+msgid "Content Exchange Source"
+msgstr "Крыніца абмену змесцівам"
+
+msgid "Content Exchange"
+msgstr "Абмен змесцівам"
+
+msgid "Debug"
+msgstr "Адладка"
+
+#, fuzzy
+#| msgid "Read Picture Files"
+msgid "Read Document Files"
+msgstr "Чытанне выяў"
+
+#, fuzzy
+#| msgid "Picture Files"
+msgid "Document Files"
+msgstr "Файлы выяў"
+
+msgid "History"
+msgstr "Гісторыя"
+
+msgid "In App Purchases"
+msgstr "Пакупкі ў праграме"
+
+msgid "Keep Display On"
+msgstr "Забарона выключэння дысплея"
+
+msgid "Location"
+msgstr "Месцазнаходжанне"
+
+msgid "Microphone"
+msgstr "Мікрафон"
+
+msgid "Read Music Files"
+msgstr "Чытанне аўдыяфайлаў"
+
+msgid "Music Files"
+msgstr "Аўдыяфайлы"
+
+msgid "NFC"
+msgstr ""
+
+msgid "Networking"
+msgstr "Сетка"
+
+msgid "Read Picture Files"
+msgstr "Чытанне выяў"
+
+msgid "Picture Files"
+msgstr "Файлы выяў"
+
+msgid "Push Notifications"
+msgstr "Push-апавяшчэнні"
+
+msgid "Sensors"
+msgstr "Датчыкі"
+
+msgid "User Metrics"
+msgstr "Метрыка карыстальніка"
+
+msgid "Read Video Files"
+msgstr "Чытанне відэафайлаў"
+
+msgid "Video Files"
+msgstr "Відэафайлы"
+
+msgid "Video"
+msgstr "Відэа"
+
+msgid "Webview"
+msgstr "Webview"
+
+msgid "Full System Access"
+msgstr "Поўны доступ да сістэмы"
+
+#, fuzzy
+#| msgid "Permissions"
+msgid "Unknown Permissions"
+msgstr "Правы доступу"
+
+msgid "Contains AI-generated content and/or code (reported by publisher)."
+msgstr "Contains AI-generated content and/or code (reported by publisher)."
 
 msgid ""
-"There was an error trying to load the app list, please refresh and try again."
+"Does not contain AI-generated content and/or code (reported by publisher)."
+msgstr ""
+"Does not contain AI-generated content and/or code (reported by publisher)."
+
+msgid "Not reported by the publisher."
+msgstr "Not reported by the publisher."
+
+msgid "New!"
+msgstr "New!"
+
+msgid "App"
+msgstr "Праграма"
+
+msgid "Bookmark"
+msgstr ""
+
+msgid "Web App"
+msgstr "Сеціўная праграма"
+
+msgid "Download"
+msgstr "Спампаваць"
+
+#, fuzzy
+#| msgid "Download"
+msgid "Download %{app}"
+msgstr "Спампаваць"
+
+#, fuzzy
+#| msgid "Version"
+msgid "Older versions"
+msgstr "Версія"
+
+msgid "Install via the OpenStore app"
+msgstr "Усталяваць праз праграму OpenStore"
+
+msgid "AI usage"
+msgstr "AI usage"
+
+#, fuzzy
+#| msgid ""
+#| "*This app contains NSFW content, to view the description and screenshots, "
+#| "click the above button."
+msgid "This app contains NSFW content, to click to reveal the screenshots."
+msgstr ""
+"*Гэтая праграма мае змесціва для дарослых. Каб праглядзець апісанне і  "
+"здымкі, пстрыкніце на кнопку ніжэй."
+
+#, fuzzy
+#| msgid "About Us"
+msgid "About %{app}"
+msgstr "Пра нас"
+
+#, fuzzy
+#| msgid "Content Exchange"
+msgid "Recent Changes"
+msgstr "Абмен змесцівам"
+
+msgid "Permissions"
+msgstr "Правы доступу"
+
+msgid "Unrestricted write access to:"
+msgstr "Неабмежаваны доступ на запіс:"
+
+msgid "Unrestricted read access to:"
+msgstr "Неабмежаваны доступ на чытанне:"
+
+#, fuzzy
+#| msgid "Permissions"
+msgid "No permissions needed"
+msgstr "Правы доступу"
+
+msgid "Proprietary"
+msgstr "Proprietary"
+
+msgid ""
+"This app's source code is not available and has not been reviewed by the "
+"community. There is no accountability for what this app does or how it is "
+"developed. Please install at your own risk"
+msgstr ""
+"This app's source code is not available and has not been reviewed by the "
+"community. There is no accountability for what this app does or how it is "
+"developed. Please install at your own risk"
+
+msgid "Proprietary, Source Available"
+msgstr "Proprietary, Source Available"
+
+msgid ""
+"This app's source code is available for transparent viewing. However, the "
+"license may restrict modification and redistribution unlike open source "
+"software."
+msgstr ""
+"This app's source code is available for transparent viewing. However, the "
+"license may restrict modification and redistribution unlike open source "
+"software."
+
+msgid ""
+"This app's source code may be available for transparent viewing. However, "
+"the license may restrict modification and redistribution unlike open source "
+"software."
+msgstr ""
+"This app's source code may be available for transparent viewing. However, "
+"the license may restrict modification and redistribution unlike open source "
+"software."
+
+msgid "View source"
+msgstr "View source"
+
+msgid "Community Built"
+msgstr "Community Built"
+
+msgid "This app has been released under the %{license} license."
+msgstr "This app has been released under the %{license} license."
+
+msgid "It is developed in the open and you can review the source code."
+msgstr "It is developed in the open and you can review the source code."
+
+msgid "Get involved"
+msgstr "Get involved"
+
+msgid "Info"
+msgstr "Звесткі"
+
+msgid "Published Date"
+msgstr "Дата публікацыі"
+
+msgid "Updated Date"
+msgstr "Дата абнаўлення"
+
+#, fuzzy
+#| msgid "Version"
+msgid "Current Version"
+msgstr "Версія"
+
+#, fuzzy
+#| msgid "Total downloads"
+msgid "Total Downloads"
+msgstr "Усе спампоўванні"
+
+msgid "Latest Version Downloads"
+msgstr "Latest Version Downloads"
+
+#, fuzzy
+#| msgid "Architecture"
+msgid "Supported Architectures"
+msgstr "Архітэктура"
+
+msgid "Translation Languages"
+msgstr "Мовы перакладу"
+
+msgid "Links"
+msgstr "Links"
+
+msgid "Source Code"
+msgstr "Зыходны код"
+
+msgid "Support"
+msgstr "Падтрымка"
+
+msgid "Donate"
+msgstr "Ахвяраванне"
+
+#, fuzzy
+#| msgid "Translation Languages"
+msgid "Translations"
+msgstr "Мовы перакладу"
+
+#, fuzzy
+#| msgid "Webview"
+msgid "Reviews"
+msgstr "Webview"
+
+msgid "No reviews yet!"
+msgstr "No reviews yet!"
+
+#, fuzzy
+#| msgid "Version"
+msgid "Versions"
+msgstr "Версія"
+
+msgid "All Types"
+msgstr "Усе тыпы"
+
+msgid "Apps"
+msgstr "Праграмы"
+
+msgid "Bookmarks"
+msgstr ""
+
+msgid "Web Apps"
+msgstr "Сеціўныя праграмы"
+
+msgid "Filters"
+msgstr "Filters"
+
+#, fuzzy
+#| msgid "Show NSFW Content"
+msgid "Show NSFW Apps"
+msgstr "Паказваць змесціва 18+"
+
+#, fuzzy
+#| msgid "No apps found."
+msgid "No apps found"
+msgstr "Праграм не знойдзена."
+
+msgid "Go back a page"
+msgstr "Вярнуцца да папярэдняй старонкі"
+
+msgid "Go to the next page"
+msgstr "Перайсці да наступнай старонкі"
+
+#, fuzzy
+#| msgid ""
+#| "There was an error trying to load the app list, please refresh and try "
+#| "again."
+msgid "There was an error loading the app list. Please try again later."
 msgstr ""
 "Падчас загрузкі спіса праграм адбылася памылка. Калі ласка, абнавіце "
 "старонку і паспрабуйце зноў."
 
-msgid ""
-"There was an error trying to load the stats, please refresh and try again."
-msgstr ""
-"Падчас загрузкі статыстыкі адбылася памылка. Калі ласка, абнавіце старонку і "
-"паспрабуйце зноў."
-
-msgid "This app contains NSFW material"
-msgstr "Праграма змяшчае матэрыялы катэгорыі \"18+\""
-
-msgid ""
-"This app does not have access to restricted system data, see permissions for "
-"more details"
-msgstr ""
-"У гэтай праграмы няма доступу да закрытых сістэмных даных, падрабязныя "
-"звесткі можна праглядзець у правах доступу"
-
-msgid ""
-"This app has access to restricted system data, see permissions for more "
-"details"
-msgstr ""
-"У гэтай праграмы ёсць доступ да закрытых сістэмных даных, падрабязныя "
-"звесткі можна праглядзець у правах доступу"
+msgid "Search"
+msgstr "Пошук"
 
 #, fuzzy
-#| msgid ""
-#| "This is the unique identifier for your app. "
-#| "It must match exactly the \"name\" field in your click's manifest.json "
-#| "and must be all lowercase letters. "
-#| "For example: \"openstore.openstore-team\", where \"openstore\" is the "
-#| "app and \"openstore-team\" "
-#| "is the group or individual authoring the app."
-msgid ""
-"This is the unique identifier for your app. "
-"It must match exactly the \"name\" field in your click's manifest.json and "
-"must be all lowercase letters. "
-"For example: \"openstore.openstore-team\", where \"openstore\" is the app "
-"and \"openstore-team\" "
-"is the group or individual authoring the app."
+#| msgid "Sort By"
+msgid "Sort by:"
+msgstr "Сартаванне"
+
+msgid "Sort Options"
+msgstr "Sort Options"
+
+msgid "Relevance"
+msgstr "Актуальнасць"
+
+msgid "Most Popular"
 msgstr ""
-"Гэта ўнікальны ідэнтыфікатар вашай праграмы. Ён мусіць дакладна супадаць з "
-"полем \"назва\" у manifest.json і складацца з маленькіх літар. Напрыклад: "
-"\"openstore.openstore-team\", дзе \"openstore\" - гэта праграма, а "
-"\"openstore-team\" гэта каманда распрацоўнікаў альбо асобны распрацоўнік "
-"праграмы."
 
-msgid "This revision is still available"
-msgstr "Гэтая рэвізія яшчэ даступная"
-
-msgid "This will be added to the beginning of your current changelog"
-msgstr "Гэтыя звесткі дададуцца ў пачатак бягучага спіса змен"
-
-msgid "Title"
-msgstr "Назва"
+msgid "Least Popular"
+msgstr ""
 
 msgid "Title (A-Z)"
 msgstr "Назва (А-Я)"
@@ -1106,108 +1029,470 @@ msgstr "Назва (А-Я)"
 msgid "Title (Z-A)"
 msgstr "Назва (Я-А)"
 
-msgid "Total"
-msgstr "Агулам"
+msgid "Newest"
+msgstr "Ад навейшых да старэйшых"
 
-msgid "Total downloads"
-msgstr "Усе спампоўванні"
+msgid "Oldest"
+msgstr "Ад старэйшых да навейшых"
 
-msgid "Total:"
-msgstr "Агулам:"
+msgid "Latest Update"
+msgstr "Нядаўна абноўленыя"
 
-msgid "Translation Languages"
-msgstr "Мовы перакладу"
+msgid "Oldest Update"
+msgstr "Даўно абноўленыя"
+
+msgid "This feature requires JavaScript"
+msgstr "This feature requires JavaScript"
+
+msgid "Badge"
+msgstr "Банер"
+
+msgid "OpenStore Badges"
+msgstr "Банеры OpenStore"
 
 #, fuzzy
-#| msgid "Translation Languages"
-msgid "Translation URL"
-msgstr "Мовы перакладу"
+#| msgid ""
+#| "Promote your app on the OpenStore! Add these badges to your website, code "
+#| "repository, social media, or anywhere on the internet. The badges are "
+#| "available in several different languages and in both PNG and SVG formats."
+msgid ""
+"Promote your app on the OpenStore! Add these badges to your website, code "
+"repository, social media, or anywhere on the internet. The badges are "
+"available in several different languages and in both PNG and SVG formats."
+msgstr ""
+"Рэкламуйце сваю праграму на OpenStore!Дадайце гэтыя значкі на свой сайт, у "
+"рэпазіторый, у сацыяльныя сеткі і інш.Значкі даступныя на некалькіх розных "
+"мовах ў фарматах  PNG і SVG."
+
+msgid "Login via GitHub"
+msgstr "Увайсці праз GitHub"
+
+msgid "Login via GitLab"
+msgstr "Увайсці праз GitLab"
+
+msgid "Login via Ubuntu One"
+msgstr "Увайсці праз Ubuntu One"
+
+msgid "Manage"
+msgstr "Кіраванне"
+
+msgid "Edit"
+msgstr "Рэдагаваць"
+
+msgid "New Revision"
+msgstr "Новая рэвізія"
 
 #, fuzzy
-#| msgid "Translation Languages"
-msgid "Translations"
-msgstr "Мовы перакладу"
+#| msgid "The app you are looking for has been removed or does not exist"
+msgid "The app you are looking for does not exist"
+msgstr "Праграма, якую вы шукаеце, не існуе альбо была выдаленая"
 
-msgid "Try searching for something else"
-msgstr "Паспрабуйце іншыя варыянты пошуку"
+msgid "You are not allowed to access this app"
+msgstr "You are not allowed to access this app"
 
-msgid "Type"
-msgstr "Тып"
+msgid "You must be logged in to see this app"
+msgstr "You must be logged in to see this app"
 
-msgid "Ubuntu Touch"
-msgstr "Ubuntu Touch"
+#, fuzzy
+#| msgid ""
+#| "There was an error trying to load the stats, please refresh and try again."
+msgid "There was an issue with you request, please try again later"
+msgstr ""
+"Падчас загрузкі статыстыкі адбылася памылка. Калі ласка, абнавіце старонку і "
+"паспрабуйце зноў."
 
-msgid "Ubuntu Touch Apps"
-msgstr "Праграмы для Ubuntu Touch"
+msgid "There was an issue with our server, please try again later"
+msgstr "There was an issue with our server, please try again later"
 
-msgid "Uncategorized"
-msgstr "Без катэгорыі"
+msgid "Package Details"
+msgstr "Package Details"
 
-msgid "Unrestricted read access to:"
-msgstr "Неабмежаваны доступ на чытанне:"
+msgid "ID"
+msgstr "ID"
 
-msgid "Unrestricted write access to:"
-msgstr "Неабмежаваны доступ на запіс:"
+#, fuzzy
+#| msgid "Package Info"
+msgid "Package Type"
+msgstr "Звесткі пра пакунак"
 
-msgid "Updated"
-msgstr "Абноўлена"
+#, fuzzy
+#| msgid "Published"
+msgid "Publisher"
+msgstr "Апублікавана"
 
-msgid "Updated Apps"
-msgstr "Абноўленыя праграмы"
+#, fuzzy
+#| msgid "Architecture"
+msgid "Architectures"
+msgstr "Архітэктура"
 
-msgid "Updated Date"
-msgstr "Дата абнаўлення"
+msgid "Architecture"
+msgstr "Архітэктура"
 
-msgid "Upload Revision via:"
-msgstr "Запампаваць рэвізію праз:"
+msgid "None"
+msgstr "Няма"
 
-msgid "URL"
-msgstr "URL"
+#, fuzzy
+#| msgid "Delete"
+msgid "Delete App"
+msgstr "Выдаліць"
 
-msgid "URL of App from the Web"
-msgstr "URL-адрас праграмы з сеціва"
+msgid "Delete Application"
+msgstr "Delete Application"
 
-msgid "User Metrics"
-msgstr "Метрыка карыстальніка"
+msgid "Cancel"
+msgstr "Скасаваць"
+
+#, fuzzy
+#| msgid "Delete"
+msgid "Confirm Delete"
+msgstr "Выдаліць"
+
+msgid "Deleting..."
+msgstr "Deleting..."
+
+msgid "Are you sure you want to delete this app?"
+msgstr "Are you sure you want to delete this app?"
+
+msgid ""
+"This app has revisions which will also be deleted. This action cannot be "
+"undone."
+msgstr ""
+"This app has revisions which will also be deleted. This action cannot be "
+"undone."
+
+msgid "This action cannot be undone."
+msgstr "This action cannot be undone."
+
+msgid "Error"
+msgstr "Памылка"
+
+msgid "Failed to delete app"
+msgstr "Failed to delete app"
+
+#, fuzzy
+#| msgid "An error occured loading your app data"
+msgid "An error occurred while deleting the app"
+msgstr "Падчас загрузкі даных праграмы адбылася памылка"
+
+msgid "%{current} / %{max} characters"
+msgstr "%{current} / %{max} characters"
+
+msgid "Description must be 3072 characters or less"
+msgstr "Description must be 3072 characters or less"
+
+msgid "Keywords must be 10 items or less"
+msgstr "Keywords must be 10 items or less"
+
+msgid "Maximum 10 keywords"
+msgstr "Maximum 10 keywords"
+
+msgid "AI Usage Disclosure"
+msgstr "AI Usage Disclosure"
+
+msgid "Contains AI generated content and/or code"
+msgstr "Contains AI generated content and/or code"
+
+msgid "Does not contain AI generated content and/or code"
+msgstr "Does not contain AI generated content and/or code"
+
+msgid "Not yet reported"
+msgstr "Not yet reported"
+
+msgid "Revision"
+msgstr "Рэвізія"
+
+msgid "AppStream Metainfo"
+msgstr "AppStream Metainfo"
+
+msgid "AppStream Docs"
+msgstr "AppStream Docs"
+
+msgid ""
+"If your click package includes an AppStream metainfo file (usr/share/"
+"metainfo/*.metainfo.xml), the metadata it contains (name, description, "
+"keywords, screenshots, changelogs, URLs, license, category) will overwrite "
+"the values currently saved for this app. Manage those fields in your "
+"metainfo file rather than through the OpenStore."
+msgstr ""
+"If your click package includes an AppStream metainfo file (usr/share/"
+"metainfo/*.metainfo.xml), the metadata it contains (name, description, "
+"keywords, screenshots, changelogs, URLs, license, category) will overwrite "
+"the values currently saved for this app. Manage those fields in your "
+"metainfo file rather than through the OpenStore."
+
+#, fuzzy
+#| msgid "Music Files"
+msgid "Click Files"
+msgstr "Аўдыяфайлы"
+
+msgid "More than one file can be uploaded at a time"
+msgstr "More than one file can be uploaded at a time"
+
+msgid "Changelog"
+msgstr "Спіс змен"
+
+#, fuzzy
+#| msgid "File Upload"
+msgid "Upload"
+msgstr "Запампоўванне файла"
+
+msgid "Return"
+msgstr "Return"
+
+msgid "An unknown error has occurred"
+msgstr "Адбылася невядомая памылка"
+
+#, fuzzy
+#| msgid "Networking"
+msgid "Network Error"
+msgstr "Сетка"
+
+msgid "Upload Aborted"
+msgstr "Upload Aborted"
+
+msgid "Download Stats"
+msgstr "Колькасць спампоўванняў"
+
+msgid "Channel"
+msgstr "Канал"
+
+msgid "Arch"
+msgstr "Архітэктура"
+
+msgid "Framework"
+msgstr "Framework"
 
 msgid "Version"
 msgstr "Версія"
 
-msgid "Video"
-msgstr "Відэа"
+msgid "Downloads"
+msgstr "Спампоўкі"
 
-msgid "Video Files"
-msgstr "Відэафайлы"
+msgid "Total"
+msgstr "Агулам"
 
-msgid "Video URL"
+msgid "Filter by Type"
+msgstr "Filter by Type"
+
+#, fuzzy
+#| msgid "Site Status"
+msgid "Filter by Status"
+msgstr "Статус сайта"
+
+#, fuzzy
+#| msgid "All Types"
+msgid "All Apps"
+msgstr "Усе тыпы"
+
+msgid "Published"
+msgstr "Апублікавана"
+
+#, fuzzy
+#| msgid "Not published"
+msgid "Not Published"
+msgstr "Не апублікавана"
+
+msgid "Filter by Owner"
+msgstr "Filter by Owner"
+
+msgid "My Apps Only"
+msgstr "My Apps Only"
+
+msgid "Filter by Package Type"
+msgstr "Filter by Package Type"
+
+#, fuzzy
+#| msgid "All Types"
+msgid "All Package Types"
+msgstr "Усе тыпы"
+
+msgid "Click"
+msgstr "Click"
+
+msgid "Snap"
+msgstr "Snap"
+
+#, fuzzy
+#| msgid "Package Info"
+msgid "PackageKit"
+msgstr "Звесткі пра пакунак"
+
+#, fuzzy
+#| msgid "Sort By"
+msgid "Sort by: "
+msgstr "Сартаванне"
+
+msgid "Switch to list view"
+msgstr "Switch to list view"
+
+msgid "Switch to grid view"
+msgstr "Switch to grid view"
+
+#, fuzzy
+#| msgid "Total downloads"
+msgid "Total Downloads:"
+msgstr "Усе спампоўванні"
+
+#, fuzzy
+#| msgid "Latest Update"
+msgid "Latest:"
+msgstr "Нядаўна абноўленыя"
+
+msgid "Manage your OpenStore profile information"
+msgstr "Manage your OpenStore profile information"
+
+msgid "View public profile"
+msgstr "View public profile"
+
+#, fuzzy
+#| msgid "An error occured loading your app data"
+msgid "An error occurred while saving your profile"
+msgstr "Падчас загрузкі даных праграмы адбылася памылка"
+
+msgid "Username"
+msgstr "Username"
+
+msgid "Username cannot be changed"
+msgstr "Username cannot be changed"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Email is managed by your login provider"
+msgstr "Email is managed by your login provider"
+
+msgid "Avatar"
+msgstr "Avatar"
+
+msgid "Upload new avatar"
+msgstr "Upload new avatar"
+
+msgid "Profile picture"
+msgstr "Profile picture"
+
+msgid "JPG or PNG, max 2MB"
+msgstr "JPG or PNG, max 2MB"
+
+msgid "Biography"
+msgstr "Biography"
+
+#, fuzzy
+#| msgid "Sort By"
+msgid "Short bio"
+msgstr "Сартаванне"
+
+msgid "Description must be 200 characters or less"
+msgstr "Description must be 200 characters or less"
+
+#, fuzzy
+#| msgid "Contacts"
+msgid "Contact Links"
+msgstr "Кантакты"
+
+#, fuzzy
+#| msgid "Video URL"
+msgid "Website URL"
 msgstr "URL-адрас відэа"
 
-msgid "View Install Instructions"
-msgstr "Праглядзець інструкцыю па ўсталёўцы"
+msgid "GitHub Profile URL"
+msgstr "GitHub Profile URL"
 
-msgid "Violence"
-msgstr "Гвалт"
+msgid "GitLab Profile URL"
+msgstr "GitLab Profile URL"
 
-msgid "Web App"
-msgstr "Сеціўная праграма"
+msgid "UBports Forum Username"
+msgstr "UBports Forum Username"
 
-msgid "Web Apps"
-msgstr "Сеціўныя праграмы"
+#, fuzzy
+#| msgid "Donate URL"
+msgid "Donation URL"
+msgstr "URL ахвяравання"
 
-msgid "Webview"
-msgstr "Webview"
+msgid "Saving..."
+msgstr "Saving..."
 
-msgid "Welcome %{name}!"
-msgstr "Вітаем у %{name}!"
+msgid "Save"
+msgstr "Захаваць"
 
-msgid "Xenial"
-msgstr "Xenial"
+msgid "API Key"
+msgstr "Ключ API"
 
-msgid "Yes"
-msgstr "Так"
+#, fuzzy
+#| msgid "API Key"
+msgid "Your API Key"
+msgstr "Ключ API"
 
-msgid "You are not allowed to impersonate someone else or another app."
+#, fuzzy
+#| msgid "API Key"
+msgid "Show API Key"
+msgstr "Ключ API"
+
+#, fuzzy
+#| msgid "API Key"
+msgid "Hide API Key"
+msgstr "Ключ API"
+
+msgid "Copy to clipboard"
+msgstr "Скапіяваць у буфер абмену"
+
+msgid "Copied!"
+msgstr "Copied!"
+
+msgid "Keep your API key secure and do not share it with others"
+msgstr "Keep your API key secure and do not share it with others"
+
+msgid "This key allows access to your account"
+msgstr "This key allows access to your account"
+
+#, fuzzy
+#| msgid "OpenStore Badges"
+msgid "OpenStore statistics"
+msgstr "Банеры OpenStore"
+
+#, fuzzy
+#| msgid "OpenStore Badges"
+msgid "OpenStore Statistics"
+msgstr "Банеры OpenStore"
+
+#, fuzzy
+#| msgid "Total"
+msgid "Total Apps"
+msgstr "Агулам"
+
+#, fuzzy
+#| msgid "App Type"
+msgid "Apps by Type"
+msgstr "Тып праграмы"
+
+#, fuzzy
+#| msgid "Architecture"
+msgid "Apps by Architecture"
+msgstr "Архітэктура"
+
+#, fuzzy
+#| msgid "Category"
+msgid "Apps by Category"
+msgstr "Катэгорыя"
+
+#, fuzzy
+#| msgid "Framework"
+msgid "Apps by Framework"
+msgstr "Framework"
+
+#, fuzzy
+#| msgid "Promote your app on the OpenStore!"
+msgid "Submit Your App to the OpenStore"
+msgstr "Публікуйце і развівайце свае праграмы на OpenStore!"
+
+msgid "Rules for Submission"
+msgstr "Правілы публікацыі праграм"
+
+msgid ""
+"Apps not requiring manual review can be submitted by logging in with the "
+"\"Log In\" link above."
 msgstr ""
+"Праграмы, якія няма патрэбы правяраць, можна размясціць, калі перайсці па "
+"спасылцы \"Увайсці\"."
 
 msgid ""
 "You are only allowed to publish apps that you have permission to distribute."
@@ -1215,10 +1500,8 @@ msgstr ""
 "Вы можаце публікаваць толькі тыя праграмы, на распаўсюджванне якіх ёсць "
 "дазвол."
 
-msgid "You must read over the content policy detailed below."
+msgid "You are not allowed to impersonate someone else or another app."
 msgstr ""
-"Вам патрэбна азнаёміцца з палітыкай размяшчэння змесціва, якая нададзеная "
-"ніжэй."
 
 #, fuzzy
 #| msgid ""
@@ -1231,17 +1514,274 @@ msgstr ""
 "Ваша праграма можа быць выдаленая адміністратарам без папярэджання. Па "
 "магчымасці, мы паведамляем пра такія дзеянні."
 
-#~ msgid "Author"
-#~ msgstr "Аўтар"
+msgid ""
+"Users using the OpenStore are expected to follow the UBports Code of Conduct."
+msgstr ""
+"Users using the OpenStore are expected to follow the UBports Code of Conduct."
 
-#~ msgid "Framework"
-#~ msgstr "Framework"
+msgid ""
+"Apps requiring manual review must be submitted by contacting an admin in our "
+"telegram group."
+msgstr ""
+"Праграмы, якім патрэбная праверка, можна размясціць, калі звярнуцца да "
+"адміністратараў у нашай суполцы ў Тэлеграме."
 
-#~ msgid "Packager/Publisher"
-#~ msgstr "Аўтар / Выдавец"
+msgid "You must read over the content policy detailed below."
+msgstr ""
+"Вам патрэбна азнаёміцца з палітыкай размяшчэння змесціва, якая нададзеная "
+"ніжэй."
 
-#~ msgid "Web App+"
-#~ msgstr "Сеціўная праграма +"
+msgid "Rules for Submissions Requiring Manual Review"
+msgstr "Правілы для праграма, якія мусяць правярацца ўласнаручна"
+
+msgid ""
+"Send us a link to a repository for your app to our telegram group along with "
+"some instructions on how to build it."
+msgstr ""
+"Адпраўце спасылку на рэпазіторый разам з інструкцыямі па зборцы вашай "
+"праграмы ў нашу суполку ў тэлеграме."
+
+#, fuzzy
+#| msgid ""
+#| "Give a short explanation why you can’t publish the app without extra "
+#| "privileges. No need to go into details, a one liner like \"needs to run a "
+#| "daemon in the background\" will do. List all the special features you "
+#| "have, if there are more."
+msgid ""
+"Give a short explanation why you can\\'t publish the app without extra "
+"privileges. No need to go into details, a one liner like \"needs to run a "
+"daemon in the background\" will do. List all the special features you have, "
+"if there are more."
+msgstr ""
+"Дайце кароткае тлумачэнне, чаму вы не можаце апублікаваць праграму без "
+"дадатковых правоў доступу. Няма патрэбы апісваць вельмі падрабязна, "
+"дастаткова кароткага апісання кшталту \"патрэбна запускаць у фонавым "
+"рэжыме\". Пералічыце ўсе адмысловыя функцыі, калі іх больш за адну."
+
+#, fuzzy
+#| msgid ""
+#| "If an application could be published without manual review if it wouldn’t "
+#| "be for that one cool feature, publish a stripped down version! Not "
+#| "everyone will want to install apps with less confinement."
+msgid ""
+"If an application could be published without manual review if it wouldn't be "
+"for that one cool feature, publish a stripped down version! Not everyone "
+"will want to install apps with less confinement."
+msgstr ""
+"Калі б праграмы можна было б публікаваць без праверкі, то не было б "
+"магчымасці дадаваць праграмы з дадатковымі правамі доступу, і давялося бы "
+"публікаваць абрэзаныя версіі! Ні ўсім даспадобы праграмы з абмежаванымі "
+"магчымасцямі."
+
+#, fuzzy
+#| msgid ""
+#| "Only open source applications allowed for manual review: As the "
+#| "applications might have arbitrary access to the device, every manually "
+#| "reviewed app will get a source code review."
+msgid ""
+"Only open source applications allowed for manual review: As the applications "
+"might have arbitrary access to the device, every manually reviewed app will "
+"get a source code review."
+msgstr ""
+"Можна правяраць толькі праграмы з адкрытым зыходным кодам: Праграмы могуць "
+"мець доступ да закрытых даных прылады, таму ў кожнай праграмы, якая "
+"пераглядаецца, будзе правярацца зыходны код."
+
+msgid "OpenStore App Content Policy"
+msgstr "Правілы і палітыка OpenStore"
+
+#, fuzzy
+#| msgid ""
+#| "One of the main goals of the OpenStore is to provide a safe app store for "
+#| "people of all ages. To accomplish this goal we do not allow certain types "
+#| "of app to be published. Failure to follow the guidelines will result in "
+#| "your app being removed. Any account with serious infractions may be "
+#| "subject to termination. The OpenStore team thanks you for helping us "
+#| "promote a better environment for everyone."
+msgid ""
+"One of the main goals of the OpenStore is to provide a safe app store for "
+"people of all ages. To accomplish this goal we do not allow certain types of "
+"app to be published. Failure to follow the guidelines will result in your "
+"app being removed. Any account with serious infractions may be subject to "
+"termination. The OpenStore team thanks you for helping us promote a better "
+"environment for everyone."
+msgstr ""
+"Асноўная мэта OpenStore - стварэнне бяспечнай крамы праграм для ўсіх "
+"катэгорый карыстальнікаў. Таму мы не даем дазволу на размяшчэнне некаторых "
+"праграм. Калі не выконваць гэтыя правілы, то ваша праграма будзе выдаленая. "
+"Любы акаўнт з сур'ёзнымі парушэннямі можа быць знішчаны. Каманда OpenStore "
+"дзякуе вам за дапамогу па стварэнні цудоўнага мабільнага асяроддзя."
+
+msgid "Prohibited Apps"
+msgstr "Забароненыя праграмы"
+
+msgid "Sexually Explicit Content"
+msgstr "Змесціва 18+"
+
+#, fuzzy
+#| msgid ""
+#| "Apps containing or promoting sexually explicit content are not allowed. "
+#| "This includes, but is not limited to, pornography and services promoting "
+#| "sexually explicit content."
+msgid ""
+"Apps containing or promoting sexually explicit content are not allowed. This "
+"includes, but is not limited to, pornography and services promoting sexually "
+"explicit content."
+msgstr ""
+"Праграмы, якія змяшчаюць альбо прасоўваюць змесціва сэксуальнага плану, "
+"забароненыя. Сюды ўваходзяць парнаграфія і сэксуальныя паслугі."
+
+msgid "Child Endangerment"
+msgstr "Абмежаванне для дзяцей"
+
+msgid ""
+"Apps containing or promoting child abuse or child sexual abuse are strictly "
+"prohibited."
+msgstr ""
+"Праграмы, якія змяшчаюць альбо прапагандуюць жорсткае абыходжанне з дзецьмі "
+"альбо сэксуальны гвалт над дзецьмі, катэгарычна забароненыя."
+
+msgid "Violence"
+msgstr "Гвалт"
+
+#, fuzzy
+#| msgid ""
+#| "Apps containing or promoting gratuitous violence are not allowed. This "
+#| "includes, but is not limited to, violence, terrorism, bomb/weapon making, "
+#| "self harm, and grotesque imagery."
+msgid ""
+"Apps containing or promoting gratuitous violence are not allowed. This "
+"includes, but is not limited to, violence, terrorism, bomb/weapon making, "
+"self harm, and grotesque imagery."
+msgstr ""
+"Праграмы, якія змяшчаюць альбо прапагандуюць гвалт, забароненыя. Сюды "
+"ўваходзяць гвалт, тэрарызм, выраб бомбаў / зброі, нанясенне сабе шкоды і "
+"гратэскныя выявы."
+
+msgid "Harassment, Bullying, or Hate Speech"
+msgstr "Пагрозы, цкаванне ці лаянка"
+
+msgid "App containing or promoting any of the above are strictly prohibited."
+msgstr ""
+"Праграмы, якія змяшчаюць ці рэкламуюць што-небудзь з вышэй згаданага, "
+"забароненыя."
+
+#, fuzzy
+#| msgid ""
+#| "Apps containing gambling involving real world money transactions are not "
+#| "allowed. This includes, but is not limited to, online casinos, betting, "
+#| "and lotteries."
+msgid ""
+"Apps containing gambling involving real world money transactions are not "
+"allowed. This includes, but is not limited to, online casinos, betting, and "
+"lotteries."
+msgstr ""
+"Праграмы, якія змяшчаюць азартныя гульні, звязаныя з рэальнымі грашовымі "
+"аперацыямі, забароненыя.  Сюды таксама ўваходзяць інтэрнэт-казіно, стаўкі і "
+"латарэі."
+
+msgid "Illegal Activities"
+msgstr "Нелегальная дзейнасць"
+
+msgid "Apps promoting illegal activities (based on USA law) are not allowed."
+msgstr ""
+"Праграмы, якія рэкламуюць незаконную дзейнасць (паводле заканадаўства ЗША), "
+"забароненыя."
+
+msgid "Malware"
+msgstr "Шкоднасная праграма"
+
+#, fuzzy
+#| msgid ""
+#| "Apps that are found to be stealing the users data, trying to escalate "
+#| "their privileges without user consent, or executing malicious process are "
+#| "strictly prohibited."
+msgid ""
+"Apps that are found to be stealing the users data, trying to escalate their "
+"privileges without user consent, or executing malicious process are strictly "
+"prohibited."
+msgstr ""
+"Праграмы, за якімі былі заўважаныя спробы крадзяжу карыстальніцкіх даных, "
+"павышэння сваіх правоў доступу без згоды карыстальніка, альбо запуску "
+"шкоднасных працэсаў, будуць выдаленыя."
+
+msgid "Submit App"
+msgstr "Апублікваць праграму"
+
+msgid "App Name"
+msgstr "Назва праграмы"
+
+#, fuzzy
+#| msgid ""
+#| "This is the unique identifier for your app. It must match exactly the "
+#| "\"name\" field in your click's manifest.json and must be all lowercase "
+#| "letters. For example: \"openstore.openstore-team\", where \"openstore\" "
+#| "is the app and \"openstore-team\" is the group or individual authoring "
+#| "the app."
+msgid ""
+"This is the unique identifier for your app. It must match exactly the "
+"\"name\" field in your click\\'s manifest.json and must be all lowercase "
+"letters. For example: \"openstore.openstore-team\", where \"openstore\" is "
+"the app and \"openstore-team\" is the group or individual authoring the app."
+msgstr ""
+"Гэта ўнікальны ідэнтыфікатар вашай праграмы. Ён мусіць дакладна супадаць з "
+"полем \"назва\" у manifest.json і складацца з маленькіх літар. Напрыклад: "
+"\"openstore.openstore-team\", дзе \"openstore\" - гэта праграма, а "
+"\"openstore-team\" гэта каманда распрацоўнікаў альбо асобны распрацоўнік "
+"праграмы."
+
+msgid "App Title"
+msgstr "Назва праграмы"
+
+msgid "Source URL"
+msgstr "Зыходны URL"
+
+msgid "AI Usage"
+msgstr "AI Usage"
+
+#, fuzzy
+#| msgid "Login to submit your app"
+msgid "Failed to update your app:"
+msgstr "Увайдзіце, каб апублікаваць сваю праграму"
+
+#, fuzzy
+#| msgid "Login to submit your app"
+msgid "You must be logged in to submit your app."
+msgstr "Увайдзіце, каб апублікаваць сваю праграму"
+
+#, fuzzy
+#| msgid "Promote your app on the OpenStore!"
+msgid "User profile on the OpenStore"
+msgstr "Публікуйце і развівайце свае праграмы на OpenStore!"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "GitLab"
+msgstr "GitLab"
+
+msgid "UBports Forum"
+msgstr "UBports Forum"
+
+msgid "new"
+msgstr "new"
+
+#, fuzzy
+#| msgid "App"
+msgid "app"
+msgstr "Праграма"
+
+msgid "bookmark"
+msgstr "bookmark"
+
+msgid "webapp"
+msgstr "webapp"
+
+msgid "View all apps by this user"
+msgstr "View all apps by this user"
 
 msgid "Accessibility"
 msgstr "Адмысловыя магчымасці"
@@ -1308,3 +1848,282 @@ msgstr "Падарожжы і надвор'е"
 
 msgid "Utilities"
 msgstr "Утыліты"
+
+#~ msgid "%{name} was successfully deleted"
+#~ msgstr "%{name} паспяхова выдалена"
+
+#~ msgid "A comma separated list of keywords"
+#~ msgstr "Спіс ключавых слоў, падзеленых коскамі"
+
+#~ msgid "Add Another Architecture"
+#~ msgstr "Дадаць іншую архітэктуру"
+
+#~ msgid "Admin"
+#~ msgstr "Адміністратар"
+
+#, fuzzy
+#~| msgid "Channels"
+#~ msgid "All Channels"
+#~ msgstr "Каналы"
+
+#~ msgid "An account is not needed to download or install apps."
+#~ msgstr ""
+#~ "Каб спампоўваць альбо ўсталёўваць праграмы, няма патрэбы мець акаўнт."
+
+#~ msgid "App Stats"
+#~ msgstr "Статыстыка праграмы"
+
+#~ msgid "App Types"
+#~ msgstr "Тыпы праграм"
+
+#~ msgid "Back"
+#~ msgstr "Назад"
+
+#~ msgid "Browse Apps"
+#~ msgstr "Агляд праграм"
+
+#~ msgid "Channels"
+#~ msgstr "Каналы"
+
+#~ msgid "Choose a category"
+#~ msgstr "Абярыце катэгорыю"
+
+#~ msgid "Choose a license"
+#~ msgstr "Абярыце ліцэнзію"
+
+#~ msgid "Choose a maintainer"
+#~ msgstr "Абярыце суправаджальніка"
+
+#~ msgid "Count"
+#~ msgstr "Колькасць"
+
+#~ msgid "Create"
+#~ msgstr "Стварыць"
+
+#~ msgid "Discovery"
+#~ msgstr "Агляд"
+
+#~ msgid "Downloads of the latest version"
+#~ msgstr "Спампоўванне апошняй версіі"
+
+#~ msgid "Drag and drop to sort screenshots."
+#~ msgstr "Каб адсартаваць здымкі экрана, націсніце і перацягніце адно з іх."
+
+#~ msgid "Feeds"
+#~ msgstr "Стужкі"
+
+#~ msgid "File"
+#~ msgstr "Файл"
+
+#~ msgid "Icon"
+#~ msgstr "Значок"
+
+#~ msgid "Jump to the first page"
+#~ msgstr "Перайсці да першай старонкі"
+
+#~ msgid "Jump to the last page"
+#~ msgstr "Перайсці да апошняй старонкі"
+
+#~ msgid "Keep your api key private!"
+#~ msgstr "Нікому не паказвайце свой ключ api!"
+
+#~ msgid "Keywords"
+#~ msgstr "Ключавыя словы"
+
+#~ msgid "Language"
+#~ msgstr "Мова"
+
+#~ msgid "Locked"
+#~ msgstr "Заблакавана"
+
+#~ msgid "Log In"
+#~ msgstr "Увайсці"
+
+#~ msgid "Log in to the OpenStore to be able to manage your apps."
+#~ msgstr "Каб кіраваць сваімі праграмамі, увайдзіце ў OpenStore."
+
+#~ msgid "Log Out"
+#~ msgstr "Выйсці"
+
+#~ msgid "Maintainer"
+#~ msgstr "Суправаджальнік"
+
+#~ msgid "Name"
+#~ msgstr "Назва"
+
+#~ msgid "New Apps"
+#~ msgstr "Новыя праграмы"
+
+#~ msgid "New revision for %{channel} was created!"
+#~ msgstr "Новая рэвізія для %{channel} створаная!"
+
+#~ msgid "New Revision for %{name}"
+#~ msgstr "Новая рэвізія для %{name}"
+
+#~ msgid "New revisions for %{channel} were created!"
+#~ msgstr "Новая рэвізія для %{channel} створаная!"
+
+#~ msgid "No"
+#~ msgstr "Не"
+
+#~ msgid "No longer available"
+#~ msgstr "Недаступна"
+
+#~ msgid "NSFW"
+#~ msgstr "Змесціва 18+"
+
+#~ msgid "NSFW content"
+#~ msgstr "Змесціва 18+"
+
+#, fuzzy
+#~| msgid ""
+#~| "Only YouTube videos are supported at this time. Make sure the url is for "
+#~| "the embedded video!"
+#~ msgid ""
+#~ "Only YouTube and Odysee videos are supported at this time. Make sure the "
+#~ "url is for the embedded video!"
+#~ msgstr ""
+#~ "На дадзены момант падтрымліваюцца толькі відэа з YouTube. Пераканайцеся, "
+#~ "што па спасылцы відэа з YouTube!"
+
+#~ msgid "Override Type"
+#~ msgstr "Тып перавызначэння"
+
+#~ msgid "Presentation"
+#~ msgstr "Прэзентацыя"
+
+#~ msgid "Public Link"
+#~ msgstr "Публічная спасылка"
+
+#~ msgid "Publish"
+#~ msgstr "Апублікаваць"
+
+#~ msgid "Restricted permission"
+#~ msgstr "Абмежаваныя правы"
+
+#~ msgid "RSS Feeds"
+#~ msgstr "Стужкі RSS"
+
+#~ msgid "Screenshots"
+#~ msgstr "Здымкі экрана"
+
+#~ msgid "Screenshots (Limit 5)"
+#~ msgstr "Здымкі экрана (не больш за 5)"
+
+#~ msgid "Show All Revisions"
+#~ msgstr "Паказваць усе рэвізіі"
+
+#~ msgid "Source"
+#~ msgstr "Зыходныя даныя"
+
+#~ msgid "Status"
+#~ msgstr "Статус"
+
+#~ msgid "Success"
+#~ msgstr "Выканана"
+
+#~ msgid "Support URL"
+#~ msgstr "URL падтрымкі"
+
+#~ msgid "Tag Line"
+#~ msgstr "Радок апісання"
+
+#~ msgid "Telegram"
+#~ msgstr "Telegram"
+
+#~ msgid "The changes to %{name} were saved!"
+#~ msgstr "Змены ў %{name} захаваныя!"
+
+#~ msgid "The page you are looking for has been removed or does not exist"
+#~ msgstr "Старонка, якую вы шукаеце, не існуе альбо была выдаленая"
+
+#~ msgid ""
+#~ "There was an error trying to find this app, please refresh and try again."
+#~ msgstr ""
+#~ "Падчас пошуку праграмы адбылася памылка. Калі ласка, абнавіце старонку і "
+#~ "паспрабуйце зноў."
+
+#~ msgid "This app contains NSFW material"
+#~ msgstr "Праграма змяшчае матэрыялы катэгорыі \"18+\""
+
+#~ msgid ""
+#~ "This app does not have access to restricted system data, see permissions "
+#~ "for more details"
+#~ msgstr ""
+#~ "У гэтай праграмы няма доступу да закрытых сістэмных даных, падрабязныя "
+#~ "звесткі можна праглядзець у правах доступу"
+
+#~ msgid ""
+#~ "This app has access to restricted system data, see permissions for more "
+#~ "details"
+#~ msgstr ""
+#~ "У гэтай праграмы ёсць доступ да закрытых сістэмных даных, падрабязныя "
+#~ "звесткі можна праглядзець у правах доступу"
+
+#~ msgid "This revision is still available"
+#~ msgstr "Гэтая рэвізія яшчэ даступная"
+
+#~ msgid "This will be added to the beginning of your current changelog"
+#~ msgstr "Гэтыя звесткі дададуцца ў пачатак бягучага спіса змен"
+
+#~ msgid "Title"
+#~ msgstr "Назва"
+
+#~ msgid "Total:"
+#~ msgstr "Агулам:"
+
+#, fuzzy
+#~| msgid "Translation Languages"
+#~ msgid "Translation URL"
+#~ msgstr "Мовы перакладу"
+
+#~ msgid "Try searching for something else"
+#~ msgstr "Паспрабуйце іншыя варыянты пошуку"
+
+#~ msgid "Type"
+#~ msgstr "Тып"
+
+#~ msgid "Ubuntu Touch"
+#~ msgstr "Ubuntu Touch"
+
+#~ msgid "Ubuntu Touch Apps"
+#~ msgstr "Праграмы для Ubuntu Touch"
+
+#~ msgid "Uncategorized"
+#~ msgstr "Без катэгорыі"
+
+#~ msgid "Updated"
+#~ msgstr "Абноўлена"
+
+#~ msgid "Updated Apps"
+#~ msgstr "Абноўленыя праграмы"
+
+#~ msgid "Upload Revision via:"
+#~ msgstr "Запампаваць рэвізію праз:"
+
+#~ msgid "URL"
+#~ msgstr "URL"
+
+#~ msgid "URL of App from the Web"
+#~ msgstr "URL-адрас праграмы з сеціва"
+
+#~ msgid "View Install Instructions"
+#~ msgstr "Праглядзець інструкцыю па ўсталёўцы"
+
+#~ msgid "Welcome %{name}!"
+#~ msgstr "Вітаем у %{name}!"
+
+#~ msgid "Xenial"
+#~ msgstr "Xenial"
+
+#~ msgid "Yes"
+#~ msgstr "Так"
+
+#~ msgid "Author"
+#~ msgstr "Аўтар"
+
+#~ msgid "Packager/Publisher"
+#~ msgstr "Аўтар / Выдавец"
+
+#~ msgid "Web App+"
+#~ msgstr "Сеціўная праграма +"

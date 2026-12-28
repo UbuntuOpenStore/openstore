@@ -14,77 +14,562 @@ msgstr ""
 "Encoding: 8bit Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : "
 "n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2; X-Generator: Weblate "
 "3.11.3\n"
+"POT-Creation-Date: 2026-12-16T04:34:51.742Z\n"
 "PO-Revision-Date: 2026-09-10 03:58+0000\n"
 "Last-Translator: GitLab webhook <noreply-webhook-gitlab@weblate.org>\n"
 "Language-Team: Serbian <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-web-next/sr/>\n"
 "Language: sr\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.9.1\n"
-"Content-Transfer-Encoding: 8bit\n"
 
-msgid ""
-"*This app contains NSFW content, to view the description and "
-"screenshots, click the above button."
-msgstr ""
-"*Ова апликација поседује садржај који није прикладан ако сте на радном месту "
-"Да бисте видели опис и слике екрана, кликните на дугме изнад."
+msgid "Report an Issue"
+msgstr "Пријавите проблем"
 
-msgid "%{name} was successfully deleted"
-msgstr "Успешно обрисано: %{name}"
+msgid "Chat with us on Telegram"
+msgstr "Ћаскајте са нама путем Telegram-a"
 
-msgid "A comma separated list of keywords"
-msgstr "Листа кључних речи одвојена зарезима"
+msgid "Code of Conduct"
+msgstr "Code of Conduct"
+
+msgid "Site Status"
+msgstr "Статус сајта"
+
+msgid "Stats"
+msgstr "Статистика"
+
+#, fuzzy
+#| msgid "Search"
+msgid "Search..."
+msgstr "Претрага"
+
+msgid "Submit"
+msgstr "Пошаљи"
+
+msgid "Browse"
+msgstr "Преглед"
+
+#, fuzzy
+#| msgid "All Categories"
+msgid "Categories"
+msgstr "Све категорије"
 
 msgid "About"
 msgstr "О програму"
 
-msgid "About Us"
-msgstr "О нама"
+msgid "Profile"
+msgstr "Profile"
 
-msgid "Accounts"
-msgstr "Налози"
+msgid "Manage Apps"
+msgstr "Управљај апликацијама"
 
-msgid "Add Another Architecture"
-msgstr "Додај другу архитектуру"
+msgid "Logout"
+msgstr "Logout"
 
-msgid "Admin"
-msgstr ""
-
-msgid "All Categories"
-msgstr "Све категорије"
+msgid "Login"
+msgstr "Пријава"
 
 #, fuzzy
-#| msgid "Channels"
-msgid "All Channels"
-msgstr "Канали"
+#| msgid "Violence"
+msgid "Cartoon Violence"
+msgstr "Насиље"
 
-msgid "All Types"
+#, fuzzy
+#| msgid "Violence"
+msgid "Fantasy Violence"
+msgstr "Насиље"
+
+#, fuzzy
+#| msgid "Violence"
+msgid "Realistic Violence"
+msgstr "Насиље"
+
+msgid "Bloodshed"
+msgstr "Bloodshed"
+
+#, fuzzy
+#| msgid "Violence"
+msgid "Sexual Violence"
+msgstr "Насиље"
+
+#, fuzzy
+#| msgid "Description"
+msgid "Desecration"
+msgstr "Опис"
+
+msgid "Human Slavery"
+msgstr "Human Slavery"
+
+msgid "Alcohol"
+msgstr "Alcohol"
+
+msgid "Narcotics"
+msgstr "Narcotics"
+
+msgid "Tobacco"
+msgstr "Tobacco"
+
+msgid "Nudity"
+msgstr "Nudity"
+
+msgid "Sexual Themes"
+msgstr "Sexual Themes"
+
+msgid "Profanity"
+msgstr "Profanity"
+
+msgid "Humor"
+msgstr "Humor"
+
+#, fuzzy
+#| msgid "Description"
+msgid "Discrimination"
+msgstr "Опис"
+
+msgid "Online Text Messaging"
+msgstr "Online Text Messaging"
+
+msgid "Information Sharing"
+msgstr "Information Sharing"
+
+msgid "Audio & Video Chat"
+msgstr "Audio & Video Chat"
+
+#, fuzzy
+#| msgid "Location"
+msgid "Location Sharing"
+msgstr "Локација"
+
+#, fuzzy
+#| msgid "Content Exchange"
+msgid "Contact Sharing"
+msgstr "Размена садржаја"
+
+#, fuzzy
+#| msgid "In App Purchases"
+msgid "In-App Purchases"
+msgstr "Куповина унутар апликације"
+
+msgid "Advertising"
+msgstr "Advertising"
+
+msgid "Gambling"
+msgstr "Коцкање"
+
+msgid "Cartoon characters in unsafe situations"
+msgstr "Cartoon characters in unsafe situations"
+
+msgid "Cartoon characters in aggressive conflict"
+msgstr "Cartoon characters in aggressive conflict"
+
+msgid "Cartoon characters showing graphic violence"
+msgstr "Cartoon characters showing graphic violence"
+
+msgid "Fantasy characters in unsafe situations"
+msgstr "Fantasy characters in unsafe situations"
+
+msgid "Fantasy characters in aggressive conflict"
+msgstr "Fantasy characters in aggressive conflict"
+
+msgid "Fantasy characters with graphic violence"
+msgstr "Fantasy characters with graphic violence"
+
+msgid "Realistic characters in unsafe situations"
+msgstr "Realistic characters in unsafe situations"
+
+msgid "Realistic characters in depictions of aggressive conflict"
+msgstr "Realistic characters in depictions of aggressive conflict"
+
+msgid "Realistic characters with graphic violence"
+msgstr "Realistic characters with graphic violence"
+
+msgid "Unrealistic bloodshed"
+msgstr "Unrealistic bloodshed"
+
+msgid "Realistic bloodshed"
+msgstr "Realistic bloodshed"
+
+msgid "Depictions of bloodshed and the mutilation of body parts"
+msgstr "Depictions of bloodshed and the mutilation of body parts"
+
+msgid "Rape or other violent sexual behavior"
+msgstr "Rape or other violent sexual behavior"
+
+msgid "Visible dead human remains"
+msgstr "Visible dead human remains"
+
+msgid "Dead human remains that are exposed to the elements"
+msgstr "Dead human remains that are exposed to the elements"
+
+msgid ""
+"Graphic depictions of desecration of human bodies, for example being eaten "
+"by wild animals"
+msgstr ""
+"Graphic depictions of desecration of human bodies, for example being eaten "
+"by wild animals"
+
+msgid "Depictions or references to historical slavery"
+msgstr "Depictions or references to historical slavery"
+
+msgid "Depictions of modern-day slavery"
+msgstr "Depictions of modern-day slavery"
+
+msgid "Graphic depictions of modern-day slavery"
+msgstr "Graphic depictions of modern-day slavery"
+
+msgid "References to alcoholic beverages"
+msgstr "References to alcoholic beverages"
+
+msgid "Use of alcoholic beverages"
+msgstr "Use of alcoholic beverages"
+
+msgid "References to illicit drugs"
+msgstr "References to illicit drugs"
+
+msgid "Use of illicit drugs"
+msgstr "Use of illicit drugs"
+
+msgid "References to tobacco products"
+msgstr "References to tobacco products"
+
+msgid "Use of tobacco products"
+msgstr "Use of tobacco products"
+
+msgid "Brief artistic nudity"
+msgstr "Brief artistic nudity"
+
+msgid "Prolonged nudity"
+msgstr "Prolonged nudity"
+
+msgid "Explicit nudity showing nipples or sexual organs"
+msgstr "Explicit nudity showing nipples or sexual organs"
+
+msgid "Provocative references or depictions"
+msgstr "Provocative references or depictions"
+
+msgid "Sexual references or depictions"
+msgstr "Sexual references or depictions"
+
+msgid "Graphic sexual behavior"
+msgstr "Graphic sexual behavior"
+
+msgid "Mild or infrequent use of profanity"
+msgstr "Mild or infrequent use of profanity"
+
+msgid "Moderate use of profanity"
+msgstr "Moderate use of profanity"
+
+msgid "Strong or frequent use of profanity"
+msgstr "Strong or frequent use of profanity"
+
+msgid "Slapstick humor"
+msgstr "Slapstick humor"
+
+msgid "Vulgar or bathroom humor"
+msgstr "Vulgar or bathroom humor"
+
+msgid "Mature or sexual humor"
+msgstr "Mature or sexual humor"
+
+msgid "Negativity towards a specific group of people, e.g. ethnic jokes"
+msgstr "Negativity towards a specific group of people, e.g. ethnic jokes"
+
+msgid ""
+"Discrimination designed to cause emotional harm, e.g. racism or homophobia"
+msgstr ""
+"Discrimination designed to cause emotional harm, e.g. racism or homophobia"
+
+msgid "Explicit discrimination based on gender, sexuality, race or religion"
+msgstr "Explicit discrimination based on gender, sexuality, race or religion"
+
+msgid "User-to-user interactions without chat functionality"
+msgstr "User-to-user interactions without chat functionality"
+
+msgid "Moderated messaging between users"
+msgstr "Moderated messaging between users"
+
+msgid "Uncontrolled chat functionality between users"
+msgstr "Uncontrolled chat functionality between users"
+
+msgid "Using any online API, e.g. a user-counter"
+msgstr "Using any online API, e.g. a user-counter"
+
+msgid "Sharing diagnostic data not identifiable to the user"
+msgstr "Sharing diagnostic data not identifiable to the user"
+
+msgid "Sharing information identifiable to the user, e.g. crash dumps"
+msgstr "Sharing information identifiable to the user, e.g. crash dumps"
+
+msgid "Moderated audio or video chat between users"
+msgstr "Moderated audio or video chat between users"
+
+msgid "Uncontrolled audio or video chat between users"
+msgstr "Uncontrolled audio or video chat between users"
+
+msgid "Sharing physical location to other users"
+msgstr "Sharing physical location to other users"
+
+msgid "Sharing contact details with other users"
+msgstr "Sharing contact details with other users"
+
+msgid "Users are encouraged to donate real money, e.g. using Patreon"
+msgstr "Users are encouraged to donate real money, e.g. using Patreon"
+
+msgid ""
+"Ability to spend real money in-app, e.g. buying new content or new levels"
+msgstr ""
+"Ability to spend real money in-app, e.g. buying new content or new levels"
+
+msgid "Product placement, e.g. billboards in a football game"
+msgstr "Product placement, e.g. billboards in a football game"
+
+msgid "Explicit references to specific brands or trademarked products"
+msgstr "Explicit references to specific brands or trademarked products"
+
+msgid "Users are encouraged to purchase specific real-world items"
+msgstr "Users are encouraged to purchase specific real-world items"
+
+msgid "Gambling on random events using tokens or credits"
+msgstr "Gambling on random events using tokens or credits"
+
+msgid "Gambling using fictional money"
+msgstr "Gambling using fictional money"
+
+msgid "Gambling using real money"
+msgstr "Gambling using real money"
+
+msgid "Mild"
+msgstr "Mild"
+
+msgid "Moderate"
+msgstr "Moderate"
+
+msgid "Intense"
+msgstr "Intense"
+
+#, fuzzy
+#| msgid "Content Exchange"
+msgid "Content Rating"
+msgstr "Размена садржаја"
+
+msgid "This app has not been rated"
+msgstr "This app has not been rated"
+
+#, fuzzy
+#| msgid "All Types"
+msgid "All Ages"
 msgstr "Сви типови"
 
-msgid "An account is not needed to download or install apps."
-msgstr "Није потребан налог за преузимање или инсталирање апликација."
+msgid "No concerning content"
+msgstr "No concerning content"
 
-msgid "An error occured loading your app data"
-msgstr "Десила се грешка током учитавања података ваше апликације"
+msgid "Self reported rating using Open Age Rating Service"
+msgstr "Self reported rating using Open Age Rating Service"
 
-msgid "An unknown error has occurred"
-msgstr "Десила се непозната грешка"
+msgid "Reviewed %{date} for version %{version}"
+msgstr "Reviewed %{date} for version %{version}"
+
+#, fuzzy
+#| msgid "Version"
+msgid "(older version)"
+msgstr "Верзија"
+
+msgid "The open source app store for Ubuntu Touch"
+msgstr "The open source app store for Ubuntu Touch"
+
+#, fuzzy
+#| msgid "Page Not Found"
+msgid "Not Found"
+msgstr "Страница није пронађена"
 
 msgid ""
-"And many amazing developers, testers, and users from the OpenStore community!"
+"The app or page you are looking for could not be found. Try using the search "
+"bar."
 msgstr ""
-"И многи други сјајни програмери, тестери и корисници из OpenStore заједнице!"
+"The app or page you are looking for could not be found. Try using the search "
+"bar."
 
+#, fuzzy
+#| msgid "Download the OpenStore App"
+msgid "About the OpenStore"
+msgstr "Преузмите апликацију OpenStore"
+
+msgid ""
+"The OpenStore is the official app repository for Ubuntu Touch. It is an open "
+"source project run by a team of volunteers with help from the community. You "
+"can discover and install new apps on your Ubuntu Touch device. You can also "
+"upload and manage your own apps for publication. The OpenStore encourages "
+"the apps published within to be open source, but also accepts proprietary "
+"apps."
+msgstr ""
+"The OpenStore is the official app repository for Ubuntu Touch. It is an open "
+"source project run by a team of volunteers with help from the community. You "
+"can discover and install new apps on your Ubuntu Touch device. You can also "
+"upload and manage your own apps for publication. The OpenStore encourages "
+"the apps published within to be open source, but also accepts proprietary "
+"apps."
+
+msgid ""
+"The OpenStore is the official app repository for Ubuntu Touch and also a "
+"software manager for any Debian based Linux distribution. It is an open "
+"source project run by a team of volunteers with help from the community."
+msgstr ""
+"The OpenStore is the official app repository for Ubuntu Touch and also a "
+"software manager for any Debian based Linux distribution. It is an open "
+"source project run by a team of volunteers with help from the community."
+
+msgid "Learn more about Ubuntu Touch"
+msgstr "Learn more about Ubuntu Touch"
+
+msgid "Badges"
+msgstr "Беџеви"
+
+msgid "Promote your app on the OpenStore!"
+msgstr "Промовишите Вашу апликацију на OpenStore!"
+
+msgid "Get your badge"
+msgstr "Узмите Ваш беџ"
+
+msgid "Install"
+msgstr "Инсталирај"
+
+msgid ""
+"The OpenStore app is installed by default on the UBports builds of Ubuntu "
+"Touch. But if you need to install the OpenStore manually, follow these steps:"
+msgstr ""
+
+msgid "Download the OpenStore App"
+msgstr "Преузмите апликацију OpenStore"
+
+#, fuzzy
+#| msgid "Open the terminal app"
+msgid "Open the terminal app on your Ubuntu Touch device"
+msgstr "Отворите апликацију за терминал"
+
+msgid "Navigate to the downloads folder"
+msgstr "Иди на фолдер за преузимања"
+
+msgid "Run the command:"
+msgstr "Покрени команду:"
+
+msgid "Contact"
+msgstr "Контакт"
+
+msgid ""
+"For any questions you may have or help you may need just chat with us in our "
+"telegram group. You can also submit issues, bugs, and feature requests to "
+"our GitLab bug tracker."
+msgstr ""
+"Ако имате било какво питање или Вам је потребна помоћ, слободно проћаскајте "
+"са нама у нашој Telegram групи. Такође, можете нам пријавити проблеме, "
+"багове, као и послати предлог нових функционалности на наш GitLab bug "
+"tracker."
+
+msgid "OpenStore group on Telegram"
+msgstr "Telegram група за OpenStore"
+
+msgid "Bug Tracker"
+msgstr "Пријава кварова"
+
+msgid "License"
+msgstr "Лиценца"
+
+msgid ""
+"The source code for OpenStore related projects is available under the GPL v3 "
+"and AGPL. You can find the code on the OpenStore GitLab page."
+msgstr ""
+"The source code for OpenStore related projects is available under the GPL v3 "
+"and AGPL. You can find the code on the OpenStore GitLab page."
+
+msgid "GPL v3 License"
+msgstr "GPL v3 лиценца"
+
+#, fuzzy
+#| msgid "GPL v3 License"
+msgid "AGPL License"
+msgstr "GPL v3 лиценца"
+
+msgid "OpenStore source on GitLab"
+msgstr "Изворни код за OpenStore на GitLab-у"
+
+msgid ""
+"The apps available for download from the OpenStore have their own licensing "
+"and terms. Consult each individual app's page for more information."
+msgstr ""
+
+msgid "Terms"
+msgstr "Услови"
+
+msgid ""
+"The OpenStore a non-profit volunteer project. Although every effort is made "
+"to ensure that everything in the repository is safe to install, you use it "
+"AT YOUR OWN RISK. Apps uploaded to the OpenStore will be subject to an "
+"automated review process or a manual review process to check for potential "
+"security or privacy issues. This checking is far from exhaustive though, and "
+"there are no guarantees."
+msgstr ""
+
+msgid ""
+"The OpenStore respects your privacy. We don't track you or your device. You "
+"do not need an account to download and install apps and we do not track your "
+"downloads."
+msgstr ""
+"The OpenStore respects your privacy. We don't track you or your device. You "
+"do not need an account to download and install apps and we do not track your "
+"downloads."
+
+msgid ""
+"For developer information we count the number of downloads per app revision. "
+"Information about your device (the cpu architecture, framework versions, OS "
+"version, and OS language) are sent to the server to allow it to filter apps "
+"to only what you can install and present your native language where "
+"possible. This information is not logged or stored and cannot be used to "
+"uniquely identify you."
+msgstr ""
+"For developer information we count the number of downloads per app revision. "
+"Information about your device (the cpu architecture, framework versions, OS "
+"version, and OS language) are sent to the server to allow it to filter apps "
+"to only what you can install and present your native language where "
+"possible. This information is not logged or stored and cannot be used to "
+"uniquely identify you."
+
+#, fuzzy
+#| msgid ""
+#| "Any personal data you decide to give us (e.g. your email address when "
+#| "registering for an account to upload your apps) goes no further than us, "
+#| "and will not be used for anything other than allowing you to maintain "
+#| "your apps and, in rare cases, contact you in the event there is an issue "
+#| "with your app. Additionally, this site uses cookies to keep you logged in "
+#| "to your account."
 msgid ""
 "Any personal data you decide to give us (e.g. your email address when "
-"registering for an account to upload your apps) "
-"goes no further than us, "
-"and will not be used for anything other than allowing you to maintain your "
-"apps and, in rare cases, "
-"contact you in the event there is an issue with your app. "
+"registering for an account to upload your apps or leave a review) goes no "
+"further than us, and will not be used for anything other than allowing you "
+"to maintain your apps and, in rare cases, contact you in the event there is "
+"an issue with your app. Additionally, this site uses cookies to keep you "
+"logged in to your account."
+msgstr ""
+"Било какви приватни подаци које нам дате (нпр. Ваша емаил адреса током "
+"регистрације налога) не иду даље од нас, и неће бити коришћени низашта друго "
+"него да Вам омогуће да одржавате своје апликације и, у ретким случајевима, "
+"да можемо да Вас контактирамо у случају да постоји проблем са Вашом "
+"апликацијом. Уз то, овај сајт користи колачиће да бисте могли остати "
+"улоговани на свој налог."
+
+#, fuzzy
+#| msgid ""
+#| "Any personal data you decide to give us (e.g. your email address when "
+#| "registering for an account to upload your apps) goes no further than us, "
+#| "and will not be used for anything other than allowing you to maintain "
+#| "your apps and, in rare cases, contact you in the event there is an issue "
+#| "with your app. Additionally, this site uses cookies to keep you logged in "
+#| "to your account."
+msgid ""
+"Any personal data you decide to give us (e.g. your email address when "
+"registering for an account to leave a review) goes no further than us. "
 "Additionally, this site uses cookies to keep you logged in to your account."
 msgstr ""
 "Било какви приватни подаци које нам дате (нпр. Ваша емаил адреса током "
@@ -94,166 +579,52 @@ msgstr ""
 "апликацијом. Уз то, овај сајт користи колачиће да бисте могли остати "
 "улоговани на свој налог."
 
-msgid "API Key"
-msgstr "API кључ"
-
-msgid "App"
-msgstr "Апликација"
-
-msgid "App containing or promoting any of the above are strictly prohibited."
-msgstr ""
-"Апликације које садже или промовише било шта од наведеног су строго "
-"забрањене."
-
-msgid "App Name"
-msgstr "Назив апликације"
-
-msgid "App Stats"
-msgstr "Статистика апликације"
-
-msgid "App Submission Tutorial"
-msgstr ""
-
-msgid "App Title"
-msgstr "Наслов апликације"
-
-msgid "App Type"
-msgstr "Тип апликације"
-
-msgid "App Types"
-msgstr "Типови апликација"
-
-msgid "Apps"
-msgstr "Апликације"
-
-#, fuzzy
-#| msgid ""
-#| "Apps containing gambling involving real world money transactions are not "
-#| "allowed. "
-#| "This includes, but is not limited to, online casinos, betting, and "
-#| "lotteries."
-msgid ""
-"Apps containing gambling involving real world money transactions are not "
-"allowed. "
-"This includes, but is not limited to, online casinos, betting, and "
-"lotteries."
-msgstr ""
-"Апликације које се баве коцкањем и које укључују праве новчане трансакције, "
-"нису дозвољене. Ово укључује, али се не ограничава на, онлајн казино, "
-"кладионице и лутрије."
-
-msgid ""
-"Apps containing or promoting child abuse or child sexual abuse are strictly "
-"prohibited."
-msgstr ""
-"Апликације које се баве или промовишу злостављање деце или сексуалну "
-"експлоатацију деце су строго забрањене."
-
-#, fuzzy
-#| msgid ""
-#| "Apps containing or promoting gratuitous violence are not allowed. "
-#| "This includes, but is not limited to, violence, terrorism, bomb/weapon "
-#| "making, self harm, and grotesque imagery."
-msgid ""
-"Apps containing or promoting gratuitous violence are not allowed. "
-"This includes, but is not limited to, violence, terrorism, bomb/weapon "
-"making, self harm, and grotesque imagery."
-msgstr ""
-"Апликације које промовишу неоправдано насиље су забрањене. Ово уклључује, "
-"али се не ограничава на, насиље, тероризам, прављење оружја/бомби, само-"
-"повређивање и гротескне слике."
-
-#, fuzzy
-#| msgid ""
-#| "Apps containing or promoting sexually explicit content are not allowed. "
-#| "This includes, but is not limited to, pornography and services promoting "
-#| "sexually explicit content."
-msgid ""
-"Apps containing or promoting sexually explicit content are not allowed. "
-"This includes, but is not limited to, pornography and services promoting "
-"sexually explicit content."
-msgstr ""
-"Апликације које садрже или промовишу сексуално експлицитан садржај нису "
-"дозвољене. Ово уклључује, али се не ограничава на, порнографију и услуге "
-"које промовишу сексуално експлицитан садржај."
-
-msgid ""
-"Apps not requiring manual review can be submitted by logging in with the "
-"\"Log In\" link above."
-msgstr ""
-"Апликације које не захтевају мануалну проверу могу да се предају тако што се "
-"улогујете кликом на горњи линк \"Пријава\"."
-
-msgid "Apps promoting illegal activities (based on USA law) are not allowed."
-msgstr ""
-"Апликације које промовишу илегалне активности (у складу са законом у САД) су "
-"забрањене."
-
-msgid ""
-"Apps requiring manual review must be submitted by contacting an admin in our "
-"telegram group."
-msgstr ""
-"Апликације које захтевају мануалну проверу морају да се предају "
-"контактирањем неког од администратора у нашој Telegram групи."
-
-#, fuzzy
-#| msgid ""
-#| "Apps that are found to be stealing the users data, trying to escalate "
-#| "their privileges without user consent, "
-#| "or executing malicious process are strictly prohibited."
-msgid ""
-"Apps that are found to be stealing the users data, trying to escalate their "
-"privileges without user consent, "
-"or executing malicious process are strictly prohibited."
-msgstr ""
-"Апликације за које се утврди да краду корисничке податке, покушавају да "
-"остваре веће привилегије без дозволе корисника или извршавају малициозан "
-"код, ће бити строго забрањене."
-
 msgid ""
 "Apps uploaded to the OpenStore are subject to our submission rules and "
-"content policy. "
-"You can review the rules and policies before uploading your app."
+"content policy. You can review the rules and policies before uploading your "
+"app."
 msgstr ""
 "Апликације предате на OpenStore подлежу нашим условима објављивања као и "
 "полисом дозвољеног садржаја. Прегледајте прво та правила и полису пре "
 "предаје апликације."
 
-msgid "Arch"
+msgid "Submit your app"
+msgstr "Предајте Вашу апликацију"
+
+msgid "UBports Code of Conduct"
+msgstr "UBports Code of Conduct"
+
+msgid "App Submission Tutorial"
 msgstr ""
 
-msgid "Architecture"
-msgstr "Архитектура"
+msgid "Contributors"
+msgstr "Сарадници"
+
+msgid "The OpenStore is made possible by many amazing contributors:"
+msgstr ""
+
+msgid "OpenStore API/Server Contributors"
+msgstr "Сарадници за OpenStore API/Server"
+
+msgid "OpenStore Website Contributors"
+msgstr "Сарадници за OpenStore веб сајт"
+
+msgid "OpenStore App Contributors"
+msgstr "Сарадници за OpenStore апликацију"
+
+msgid ""
+"And many amazing developers, testers, and users from the OpenStore community!"
+msgstr ""
+"И многи други сјајни програмери, тестери и корисници из OpenStore заједнице!"
+
+msgid "Accounts"
+msgstr "Налози"
 
 msgid "Audio"
 msgstr "Звук"
 
-msgid "Back"
-msgstr "Назад"
-
-msgid "Badge"
-msgstr "Беџ"
-
-msgid "Badges"
-msgstr "Беџеви"
-
 msgid "Bluetooth"
 msgstr "Bluetooth"
-
-msgid "Bookmark"
-msgstr ""
-
-msgid "Bookmarks"
-msgstr ""
-
-msgid "Browse"
-msgstr "Преглед"
-
-msgid "Browse Apps"
-msgstr "Преглед апликација"
-
-msgid "Bug Tracker"
-msgstr "Пријава кварова"
 
 msgid "Calendar"
 msgstr "Календар"
@@ -261,153 +632,300 @@ msgstr "Календар"
 msgid "Camera"
 msgstr "Камера"
 
-msgid "Cancel"
-msgstr "Одустани"
-
-msgid "Category"
-msgstr "Категорија"
-
-msgid "Changelog"
-msgstr "Листа измена"
-
-msgid "Channel"
-msgstr "Канал"
-
-msgid "Channels"
-msgstr "Канали"
-
-msgid "Child Endangerment"
-msgstr "Угрожавање деце"
-
-msgid "Choose a category"
-msgstr "Одаберите категорију"
-
-msgid "Choose a license"
-msgstr "Одаберите лиценцу"
-
-msgid "Choose a maintainer"
-msgstr "Одаберите особу за одржавање"
-
-msgid "Completed"
-msgstr ""
-
 msgid "Connectivity"
 msgstr "Повезивост"
-
-msgid "Contact"
-msgstr "Контакт"
 
 msgid "Contacts"
 msgstr "Контакти"
 
-msgid "Content Exchange"
-msgstr "Размена садржаја"
-
 msgid "Content Exchange Source"
 msgstr "Извор размене садржаја"
 
-msgid "Contributors"
-msgstr "Сарадници"
-
-msgid "Copy to clipboard"
-msgstr "Копирај у клипборд"
-
-msgid "Count"
-msgstr "Количина"
-
-msgid "Create"
-msgstr "Направи"
+msgid "Content Exchange"
+msgstr "Размена садржаја"
 
 msgid "Debug"
 msgstr "Debug"
 
-msgid "Delete"
-msgstr "Обриши"
-
-msgid "Description"
-msgstr "Опис"
-
-msgid "Discovery"
-msgstr "Откриће"
+#, fuzzy
+#| msgid "Read Picture Files"
+msgid "Read Document Files"
+msgstr "Читање слика"
 
 #, fuzzy
 #| msgid "Picture Files"
 msgid "Document Files"
 msgstr "Слике"
 
-msgid "Donate"
-msgstr "Донације"
+msgid "History"
+msgstr "Историја"
 
-msgid "Donate URL"
-msgstr "Линк за донације"
+msgid "In App Purchases"
+msgstr "Куповина унутар апликације"
 
-msgid "Download"
-msgstr "Преузмите"
+msgid "Keep Display On"
+msgstr "Одржава екран укључен"
 
-msgid "Download Stats"
-msgstr "Преузмите статистику"
+msgid "Location"
+msgstr "Локација"
 
-msgid "Download the OpenStore App"
-msgstr "Преузмите апликацију OpenStore"
+msgid "Microphone"
+msgstr "Микрофон"
 
-msgid "Downloads"
-msgstr "Преузимања"
+msgid "Read Music Files"
+msgstr "Читање музичких фајлова"
 
-msgid "Downloads of the latest version"
-msgstr "Преузимања последње верзије"
+msgid "Music Files"
+msgstr "Музички фајлови"
 
-msgid "Drag and drop to sort screenshots."
-msgstr "Превуците и пустите да бисте сортирали снимке екрана."
-
-msgid "Edit"
-msgstr "Измени"
-
-msgid "Error"
-msgstr "Грешка"
-
-msgid "Feeds"
-msgstr "Извори"
-
-msgid "File"
-msgstr "Фајл"
-
-msgid "File Upload"
-msgstr "Слање фајла"
-
-msgid "Focal"
+msgid "NFC"
 msgstr ""
 
-msgid ""
-"For any questions you may have or help you may need just chat with us in our "
-"telegram group. "
-"You can also submit issues, bugs, and feature requests to our GitLab bug "
-"tracker."
+msgid "Networking"
+msgstr "Мрежа"
+
+msgid "Read Picture Files"
+msgstr "Читање слика"
+
+msgid "Picture Files"
+msgstr "Слике"
+
+msgid "Push Notifications"
+msgstr "Push нотификације"
+
+msgid "Sensors"
+msgstr "Сензори"
+
+msgid "User Metrics"
 msgstr ""
-"Ако имате било какво питање или Вам је потребна помоћ, слободно проћаскајте "
-"са нама у нашој Telegram групи. Такође, можете нам пријавити проблеме, "
-"багове, као и послати предлог нових функционалности на наш GitLab bug "
-"tracker."
+
+msgid "Read Video Files"
+msgstr "Читање видео снимака"
+
+msgid "Video Files"
+msgstr ""
+
+msgid "Video"
+msgstr "Видео"
+
+msgid "Webview"
+msgstr ""
 
 msgid "Full System Access"
 msgstr "Потпуни приступ систему"
 
-msgid "Gambling"
-msgstr "Коцкање"
+#, fuzzy
+#| msgid "Permissions"
+msgid "Unknown Permissions"
+msgstr "Дозволе"
 
-msgid "Get your badge"
-msgstr "Узмите Ваш беџ"
+msgid "Contains AI-generated content and/or code (reported by publisher)."
+msgstr "Contains AI-generated content and/or code (reported by publisher)."
 
 msgid ""
-"Give a short explanation why you can’t publish the app without extra "
-"privileges. "
-"No need to go into details, a one liner like \"needs to run a daemon in the "
-"background\" will do. "
-"List all the special features you have, if there are more."
+"Does not contain AI-generated content and/or code (reported by publisher)."
 msgstr ""
-"Напишите кратко објашњење зашто Ваша апликаиција захтева додатне "
-"привилегије. Нема потребе да идете превише у детаље, довољно је кратко "
-"написати нпр. \"треба да покрене сервис у позадини\". Наведите све посебне "
-"функционалности које постоје, уколико их има више."
+"Does not contain AI-generated content and/or code (reported by publisher)."
+
+msgid "Not reported by the publisher."
+msgstr "Not reported by the publisher."
+
+msgid "New!"
+msgstr "New!"
+
+msgid "App"
+msgstr "Апликација"
+
+msgid "Bookmark"
+msgstr ""
+
+msgid "Web App"
+msgstr "Web App"
+
+msgid "Download"
+msgstr "Преузмите"
+
+#, fuzzy
+#| msgid "Download"
+msgid "Download %{app}"
+msgstr "Преузмите"
+
+#, fuzzy
+#| msgid "Version"
+msgid "Older versions"
+msgstr "Верзија"
+
+msgid "Install via the OpenStore app"
+msgstr "Инсталирајте кроз OpenStore апликацију"
+
+msgid "AI usage"
+msgstr "AI usage"
+
+#, fuzzy
+#| msgid ""
+#| "*This app contains NSFW content, to view the description and screenshots, "
+#| "click the above button."
+msgid "This app contains NSFW content, to click to reveal the screenshots."
+msgstr ""
+"*Ова апликација поседује садржај који није прикладан ако сте на радном месту "
+"Да бисте видели опис и слике екрана, кликните на дугме изнад."
+
+#, fuzzy
+#| msgid "About Us"
+msgid "About %{app}"
+msgstr "О нама"
+
+#, fuzzy
+#| msgid "Content Exchange"
+msgid "Recent Changes"
+msgstr "Размена садржаја"
+
+msgid "Permissions"
+msgstr "Дозволе"
+
+msgid "Unrestricted write access to:"
+msgstr ""
+
+msgid "Unrestricted read access to:"
+msgstr ""
+
+#, fuzzy
+#| msgid "Permissions"
+msgid "No permissions needed"
+msgstr "Дозволе"
+
+msgid "Proprietary"
+msgstr "Proprietary"
+
+msgid ""
+"This app's source code is not available and has not been reviewed by the "
+"community. There is no accountability for what this app does or how it is "
+"developed. Please install at your own risk"
+msgstr ""
+"This app's source code is not available and has not been reviewed by the "
+"community. There is no accountability for what this app does or how it is "
+"developed. Please install at your own risk"
+
+msgid "Proprietary, Source Available"
+msgstr "Proprietary, Source Available"
+
+msgid ""
+"This app's source code is available for transparent viewing. However, the "
+"license may restrict modification and redistribution unlike open source "
+"software."
+msgstr ""
+"This app's source code is available for transparent viewing. However, the "
+"license may restrict modification and redistribution unlike open source "
+"software."
+
+msgid ""
+"This app's source code may be available for transparent viewing. However, "
+"the license may restrict modification and redistribution unlike open source "
+"software."
+msgstr ""
+"This app's source code may be available for transparent viewing. However, "
+"the license may restrict modification and redistribution unlike open source "
+"software."
+
+msgid "View source"
+msgstr "View source"
+
+msgid "Community Built"
+msgstr "Community Built"
+
+msgid "This app has been released under the %{license} license."
+msgstr "This app has been released under the %{license} license."
+
+msgid "It is developed in the open and you can review the source code."
+msgstr "It is developed in the open and you can review the source code."
+
+msgid "Get involved"
+msgstr "Get involved"
+
+msgid "Info"
+msgstr "Инфо"
+
+msgid "Published Date"
+msgstr "Датум објаве"
+
+msgid "Updated Date"
+msgstr ""
+
+#, fuzzy
+#| msgid "Version"
+msgid "Current Version"
+msgstr "Верзија"
+
+#, fuzzy
+#| msgid "Total downloads"
+msgid "Total Downloads"
+msgstr "Укупно преузимања"
+
+msgid "Latest Version Downloads"
+msgstr "Latest Version Downloads"
+
+#, fuzzy
+#| msgid "Architecture"
+msgid "Supported Architectures"
+msgstr "Архитектура"
+
+msgid "Translation Languages"
+msgstr ""
+
+msgid "Links"
+msgstr "Links"
+
+#, fuzzy
+#| msgid "Source"
+msgid "Source Code"
+msgstr "Извор"
+
+msgid "Support"
+msgstr "Подршка"
+
+msgid "Donate"
+msgstr "Донације"
+
+msgid "Translations"
+msgstr ""
+
+#, fuzzy
+#| msgid "Revision"
+msgid "Reviews"
+msgstr "Ревизија"
+
+msgid "No reviews yet!"
+msgstr "No reviews yet!"
+
+#, fuzzy
+#| msgid "Version"
+msgid "Versions"
+msgstr "Верзија"
+
+msgid "All Types"
+msgstr "Сви типови"
+
+msgid "Apps"
+msgstr "Апликације"
+
+msgid "Bookmarks"
+msgstr ""
+
+msgid "Web Apps"
+msgstr ""
+
+msgid "Filters"
+msgstr "Filters"
+
+#, fuzzy
+#| msgid "Show NSFW Content"
+msgid "Show NSFW Apps"
+msgstr "Прикажи садржај који није прикладан за радно место"
+
+#, fuzzy
+#| msgid "No apps found."
+msgid "No apps found"
+msgstr "Нема пронађених апликација."
 
 msgid "Go back a page"
 msgstr "Назад на претходну страну"
@@ -415,90 +933,61 @@ msgstr "Назад на претходну страну"
 msgid "Go to the next page"
 msgstr "Напред на следећу страну"
 
-msgid "GPL v3 License"
-msgstr "GPL v3 лиценца"
+msgid "There was an error loading the app list. Please try again later."
+msgstr "There was an error loading the app list. Please try again later."
 
-msgid "Harassment, Bullying, or Hate Speech"
-msgstr "Узнемиравање, малтретирање или говор мржње"
+msgid "Search"
+msgstr "Претрага"
 
-msgid "History"
-msgstr "Историја"
+#, fuzzy
+#| msgid "Sort By"
+msgid "Sort by:"
+msgstr "Сортирање по"
 
-msgid "Icon"
-msgstr "Иконица"
+msgid "Sort Options"
+msgstr "Sort Options"
 
-msgid "ID"
-msgstr "Идентификатор"
+msgid "Relevance"
+msgstr "Релевантност"
 
-msgid ""
-"If an application could be published without manual review if it wouldn’t be "
-"for that one cool feature, "
-"publish a stripped down version! "
-"Not everyone will want to install apps with less confinement."
+msgid "Most Popular"
 msgstr ""
-
-msgid "Illegal Activities"
-msgstr "Илегалне активности"
-
-msgid "In App Purchases"
-msgstr "Куповина унутар апликације"
-
-msgid "Info"
-msgstr "Инфо"
-
-msgid "Install"
-msgstr "Инсталирај"
-
-msgid "Install via the OpenStore app"
-msgstr "Инсталирајте кроз OpenStore апликацију"
-
-msgid "Jump to the first page"
-msgstr "Скок на прву страну"
-
-msgid "Jump to the last page"
-msgstr "Скок на последњу страну"
-
-msgid "Keep Display On"
-msgstr "Одржава екран укључен"
-
-msgid "Keep your api key private!"
-msgstr "Заштитите приватност вашег АПИ кључа!"
-
-msgid "Keywords"
-msgstr "Кључне речи"
-
-msgid "Language"
-msgstr "Језик"
-
-msgid "Latest Update"
-msgstr "Најновија верзија"
 
 msgid "Least Popular"
 msgstr ""
 
-msgid "License"
-msgstr "Лиценца"
+msgid "Title (A-Z)"
+msgstr "Наслов (А-Ш)"
 
-msgid "Location"
-msgstr "Локација"
+msgid "Title (Z-A)"
+msgstr "Наслов (Ш-А)"
 
-msgid "Locked"
+msgid "Newest"
+msgstr "Најновије"
+
+msgid "Oldest"
+msgstr "Најстарије"
+
+msgid "Latest Update"
+msgstr "Најновија верзија"
+
+msgid "Oldest Update"
+msgstr "Најстарија верзија"
+
+msgid "This feature requires JavaScript"
+msgstr "This feature requires JavaScript"
+
+msgid "Badge"
+msgstr "Беџ"
+
+msgid "OpenStore Badges"
+msgstr "Беџеви за OpenStore"
+
+msgid ""
+"Promote your app on the OpenStore! Add these badges to your website, code "
+"repository, social media, or anywhere on the internet. The badges are "
+"available in several different languages and in both PNG and SVG formats."
 msgstr ""
-
-msgid "Log In"
-msgstr "Пријава"
-
-msgid "Log in to the OpenStore to be able to manage your apps."
-msgstr "Улогујте се на OpenStore да бисте управљали Вашим апликацијама."
-
-msgid "Log Out"
-msgstr "Одјава"
-
-msgid "Login"
-msgstr "Пријава"
-
-msgid "Login to submit your app"
-msgstr "Пријавите се да бисте предали своју апликацију"
 
 msgid "Login via GitHub"
 msgstr "Пријава путем GitHub-a"
@@ -511,271 +1000,449 @@ msgstr "Пријава путем GitLab-a"
 msgid "Login via Ubuntu One"
 msgstr "Пријава путем Ubuntu-a"
 
-msgid "Maintainer"
-msgstr "Особа за одржавање"
-
-msgid "Malware"
-msgstr "Злонамеран програм"
-
 msgid "Manage"
 msgstr "Управљај"
 
-msgid "Manage Apps"
-msgstr "Управљај апликацијама"
-
-msgid "Microphone"
-msgstr "Микрофон"
-
-msgid "Most Popular"
-msgstr ""
-
-msgid "Music Files"
-msgstr "Музички фајлови"
-
-msgid "Name"
-msgstr "Назив"
-
-msgid "Navigate to the downloads folder"
-msgstr "Иди на фолдер за преузимања"
-
-msgid "Networking"
-msgstr "Мрежа"
-
-msgid "New Apps"
-msgstr "Нове апликације"
+msgid "Edit"
+msgstr "Измени"
 
 msgid "New Revision"
 msgstr "Нова ревизија"
 
-msgid "New revision for %{channel} was created!"
-msgstr "Креирана је нова ревизија за %{channel}!"
+#, fuzzy
+#| msgid "The app you are looking for has been removed or does not exist"
+msgid "The app you are looking for does not exist"
+msgstr "Апликација коју тражите је уклоњена или не постоји"
 
-msgid "New Revision for %{name}"
-msgstr "Нова ревизија за %{name}"
+msgid "You are not allowed to access this app"
+msgstr "You are not allowed to access this app"
 
-msgid "New revisions for %{channel} were created!"
-msgstr "Креиране су нове ревизије за %{channel}!"
+msgid "You must be logged in to see this app"
+msgstr "You must be logged in to see this app"
 
-msgid "Newest"
-msgstr "Најновије"
+msgid "There was an issue with you request, please try again later"
+msgstr "There was an issue with you request, please try again later"
 
-msgid "NFC"
-msgstr ""
+msgid "There was an issue with our server, please try again later"
+msgstr "There was an issue with our server, please try again later"
 
-msgid "No"
-msgstr "Не"
+msgid "Package Details"
+msgstr "Package Details"
 
-msgid "No apps found."
-msgstr "Нема пронађених апликација."
-
-msgid "No longer available"
-msgstr "Није више доступно"
-
-msgid "None"
-msgstr "Ниједно"
-
-msgid "Not published"
-msgstr "Није објављено"
-
-msgid "NSFW"
-msgstr "Није адекватно ако сте на радном месту"
-
-msgid "NSFW content"
-msgstr "Садржај који није прикладан за радно место"
+msgid "ID"
+msgstr "Идентификатор"
 
 #, fuzzy
-#| msgid "Version"
-msgid "Older Versions"
-msgstr "Верзија"
-
-msgid "Oldest"
-msgstr "Најстарије"
-
-msgid "Oldest Update"
-msgstr "Најстарија верзија"
-
-#, fuzzy
-#| msgid ""
-#| "One of the main goals of the OpenStore is to provide a safe app store for "
-#| "people of all ages. "
-#| "To accomplish this goal we do not allow certain types of app to be "
-#| "published. "
-#| "Failure to follow the guidelines will result in your app being removed. "
-#| "Any account with serious infractions may be subject to termination. "
-#| "The OpenStore team thanks you for helping us promote a better environment "
-#| "for everyone."
-msgid ""
-"One of the main goals of the OpenStore is to provide a safe app store for "
-"people of all ages. "
-"To accomplish this goal we do not allow certain types of app to be "
-"published. "
-"Failure to follow the guidelines will result in your app being removed. "
-"Any account with serious infractions may be subject to termination. "
-"The OpenStore team thanks you for helping us promote a better environment "
-"for everyone."
-msgstr ""
-"Један од главних циљева OpenStore-а је да пружи могућност преузимања "
-"безбедних апликација, за људе свих узраста. Да бисмо постигли тај циљ, "
-"објављивање одређених типова апликација не дозвољавамо. Уколико не будете "
-"пратили упутства, може се десити да Ваша апликација буде уклоњена. Сваки "
-"налог са озбиљним прекршајима може бити подложан укидању. OpenStore тим Вам "
-"захваљује што нам помажете у промовисању бољег окружења за све."
-
-msgid ""
-"Only open source applications allowed for manual review: "
-"As the applications might have arbitrary access to the device, every "
-"manually reviewed app will get a source code review."
-msgstr ""
-"За ручни преглед дозвољене су само апликације отвореног кода: Како "
-"апликације могу имати произвољни приступ уређају, свака ручно прегледана "
-"апликација ће имати прегледан изворни код."
-
-#, fuzzy
-#| msgid ""
-#| "Only YouTube videos are supported at this time. Make sure the url is for "
-#| "the embedded video!"
-msgid ""
-"Only YouTube and Odysee videos are supported at this time. Make sure the url "
-"is for the embedded video!"
-msgstr ""
-"Тренутно су подржани само YouTube видео снимци. Проверите да ли је линк "
-"намењен за ембедовање!"
-
-msgid "Open the terminal app"
-msgstr "Отворите апликацију за терминал"
-
-msgid "OpenStore API/Server Contributors"
-msgstr "Сарадници за OpenStore API/Server"
-
-msgid "OpenStore App Content Policy"
-msgstr "Полиса садржаја за OpenStore"
-
-msgid "OpenStore App Contributors"
-msgstr "Сарадници за OpenStore апликацију"
-
-msgid "OpenStore Badges"
-msgstr "Беџеви за OpenStore"
-
-msgid "OpenStore group on Telegram"
-msgstr "Telegram група за OpenStore"
-
-msgid "OpenStore source on GitLab"
-msgstr "Изворни код за OpenStore на GitLab-у"
-
-msgid "OpenStore Website Contributors"
-msgstr "Сарадници за OpenStore веб сајт"
-
-msgid "Override Type"
-msgstr ""
-
-msgid "Package Info"
+#| msgid "Package Info"
+msgid "Package Type"
 msgstr "Инфо о пакету"
-
-msgid "Page Not Found"
-msgstr "Страница није пронађена"
-
-msgid "Permissions"
-msgstr "Дозволе"
-
-msgid "Picture Files"
-msgstr "Слике"
-
-msgid "Presentation"
-msgstr "Презентација"
-
-msgid "Processing"
-msgstr ""
-
-msgid "Prohibited Apps"
-msgstr "Забрањене апликације"
-
-msgid "Promote your app on the OpenStore!"
-msgstr "Промовишите Вашу апликацију на OpenStore!"
-
-msgid ""
-"Promote your app on the OpenStore! Add these badges to your website, "
-"code repository, social media, or anywhere on the internet. The badges "
-"are available in several different languages and in both PNG and SVG "
-"formats."
-msgstr ""
-
-msgid "Public Link"
-msgstr "Јавни линк"
-
-msgid "Publish"
-msgstr "Објави"
-
-msgid "Published"
-msgstr "Објављено"
-
-msgid "Published Date"
-msgstr "Датум објаве"
 
 #, fuzzy
 #| msgid "Published"
 msgid "Publisher"
 msgstr "Објављено"
 
-msgid "Push Notifications"
-msgstr "Push нотификације"
+#, fuzzy
+#| msgid "Architecture"
+msgid "Architectures"
+msgstr "Архитектура"
+
+msgid "Architecture"
+msgstr "Архитектура"
+
+msgid "None"
+msgstr "Ниједно"
 
 #, fuzzy
-#| msgid "Read Picture Files"
-msgid "Read Document Files"
-msgstr "Читање слика"
+#| msgid "Delete"
+msgid "Delete App"
+msgstr "Обриши"
 
-msgid "Read Music Files"
-msgstr "Читање музичких фајлова"
+msgid "Delete Application"
+msgstr "Delete Application"
 
-msgid "Read Picture Files"
-msgstr "Читање слика"
+msgid "Cancel"
+msgstr "Одустани"
 
-msgid "Read Video Files"
-msgstr "Читање видео снимака"
+#, fuzzy
+#| msgid "Delete"
+msgid "Confirm Delete"
+msgstr "Обриши"
 
-msgid "Relevance"
-msgstr "Релевантност"
+msgid "Deleting..."
+msgstr "Deleting..."
 
-msgid "Report an Issue"
-msgstr "Пријавите проблем"
+msgid "Are you sure you want to delete this app?"
+msgstr "Are you sure you want to delete this app?"
 
-msgid "Restricted permission"
-msgstr "Ограничене дозволе"
-
-msgid "Review Exceptions"
+msgid ""
+"This app has revisions which will also be deleted. This action cannot be "
+"undone."
 msgstr ""
+"This app has revisions which will also be deleted. This action cannot be "
+"undone."
+
+msgid "This action cannot be undone."
+msgstr "This action cannot be undone."
+
+msgid "Error"
+msgstr "Грешка"
+
+msgid "Failed to delete app"
+msgstr "Failed to delete app"
 
 #, fuzzy
-#| msgid "Revision"
-msgid "Reviews"
-msgstr "Ревизија"
+#| msgid "An error occured loading your app data"
+msgid "An error occurred while deleting the app"
+msgstr "Десила се грешка током учитавања података ваше апликације"
+
+msgid "%{current} / %{max} characters"
+msgstr "%{current} / %{max} characters"
+
+msgid "Description must be 3072 characters or less"
+msgstr "Description must be 3072 characters or less"
+
+msgid "Keywords must be 10 items or less"
+msgstr "Keywords must be 10 items or less"
+
+msgid "Maximum 10 keywords"
+msgstr "Maximum 10 keywords"
+
+msgid "AI Usage Disclosure"
+msgstr "AI Usage Disclosure"
+
+msgid "Contains AI generated content and/or code"
+msgstr "Contains AI generated content and/or code"
+
+msgid "Does not contain AI generated content and/or code"
+msgstr "Does not contain AI generated content and/or code"
+
+msgid "Not yet reported"
+msgstr "Not yet reported"
 
 msgid "Revision"
 msgstr "Ревизија"
 
-msgid "RSS Feeds"
-msgstr "Извори за RSS"
+msgid "AppStream Metainfo"
+msgstr "AppStream Metainfo"
 
-msgid "Rules for Submission"
-msgstr "Правила за објављивање"
+msgid "AppStream Docs"
+msgstr "AppStream Docs"
 
-msgid "Rules for Submissions Requiring Manual Review"
-msgstr "Правила за објављивања која захтевају мануелни преглед"
+msgid ""
+"If your click package includes an AppStream metainfo file (usr/share/"
+"metainfo/*.metainfo.xml), the metadata it contains (name, description, "
+"keywords, screenshots, changelogs, URLs, license, category) will overwrite "
+"the values currently saved for this app. Manage those fields in your "
+"metainfo file rather than through the OpenStore."
+msgstr ""
+"If your click package includes an AppStream metainfo file (usr/share/"
+"metainfo/*.metainfo.xml), the metadata it contains (name, description, "
+"keywords, screenshots, changelogs, URLs, license, category) will overwrite "
+"the values currently saved for this app. Manage those fields in your "
+"metainfo file rather than through the OpenStore."
 
-msgid "Run the command:"
-msgstr "Покрени команду:"
+#, fuzzy
+#| msgid "Music Files"
+msgid "Click Files"
+msgstr "Музички фајлови"
+
+msgid "More than one file can be uploaded at a time"
+msgstr "More than one file can be uploaded at a time"
+
+msgid "Changelog"
+msgstr "Листа измена"
+
+#, fuzzy
+#| msgid "File Upload"
+msgid "Upload"
+msgstr "Слање фајла"
+
+msgid "Return"
+msgstr "Return"
+
+msgid "An unknown error has occurred"
+msgstr "Десила се непозната грешка"
+
+#, fuzzy
+#| msgid "Networking"
+msgid "Network Error"
+msgstr "Мрежа"
+
+msgid "Upload Aborted"
+msgstr "Upload Aborted"
+
+msgid "Download Stats"
+msgstr "Преузмите статистику"
+
+msgid "Channel"
+msgstr "Канал"
+
+msgid "Arch"
+msgstr ""
+
+msgid "Framework"
+msgstr "Фрејмворк"
+
+msgid "Version"
+msgstr "Верзија"
+
+msgid "Downloads"
+msgstr "Преузимања"
+
+msgid "Total"
+msgstr "Укупно"
+
+msgid "Filter by Type"
+msgstr "Filter by Type"
+
+#, fuzzy
+#| msgid "Site Status"
+msgid "Filter by Status"
+msgstr "Статус сајта"
+
+#, fuzzy
+#| msgid "All Types"
+msgid "All Apps"
+msgstr "Сви типови"
+
+msgid "Published"
+msgstr "Објављено"
+
+#, fuzzy
+#| msgid "Not published"
+msgid "Not Published"
+msgstr "Није објављено"
+
+msgid "Filter by Owner"
+msgstr "Filter by Owner"
+
+msgid "My Apps Only"
+msgstr "My Apps Only"
+
+msgid "Filter by Package Type"
+msgstr "Filter by Package Type"
+
+#, fuzzy
+#| msgid "All Types"
+msgid "All Package Types"
+msgstr "Сви типови"
+
+msgid "Click"
+msgstr "Click"
+
+msgid "Snap"
+msgstr "Snap"
+
+#, fuzzy
+#| msgid "Package Info"
+msgid "PackageKit"
+msgstr "Инфо о пакету"
+
+#, fuzzy
+#| msgid "Sort By"
+msgid "Sort by: "
+msgstr "Сортирање по"
+
+msgid "Switch to list view"
+msgstr "Switch to list view"
+
+msgid "Switch to grid view"
+msgstr "Switch to grid view"
+
+#, fuzzy
+#| msgid "Total downloads"
+msgid "Total Downloads:"
+msgstr "Укупно преузимања"
+
+#, fuzzy
+#| msgid "Latest Update"
+msgid "Latest:"
+msgstr "Најновија верзија"
+
+msgid "Manage your OpenStore profile information"
+msgstr "Manage your OpenStore profile information"
+
+msgid "View public profile"
+msgstr "View public profile"
+
+#, fuzzy
+#| msgid "An error occured loading your app data"
+msgid "An error occurred while saving your profile"
+msgstr "Десила се грешка током учитавања података ваше апликације"
+
+msgid "Username"
+msgstr "Username"
+
+msgid "Username cannot be changed"
+msgstr "Username cannot be changed"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Email is managed by your login provider"
+msgstr "Email is managed by your login provider"
+
+msgid "Avatar"
+msgstr "Avatar"
+
+msgid "Upload new avatar"
+msgstr "Upload new avatar"
+
+msgid "Profile picture"
+msgstr "Profile picture"
+
+msgid "JPG or PNG, max 2MB"
+msgstr "JPG or PNG, max 2MB"
+
+msgid "Biography"
+msgstr "Biography"
+
+#, fuzzy
+#| msgid "Sort By"
+msgid "Short bio"
+msgstr "Сортирање по"
+
+msgid "Description must be 200 characters or less"
+msgstr "Description must be 200 characters or less"
+
+#, fuzzy
+#| msgid "Contacts"
+msgid "Contact Links"
+msgstr "Контакти"
+
+msgid "Website URL"
+msgstr "Website URL"
+
+msgid "GitHub Profile URL"
+msgstr "GitHub Profile URL"
+
+msgid "GitLab Profile URL"
+msgstr "GitLab Profile URL"
+
+msgid "UBports Forum Username"
+msgstr "UBports Forum Username"
+
+#, fuzzy
+#| msgid "Donate URL"
+msgid "Donation URL"
+msgstr "Линк за донације"
+
+msgid "Saving..."
+msgstr "Saving..."
 
 msgid "Save"
 msgstr "Сними"
 
-msgid "Screenshots"
-msgstr "Снимци екрана"
+msgid "API Key"
+msgstr "API кључ"
 
-msgid "Screenshots (Limit 5)"
-msgstr "Снимци екрана (макс. 5)"
+#, fuzzy
+#| msgid "API Key"
+msgid "Your API Key"
+msgstr "API кључ"
 
-msgid "Search"
-msgstr "Претрага"
+#, fuzzy
+#| msgid "API Key"
+msgid "Show API Key"
+msgstr "API кључ"
+
+#, fuzzy
+#| msgid "API Key"
+msgid "Hide API Key"
+msgstr "API кључ"
+
+msgid "Copy to clipboard"
+msgstr "Копирај у клипборд"
+
+msgid "Copied!"
+msgstr "Copied!"
+
+msgid "Keep your API key secure and do not share it with others"
+msgstr "Keep your API key secure and do not share it with others"
+
+msgid "This key allows access to your account"
+msgstr "This key allows access to your account"
+
+#, fuzzy
+#| msgid "OpenStore Badges"
+msgid "OpenStore statistics"
+msgstr "Беџеви за OpenStore"
+
+#, fuzzy
+#| msgid "OpenStore Badges"
+msgid "OpenStore Statistics"
+msgstr "Беџеви за OpenStore"
+
+#, fuzzy
+#| msgid "Total"
+msgid "Total Apps"
+msgstr "Укупно"
+
+#, fuzzy
+#| msgid "App Type"
+msgid "Apps by Type"
+msgstr "Тип апликације"
+
+#, fuzzy
+#| msgid "Architecture"
+msgid "Apps by Architecture"
+msgstr "Архитектура"
+
+#, fuzzy
+#| msgid "Category"
+msgid "Apps by Category"
+msgstr "Категорија"
+
+#, fuzzy
+#| msgid "Framework"
+msgid "Apps by Framework"
+msgstr "Фрејмворк"
+
+#, fuzzy
+#| msgid "Promote your app on the OpenStore!"
+msgid "Submit Your App to the OpenStore"
+msgstr "Промовишите Вашу апликацију на OpenStore!"
+
+msgid "Rules for Submission"
+msgstr "Правила за објављивање"
+
+msgid ""
+"Apps not requiring manual review can be submitted by logging in with the "
+"\"Log In\" link above."
+msgstr ""
+"Апликације које не захтевају мануалну проверу могу да се предају тако што се "
+"улогујете кликом на горњи линк \"Пријава\"."
+
+msgid ""
+"You are only allowed to publish apps that you have permission to distribute."
+msgstr ""
+
+msgid "You are not allowed to impersonate someone else or another app."
+msgstr ""
+
+msgid ""
+"Your app can be pulled without warning at the discretion of our admins. "
+"Where possible, we will contact you regarding any such actions."
+msgstr ""
+
+msgid ""
+"Users using the OpenStore are expected to follow the UBports Code of Conduct."
+msgstr ""
+"Users using the OpenStore are expected to follow the UBports Code of Conduct."
+
+msgid ""
+"Apps requiring manual review must be submitted by contacting an admin in our "
+"telegram group."
+msgstr ""
+"Апликације које захтевају мануалну проверу морају да се предају "
+"контактирањем неког од администратора у нашој Telegram групи."
+
+msgid "You must read over the content policy detailed below."
+msgstr ""
+
+msgid "Rules for Submissions Requiring Manual Review"
+msgstr "Правила за објављивања која захтевају мануелни преглед"
 
 msgid ""
 "Send us a link to a repository for your app to our telegram group along with "
@@ -784,306 +1451,497 @@ msgstr ""
 "Пошаљите нам линк ка репозиторијуму за Вашу апликацију на нашу Telegram "
 "групу, заједно са неким инструкцијама како да то избилдамо."
 
-msgid "Sensors"
-msgstr "Сензори"
+#, fuzzy
+#| msgid ""
+#| "Give a short explanation why you can’t publish the app without extra "
+#| "privileges. No need to go into details, a one liner like \"needs to run a "
+#| "daemon in the background\" will do. List all the special features you "
+#| "have, if there are more."
+msgid ""
+"Give a short explanation why you can\\'t publish the app without extra "
+"privileges. No need to go into details, a one liner like \"needs to run a "
+"daemon in the background\" will do. List all the special features you have, "
+"if there are more."
+msgstr ""
+"Напишите кратко објашњење зашто Ваша апликаиција захтева додатне "
+"привилегије. Нема потребе да идете превише у детаље, довољно је кратко "
+"написати нпр. \"треба да покрене сервис у позадини\". Наведите све посебне "
+"функционалности које постоје, уколико их има више."
+
+msgid ""
+"If an application could be published without manual review if it wouldn't be "
+"for that one cool feature, publish a stripped down version! Not everyone "
+"will want to install apps with less confinement."
+msgstr ""
+"If an application could be published without manual review if it wouldn't be "
+"for that one cool feature, publish a stripped down version! Not everyone "
+"will want to install apps with less confinement."
+
+msgid ""
+"Only open source applications allowed for manual review: As the applications "
+"might have arbitrary access to the device, every manually reviewed app will "
+"get a source code review."
+msgstr ""
+"За ручни преглед дозвољене су само апликације отвореног кода: Како "
+"апликације могу имати произвољни приступ уређају, свака ручно прегледана "
+"апликација ће имати прегледан изворни код."
+
+msgid "OpenStore App Content Policy"
+msgstr "Полиса садржаја за OpenStore"
+
+#, fuzzy
+#| msgid ""
+#| "One of the main goals of the OpenStore is to provide a safe app store for "
+#| "people of all ages. To accomplish this goal we do not allow certain types "
+#| "of app to be published. Failure to follow the guidelines will result in "
+#| "your app being removed. Any account with serious infractions may be "
+#| "subject to termination. The OpenStore team thanks you for helping us "
+#| "promote a better environment for everyone."
+msgid ""
+"One of the main goals of the OpenStore is to provide a safe app store for "
+"people of all ages. To accomplish this goal we do not allow certain types of "
+"app to be published. Failure to follow the guidelines will result in your "
+"app being removed. Any account with serious infractions may be subject to "
+"termination. The OpenStore team thanks you for helping us promote a better "
+"environment for everyone."
+msgstr ""
+"Један од главних циљева OpenStore-а је да пружи могућност преузимања "
+"безбедних апликација, за људе свих узраста. Да бисмо постигли тај циљ, "
+"објављивање одређених типова апликација не дозвољавамо. Уколико не будете "
+"пратили упутства, може се десити да Ваша апликација буде уклоњена. Сваки "
+"налог са озбиљним прекршајима може бити подложан укидању. OpenStore тим Вам "
+"захваљује што нам помажете у промовисању бољег окружења за све."
+
+msgid "Prohibited Apps"
+msgstr "Забрањене апликације"
 
 msgid "Sexually Explicit Content"
 msgstr "Сексуално експлицитан садржај"
 
 #, fuzzy
-#| msgid "New Revision"
-msgid "Show All Revisions"
-msgstr "Нова ревизија"
-
-msgid "Show NSFW Content"
-msgstr "Прикажи садржај који није прикладан за радно место"
-
-msgid "Site Status"
-msgstr "Статус сајта"
-
-msgid "Sort By"
-msgstr "Сортирање по"
-
-msgid "Source"
-msgstr "Извор"
-
-#, fuzzy
-#| msgid "Source"
-msgid "Source Code"
-msgstr "Извор"
-
-msgid "Source URL"
-msgstr "Линк на извор"
-
-msgid "Stats"
-msgstr "Статистика"
-
-msgid "Status"
-msgstr "Статус"
-
-msgid "Submit"
-msgstr "Пошаљи"
-
-msgid "Submit App"
-msgstr "Предај апликацију"
-
-msgid "Submit your app"
-msgstr "Предајте Вашу апликацију"
-
-msgid "Success"
-msgstr "Успех"
-
-msgid "Support"
-msgstr "Подршка"
-
-msgid "Support URL"
-msgstr "Линк за подршку"
-
-msgid "Tag Line"
-msgstr "Таг линија"
-
-msgid "Telegram"
+#| msgid ""
+#| "Apps containing or promoting sexually explicit content are not allowed. "
+#| "This includes, but is not limited to, pornography and services promoting "
+#| "sexually explicit content."
+msgid ""
+"Apps containing or promoting sexually explicit content are not allowed. This "
+"includes, but is not limited to, pornography and services promoting sexually "
+"explicit content."
 msgstr ""
+"Апликације које садрже или промовишу сексуално експлицитан садржај нису "
+"дозвољене. Ово уклључује, али се не ограничава на, порнографију и услуге "
+"које промовишу сексуално експлицитан садржај."
 
-msgid "Terms"
-msgstr "Услови"
-
-msgid "The app you are looking for has been removed or does not exist"
-msgstr "Апликација коју тражите је уклоњена или не постоји"
+msgid "Child Endangerment"
+msgstr "Угрожавање деце"
 
 msgid ""
-"The apps available for download from the OpenStore have their own licensing "
-"and terms. "
-"Consult each individual app's page for more information."
+"Apps containing or promoting child abuse or child sexual abuse are strictly "
+"prohibited."
 msgstr ""
-
-msgid "The changes to %{name} were saved!"
-msgstr ""
-
-msgid ""
-"The OpenStore a non-profit volunteer project. "
-"Although every effort is made to ensure that everything in the repository is "
-"safe to install, you use it AT YOUR OWN RISK. "
-"Apps uploaded to the OpenStore will be subject to an automated review "
-"process or "
-"a manual review process to check for potential security or privacy issues. "
-"This checking is far from exhaustive though, and there are no guarantees."
-msgstr ""
-
-msgid ""
-"The OpenStore app is installed by default on the UBports builds of Ubuntu "
-"Touch. "
-"But if you need to install the OpenStore manually, follow these steps:"
-msgstr ""
-
-msgid "The OpenStore is made possible by many amazing contributors:"
-msgstr ""
-
-msgid ""
-"The OpenStore is the official app store for Ubuntu Touch. "
-"It is an open source project run by a team of volunteers with help from the "
-"community. "
-"You can discover and install new apps on your Ubuntu Touch device. "
-"You can also upload and manage your own apps for publication. "
-"The OpenStore encourages the apps published within to be open source, but "
-"also accepts proprietary apps."
-msgstr ""
-
-msgid ""
-"The OpenStore respects your privacy. "
-"We don't track you or your device. "
-"You do not need an account to download and install apps and we do not track "
-"your downloads. "
-"For developer information we count the number of downloads per app "
-"revision. "
-"Information about your device (the cpu architecture, framework versions, OS "
-"version, and OS language) "
-"are sent to the server to allow it to filter apps to only what you can "
-"install and present your native language where possible. "
-"This information is not logged or stored and cannot be used to uniquely "
-"identify you."
-msgstr ""
-
-msgid "The page you are looking for has been removed or does not exist"
-msgstr "Страница коју тражите је уклоњена или не постоји"
-
-msgid ""
-"The source code for OpenStore related projects is available under the GPL "
-"v3. "
-"You can find the code on the OpenStore GitLab page."
-msgstr ""
-
-msgid ""
-"There was an error trying to find this app, please refresh and try again."
-msgstr ""
-
-msgid ""
-"There was an error trying to load the app list, please refresh and try again."
-msgstr ""
-
-msgid ""
-"There was an error trying to load the stats, please refresh and try again."
-msgstr ""
-
-msgid "This app contains NSFW material"
-msgstr ""
-
-msgid ""
-"This app does not have access to restricted system data, see permissions for "
-"more details"
-msgstr ""
-
-msgid ""
-"This app has access to restricted system data, see permissions for more "
-"details"
-msgstr ""
-
-msgid ""
-"This is the unique identifier for your app. "
-"It must match exactly the \"name\" field in your click's manifest.json and "
-"must be all lowercase letters. "
-"For example: \"openstore.openstore-team\", where \"openstore\" is the app "
-"and \"openstore-team\" "
-"is the group or individual authoring the app."
-msgstr ""
-
-msgid "This revision is still available"
-msgstr ""
-
-msgid "This will be added to the beginning of your current changelog"
-msgstr ""
-
-msgid "Title"
-msgstr "Наслов"
-
-msgid "Title (A-Z)"
-msgstr "Наслов (А-Ш)"
-
-msgid "Title (Z-A)"
-msgstr "Наслов (Ш-А)"
-
-msgid "Total"
-msgstr "Укупно"
-
-msgid "Total downloads"
-msgstr "Укупно преузимања"
-
-msgid "Total:"
-msgstr "Укупно:"
-
-msgid "Translation Languages"
-msgstr ""
-
-msgid "Translation URL"
-msgstr ""
-
-msgid "Translations"
-msgstr ""
-
-msgid "Try searching for something else"
-msgstr "Пробајте да тражите нешто друго"
-
-msgid "Type"
-msgstr ""
-
-msgid "Ubuntu Touch"
-msgstr ""
-
-msgid "Ubuntu Touch Apps"
-msgstr ""
-
-msgid "Uncategorized"
-msgstr ""
-
-msgid "Unrestricted read access to:"
-msgstr ""
-
-msgid "Unrestricted write access to:"
-msgstr ""
-
-msgid "Updated"
-msgstr ""
-
-msgid "Updated Apps"
-msgstr ""
-
-msgid "Updated Date"
-msgstr ""
-
-msgid "Upload Revision via:"
-msgstr ""
-
-msgid "URL"
-msgstr ""
-
-msgid "URL of App from the Web"
-msgstr ""
-
-msgid "User Metrics"
-msgstr ""
-
-msgid "Version"
-msgstr "Верзија"
-
-msgid "Video"
-msgstr "Видео"
-
-msgid "Video Files"
-msgstr ""
-
-msgid "Video URL"
-msgstr ""
-
-msgid "View Install Instructions"
-msgstr "Погледајте инструкције за инсталацију"
+"Апликације које се баве или промовишу злостављање деце или сексуалну "
+"експлоатацију деце су строго забрањене."
 
 msgid "Violence"
 msgstr "Насиље"
 
-msgid "Web App"
-msgstr "Web App"
-
-msgid "Web Apps"
+#, fuzzy
+#| msgid ""
+#| "Apps containing or promoting gratuitous violence are not allowed. This "
+#| "includes, but is not limited to, violence, terrorism, bomb/weapon making, "
+#| "self harm, and grotesque imagery."
+msgid ""
+"Apps containing or promoting gratuitous violence are not allowed. This "
+"includes, but is not limited to, violence, terrorism, bomb/weapon making, "
+"self harm, and grotesque imagery."
 msgstr ""
+"Апликације које промовишу неоправдано насиље су забрањене. Ово уклључује, "
+"али се не ограничава на, насиље, тероризам, прављење оружја/бомби, само-"
+"повређивање и гротескне слике."
 
-msgid "Webview"
+msgid "Harassment, Bullying, or Hate Speech"
+msgstr "Узнемиравање, малтретирање или говор мржње"
+
+msgid "App containing or promoting any of the above are strictly prohibited."
 msgstr ""
+"Апликације које садже или промовише било шта од наведеног су строго "
+"забрањене."
 
-msgid "Welcome %{name}!"
-msgstr "Добродошли %{name}!"
-
-msgid "Xenial"
+#, fuzzy
+#| msgid ""
+#| "Apps containing gambling involving real world money transactions are not "
+#| "allowed. This includes, but is not limited to, online casinos, betting, "
+#| "and lotteries."
+msgid ""
+"Apps containing gambling involving real world money transactions are not "
+"allowed. This includes, but is not limited to, online casinos, betting, and "
+"lotteries."
 msgstr ""
+"Апликације које се баве коцкањем и које укључују праве новчане трансакције, "
+"нису дозвољене. Ово укључује, али се не ограничава на, онлајн казино, "
+"кладионице и лутрије."
 
-msgid "Yes"
-msgstr "Да"
+msgid "Illegal Activities"
+msgstr "Илегалне активности"
 
-msgid "You are not allowed to impersonate someone else or another app."
+msgid "Apps promoting illegal activities (based on USA law) are not allowed."
 msgstr ""
+"Апликације које промовишу илегалне активности (у складу са законом у САД) су "
+"забрањене."
+
+msgid "Malware"
+msgstr "Злонамеран програм"
+
+#, fuzzy
+#| msgid ""
+#| "Apps that are found to be stealing the users data, trying to escalate "
+#| "their privileges without user consent, or executing malicious process are "
+#| "strictly prohibited."
+msgid ""
+"Apps that are found to be stealing the users data, trying to escalate their "
+"privileges without user consent, or executing malicious process are strictly "
+"prohibited."
+msgstr ""
+"Апликације за које се утврди да краду корисничке податке, покушавају да "
+"остваре веће привилегије без дозволе корисника или извршавају малициозан "
+"код, ће бити строго забрањене."
+
+msgid "Submit App"
+msgstr "Предај апликацију"
+
+msgid "App Name"
+msgstr "Назив апликације"
 
 msgid ""
-"You are only allowed to publish apps that you have permission to distribute."
+"This is the unique identifier for your app. It must match exactly the "
+"\"name\" field in your click\\'s manifest.json and must be all lowercase "
+"letters. For example: \"openstore.openstore-team\", where \"openstore\" is "
+"the app and \"openstore-team\" is the group or individual authoring the app."
 msgstr ""
+"This is the unique identifier for your app. It must match exactly the "
+"\"name\" field in your click\\'s manifest.json and must be all lowercase "
+"letters. For example: \"openstore.openstore-team\", where \"openstore\" is "
+"the app and \"openstore-team\" is the group or individual authoring the app."
 
-msgid "You must read over the content policy detailed below."
-msgstr ""
+msgid "App Title"
+msgstr "Наслов апликације"
 
-msgid ""
-"Your app can be pulled without warning at the discretion of our admins. "
-"Where possible, we will contact you regarding any such actions."
-msgstr ""
+msgid "Source URL"
+msgstr "Линк на извор"
+
+msgid "AI Usage"
+msgstr "AI Usage"
+
+#, fuzzy
+#| msgid "Login to submit your app"
+msgid "Failed to update your app:"
+msgstr "Пријавите се да бисте предали своју апликацију"
+
+#, fuzzy
+#| msgid "Login to submit your app"
+msgid "You must be logged in to submit your app."
+msgstr "Пријавите се да бисте предали своју апликацију"
+
+#, fuzzy
+#| msgid "Promote your app on the OpenStore!"
+msgid "User profile on the OpenStore"
+msgstr "Промовишите Вашу апликацију на OpenStore!"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "GitLab"
+msgstr "GitLab"
+
+msgid "UBports Forum"
+msgstr "UBports Forum"
+
+msgid "new"
+msgstr "new"
+
+#, fuzzy
+#| msgid "App"
+msgid "app"
+msgstr "Апликација"
+
+msgid "bookmark"
+msgstr "bookmark"
+
+msgid "webapp"
+msgstr "webapp"
+
+msgid "View all apps by this user"
+msgstr "View all apps by this user"
+
+msgid "Accessibility"
+msgstr "Accessibility"
+
+msgid "Books & Comics"
+msgstr "Books & Comics"
+
+msgid "Business & Finance"
+msgstr "Business & Finance"
+
+msgid "Communication & Social"
+msgstr "Communication & Social"
+
+msgid "Developer Tools"
+msgstr "Developer Tools"
+
+msgid "Education & Reference"
+msgstr "Education & Reference"
+
+msgid "Entertainment"
+msgstr "Entertainment"
+
+msgid "Food & Drink"
+msgstr "Food & Drink"
+
+msgid "Games"
+msgstr "Games"
+
+msgid "Graphics"
+msgstr "Graphics"
+
+msgid "Health & Fitness"
+msgstr "Health & Fitness"
+
+msgid "Lifestyle"
+msgstr "Lifestyle"
+
+msgid "Media & Video"
+msgstr "Media & Video"
+
+msgid "Music & Audio"
+msgstr "Music & Audio"
+
+msgid "News & Magazines"
+msgstr "News & Magazines"
+
+#, fuzzy
+#| msgid "Presentation"
+msgid "Personalisation"
+msgstr "Презентација"
+
+#, fuzzy
+#| msgid "Connectivity"
+msgid "Productivity"
+msgstr "Повезивост"
+
+msgid "Science & Engineering"
+msgstr "Science & Engineering"
+
+msgid "Shopping"
+msgstr "Shopping"
+
+#, fuzzy
+#| msgid "Support"
+msgid "Sports"
+msgstr "Подршка"
+
+msgid "Travel & Weather"
+msgstr "Travel & Weather"
+
+msgid "Utilities"
+msgstr "Utilities"
+
+#~ msgid "%{name} was successfully deleted"
+#~ msgstr "Успешно обрисано: %{name}"
+
+#~ msgid "A comma separated list of keywords"
+#~ msgstr "Листа кључних речи одвојена зарезима"
+
+#~ msgid "Add Another Architecture"
+#~ msgstr "Додај другу архитектуру"
+
+#, fuzzy
+#~| msgid "Channels"
+#~ msgid "All Channels"
+#~ msgstr "Канали"
+
+#~ msgid "An account is not needed to download or install apps."
+#~ msgstr "Није потребан налог за преузимање или инсталирање апликација."
+
+#~ msgid "App Stats"
+#~ msgstr "Статистика апликације"
+
+#~ msgid "App Types"
+#~ msgstr "Типови апликација"
+
+#~ msgid "Back"
+#~ msgstr "Назад"
+
+#~ msgid "Browse Apps"
+#~ msgstr "Преглед апликација"
+
+#~ msgid "Channels"
+#~ msgstr "Канали"
+
+#~ msgid "Choose a category"
+#~ msgstr "Одаберите категорију"
+
+#~ msgid "Choose a license"
+#~ msgstr "Одаберите лиценцу"
+
+#~ msgid "Choose a maintainer"
+#~ msgstr "Одаберите особу за одржавање"
+
+#~ msgid "Count"
+#~ msgstr "Количина"
+
+#~ msgid "Create"
+#~ msgstr "Направи"
+
+#~ msgid "Discovery"
+#~ msgstr "Откриће"
+
+#~ msgid "Downloads of the latest version"
+#~ msgstr "Преузимања последње верзије"
+
+#~ msgid "Drag and drop to sort screenshots."
+#~ msgstr "Превуците и пустите да бисте сортирали снимке екрана."
+
+#~ msgid "Feeds"
+#~ msgstr "Извори"
+
+#~ msgid "File"
+#~ msgstr "Фајл"
+
+#~ msgid "Icon"
+#~ msgstr "Иконица"
+
+#~ msgid "Jump to the first page"
+#~ msgstr "Скок на прву страну"
+
+#~ msgid "Jump to the last page"
+#~ msgstr "Скок на последњу страну"
+
+#~ msgid "Keep your api key private!"
+#~ msgstr "Заштитите приватност вашег АПИ кључа!"
+
+#~ msgid "Keywords"
+#~ msgstr "Кључне речи"
+
+#~ msgid "Language"
+#~ msgstr "Језик"
+
+#~ msgid "Log In"
+#~ msgstr "Пријава"
+
+#~ msgid "Log in to the OpenStore to be able to manage your apps."
+#~ msgstr "Улогујте се на OpenStore да бисте управљали Вашим апликацијама."
+
+#~ msgid "Log Out"
+#~ msgstr "Одјава"
+
+#~ msgid "Maintainer"
+#~ msgstr "Особа за одржавање"
+
+#~ msgid "Name"
+#~ msgstr "Назив"
+
+#~ msgid "New Apps"
+#~ msgstr "Нове апликације"
+
+#~ msgid "New revision for %{channel} was created!"
+#~ msgstr "Креирана је нова ревизија за %{channel}!"
+
+#~ msgid "New Revision for %{name}"
+#~ msgstr "Нова ревизија за %{name}"
+
+#~ msgid "New revisions for %{channel} were created!"
+#~ msgstr "Креиране су нове ревизије за %{channel}!"
+
+#~ msgid "No"
+#~ msgstr "Не"
+
+#~ msgid "No longer available"
+#~ msgstr "Није више доступно"
+
+#~ msgid "NSFW"
+#~ msgstr "Није адекватно ако сте на радном месту"
+
+#~ msgid "NSFW content"
+#~ msgstr "Садржај који није прикладан за радно место"
+
+#, fuzzy
+#~| msgid ""
+#~| "Only YouTube videos are supported at this time. Make sure the url is for "
+#~| "the embedded video!"
+#~ msgid ""
+#~ "Only YouTube and Odysee videos are supported at this time. Make sure the "
+#~ "url is for the embedded video!"
+#~ msgstr ""
+#~ "Тренутно су подржани само YouTube видео снимци. Проверите да ли је линк "
+#~ "намењен за ембедовање!"
+
+#~ msgid "Public Link"
+#~ msgstr "Јавни линк"
+
+#~ msgid "Publish"
+#~ msgstr "Објави"
+
+#~ msgid "Restricted permission"
+#~ msgstr "Ограничене дозволе"
+
+#~ msgid "RSS Feeds"
+#~ msgstr "Извори за RSS"
+
+#~ msgid "Screenshots"
+#~ msgstr "Снимци екрана"
+
+#~ msgid "Screenshots (Limit 5)"
+#~ msgstr "Снимци екрана (макс. 5)"
+
+#, fuzzy
+#~| msgid "New Revision"
+#~ msgid "Show All Revisions"
+#~ msgstr "Нова ревизија"
+
+#~ msgid "Source"
+#~ msgstr "Извор"
+
+#~ msgid "Status"
+#~ msgstr "Статус"
+
+#~ msgid "Success"
+#~ msgstr "Успех"
+
+#~ msgid "Support URL"
+#~ msgstr "Линк за подршку"
+
+#~ msgid "Tag Line"
+#~ msgstr "Таг линија"
+
+#~ msgid "The page you are looking for has been removed or does not exist"
+#~ msgstr "Страница коју тражите је уклоњена или не постоји"
+
+#~ msgid "Title"
+#~ msgstr "Наслов"
+
+#~ msgid "Total:"
+#~ msgstr "Укупно:"
+
+#~ msgid "Try searching for something else"
+#~ msgstr "Пробајте да тражите нешто друго"
+
+#~ msgid "View Install Instructions"
+#~ msgstr "Погледајте инструкције за инсталацију"
+
+#~ msgid "Welcome %{name}!"
+#~ msgstr "Добродошли %{name}!"
+
+#~ msgid "Yes"
+#~ msgstr "Да"
 
 #~ msgid "Author"
 #~ msgstr "Аутор"
 
-#~ msgid "Chat with us on Telegram"
-#~ msgstr "Ћаскајте са нама путем Telegram-a"
-
 #~ msgid "Fork us on GitLab"
 #~ msgstr "Форкујте нас на GitLab-у"
-
-#~ msgid "Framework"
-#~ msgstr "Фрејмворк"
 
 #~ msgid "Packager/Publisher"
 #~ msgstr "Пакује/Објављује"
