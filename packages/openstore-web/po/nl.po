@@ -14,15 +14,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit Plural-Forms: nplurals=2; plural=n != 1; X-"
 "Generator: Weblate 5.5-dev\n"
 "POT-Creation-Date: 2026-12-16T04:34:51.742Z\n"
-"PO-Revision-Date: 2026-09-10 03:55+0000\n"
-"Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
+"PO-Revision-Date: 2026-12-30 06:46+0000\n"
+"Last-Translator: Heimen Stoffels <vistaus@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-web-next/nl/>\n"
 "Language: nl\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Report an Issue"
 msgstr "Probleem melden"
@@ -31,7 +31,7 @@ msgid "Chat with us on Telegram"
 msgstr "Chat met ons op Telegram"
 
 msgid "Code of Conduct"
-msgstr "Code of Conduct"
+msgstr "Gedragscode"
 
 msgid "Site Status"
 msgstr "Sitestatus"
@@ -39,10 +39,8 @@ msgstr "Sitestatus"
 msgid "Stats"
 msgstr "Statistieken"
 
-#, fuzzy
-#| msgid "Search"
 msgid "Search..."
-msgstr "Zoeken"
+msgstr "Zoeken…"
 
 msgid "Submit"
 msgstr "Publiceren"
@@ -50,361 +48,322 @@ msgstr "Publiceren"
 msgid "Browse"
 msgstr "Ontdekken"
 
-#, fuzzy
-#| msgid "All Categories"
 msgid "Categories"
-msgstr "Alle categorieën"
+msgstr "Categorieën"
 
 msgid "About"
 msgstr "Over"
 
 msgid "Profile"
-msgstr "Profile"
+msgstr "Profiel"
 
 msgid "Manage Apps"
 msgstr "Apps beheren"
 
 msgid "Logout"
-msgstr "Logout"
+msgstr "Uitloggen"
 
 msgid "Login"
 msgstr "Inloggen"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Cartoon Violence"
-msgstr "Geweld"
+msgstr "Geanimeerd geweld"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Fantasy Violence"
-msgstr "Geweld"
+msgstr "Fantasiegeweld"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Realistic Violence"
-msgstr "Geweld"
+msgstr "Realistisch geweld"
 
 msgid "Bloodshed"
-msgstr "Bloodshed"
+msgstr "Bloedvergiet"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Sexual Violence"
-msgstr "Geweld"
+msgstr "Seksueel geweld"
 
-#, fuzzy
-#| msgid "Description"
 msgid "Desecration"
-msgstr "Omschrijving"
+msgstr "Ontheiliging"
 
 msgid "Human Slavery"
-msgstr "Human Slavery"
+msgstr "Menselijke slavernij"
 
 msgid "Alcohol"
 msgstr "Alcohol"
 
 msgid "Narcotics"
-msgstr "Narcotics"
+msgstr "Verdovende middelen"
 
 msgid "Tobacco"
-msgstr "Tobacco"
+msgstr "Tabak"
 
 msgid "Nudity"
-msgstr "Nudity"
+msgstr "Naaktheid"
 
 msgid "Sexual Themes"
-msgstr "Sexual Themes"
+msgstr "Seksuele thema's"
 
 msgid "Profanity"
-msgstr "Profanity"
+msgstr "Godslastering"
 
 msgid "Humor"
 msgstr "Humor"
 
-#, fuzzy
-#| msgid "Description"
 msgid "Discrimination"
-msgstr "Omschrijving"
+msgstr "Discriminatie"
 
 msgid "Online Text Messaging"
-msgstr "Online Text Messaging"
+msgstr "Online-berichten versturen"
 
 msgid "Information Sharing"
-msgstr "Information Sharing"
+msgstr "Informatiedeling"
 
-#, fuzzy
-#| msgid "Media & Video"
 msgid "Audio & Video Chat"
-msgstr "Media en video"
+msgstr "Audio- en videogesprekken"
 
-#, fuzzy
-#| msgid "Location"
 msgid "Location Sharing"
-msgstr "Locatie"
+msgstr "Locatiedeling"
 
-#, fuzzy
-#| msgid "Content Exchange"
 msgid "Contact Sharing"
-msgstr "Inhoudsuitwisseling"
+msgstr "Contactpersoonsdeling"
 
-#, fuzzy
-#| msgid "In App Purchases"
 msgid "In-App Purchases"
 msgstr "In-appaankopen"
 
 msgid "Advertising"
-msgstr "Advertising"
+msgstr "Reclamemaken"
 
 msgid "Gambling"
 msgstr "Gokken"
 
 msgid "Cartoon characters in unsafe situations"
-msgstr "Cartoon characters in unsafe situations"
+msgstr "Animaties met onveilige situaties"
 
 msgid "Cartoon characters in aggressive conflict"
-msgstr "Cartoon characters in aggressive conflict"
+msgstr "Animaties met agressieve conflicten"
 
 msgid "Cartoon characters showing graphic violence"
-msgstr "Cartoon characters showing graphic violence"
+msgstr "Animaties met grafisch geweld"
 
 msgid "Fantasy characters in unsafe situations"
-msgstr "Fantasy characters in unsafe situations"
+msgstr "Fantasiepersonages in onveilige situaties"
 
 msgid "Fantasy characters in aggressive conflict"
-msgstr "Fantasy characters in aggressive conflict"
+msgstr "Fantasiepersonages met agressieve conflicten"
 
 msgid "Fantasy characters with graphic violence"
-msgstr "Fantasy characters with graphic violence"
+msgstr "Fantasiepersonages met grafisch geweld"
 
 msgid "Realistic characters in unsafe situations"
-msgstr "Realistic characters in unsafe situations"
+msgstr "Realistische personages in onveilige situaties"
 
 msgid "Realistic characters in depictions of aggressive conflict"
-msgstr "Realistic characters in depictions of aggressive conflict"
+msgstr "Realistische personages met agressieve conflicten"
 
 msgid "Realistic characters with graphic violence"
-msgstr "Realistic characters with graphic violence"
+msgstr "Realistische personages met grafisch geweld"
 
 msgid "Unrealistic bloodshed"
-msgstr "Unrealistic bloodshed"
+msgstr "Onrealistisch bloedvergiet"
 
 msgid "Realistic bloodshed"
-msgstr "Realistic bloodshed"
+msgstr "Realistisch bloedvergiet"
 
 msgid "Depictions of bloodshed and the mutilation of body parts"
-msgstr "Depictions of bloodshed and the mutilation of body parts"
+msgstr "Vertoningen van bloedvergieten en mutilatie van lichaamsdelen"
 
 msgid "Rape or other violent sexual behavior"
-msgstr "Rape or other violent sexual behavior"
+msgstr "Verkrachting of ander agressief seksueel gedrag"
 
 msgid "Visible dead human remains"
-msgstr "Visible dead human remains"
+msgstr "Zichtbare menselijke lichaamsresten"
 
 msgid "Dead human remains that are exposed to the elements"
-msgstr "Dead human remains that are exposed to the elements"
+msgstr "Menselijke lichaamsresten blootgesteld aan de elementen"
 
 msgid ""
 "Graphic depictions of desecration of human bodies, for example being eaten "
 "by wild animals"
 msgstr ""
-"Graphic depictions of desecration of human bodies, for example being eaten "
-"by wild animals"
+"Grafische vertoningen van ontheiligde lichamen, bijvoorbeeld opgegeten door "
+"wilde dieren"
 
 msgid "Depictions or references to historical slavery"
-msgstr "Depictions or references to historical slavery"
+msgstr "Vertoningen van of verwijzingen naar historische slavernij"
 
 msgid "Depictions of modern-day slavery"
-msgstr "Depictions of modern-day slavery"
+msgstr "Verwijzingen naar moderne slavernij"
 
 msgid "Graphic depictions of modern-day slavery"
-msgstr "Graphic depictions of modern-day slavery"
+msgstr "Grafische vertoningen van moderne slavernij"
 
 msgid "References to alcoholic beverages"
-msgstr "References to alcoholic beverages"
+msgstr "Verwijzingen naar alcohol"
 
 msgid "Use of alcoholic beverages"
-msgstr "Use of alcoholic beverages"
+msgstr "Alcoholgebruik"
 
 msgid "References to illicit drugs"
-msgstr "References to illicit drugs"
+msgstr "Verwijzingen naar illegale drugs"
 
 msgid "Use of illicit drugs"
-msgstr "Use of illicit drugs"
+msgstr "Illegaal drugsgebruik"
 
 msgid "References to tobacco products"
-msgstr "References to tobacco products"
+msgstr "Verwijzingen naar tabak"
 
 msgid "Use of tobacco products"
-msgstr "Use of tobacco products"
+msgstr "Tabaksgebruik"
 
 msgid "Brief artistic nudity"
-msgstr "Brief artistic nudity"
+msgstr "Korte artistieke naaktheid"
 
 msgid "Prolonged nudity"
-msgstr "Prolonged nudity"
+msgstr "Langdurige naaktheid"
 
 msgid "Explicit nudity showing nipples or sexual organs"
-msgstr "Explicit nudity showing nipples or sexual organs"
+msgstr "Nadrukkelijke naaktheid met zichtbare tepels of geslachtsorganen"
 
 msgid "Provocative references or depictions"
-msgstr "Provocative references or depictions"
+msgstr "Uitdagende verwijzingen of afbeeldingen"
 
 msgid "Sexual references or depictions"
-msgstr "Sexual references or depictions"
+msgstr "Seksuele verwijzingen of afbeeldingen"
 
 msgid "Graphic sexual behavior"
-msgstr "Graphic sexual behavior"
+msgstr "Grafisch seksueel gedrag"
 
 msgid "Mild or infrequent use of profanity"
-msgstr "Mild or infrequent use of profanity"
+msgstr "Mild of weinig gebruik van scheldwoorden en vloeken"
 
 msgid "Moderate use of profanity"
-msgstr "Moderate use of profanity"
+msgstr "Gemiddeld gebruik van scheldwoorden en vloeken"
 
 msgid "Strong or frequent use of profanity"
-msgstr "Strong or frequent use of profanity"
+msgstr "Sterk of frequent gebruik van scheldwoorden en vloeken"
 
 msgid "Slapstick humor"
-msgstr "Slapstick humor"
+msgstr "Slapstickhumor"
 
 msgid "Vulgar or bathroom humor"
-msgstr "Vulgar or bathroom humor"
+msgstr "Vulgaire of schuttingtaal"
 
 msgid "Mature or sexual humor"
-msgstr "Mature or sexual humor"
+msgstr "Volwassen of seksuele humor"
 
 msgid "Negativity towards a specific group of people, e.g. ethnic jokes"
-msgstr "Negativity towards a specific group of people, e.g. ethnic jokes"
+msgstr "Negativiteit tegen groepen personen, bijv. ethnische grappen"
 
 msgid ""
 "Discrimination designed to cause emotional harm, e.g. racism or homophobia"
 msgstr ""
-"Discrimination designed to cause emotional harm, e.g. racism or homophobia"
+"Discriminatie met als doel emotionele schade, bijv. racisme of homofobie"
 
 msgid "Explicit discrimination based on gender, sexuality, race or religion"
-msgstr "Explicit discrimination based on gender, sexuality, race or religion"
+msgstr ""
+"Expliciete discriminatie op basis van gender, seksualiteit, huidskleur of "
+"religie"
 
 msgid "User-to-user interactions without chat functionality"
-msgstr "User-to-user interactions without chat functionality"
+msgstr "Gebruikersinteracties zonder chatfunctionaliteit"
 
 msgid "Moderated messaging between users"
-msgstr "Moderated messaging between users"
+msgstr "Gemodereerde gesprekken tussen gebruikers"
 
 msgid "Uncontrolled chat functionality between users"
-msgstr "Uncontrolled chat functionality between users"
+msgstr "Vrije gesprekken tussen gebruikers"
 
 msgid "Using any online API, e.g. a user-counter"
-msgstr "Using any online API, e.g. a user-counter"
+msgstr "Met behulp van een online-api, bijv. een gebruikersteller"
 
 msgid "Sharing diagnostic data not identifiable to the user"
-msgstr "Sharing diagnostic data not identifiable to the user"
+msgstr "Delen van geanonimiseerde diagnostische gegevens"
 
 msgid "Sharing information identifiable to the user, e.g. crash dumps"
-msgstr "Sharing information identifiable to the user, e.g. crash dumps"
+msgstr "Delen van identificeerbare gegevens, bijv. chrashlogboeken"
 
 msgid "Moderated audio or video chat between users"
-msgstr "Moderated audio or video chat between users"
+msgstr "Gemodereerde audio- of videogesprekken tussen gebruikers"
 
 msgid "Uncontrolled audio or video chat between users"
-msgstr "Uncontrolled audio or video chat between users"
+msgstr "Vrije audio- of videogesprekken tussen gebruikers"
 
 msgid "Sharing physical location to other users"
-msgstr "Sharing physical location to other users"
+msgstr "Locatiedeling tussen gebruikers"
 
 msgid "Sharing contact details with other users"
-msgstr "Sharing contact details with other users"
+msgstr "Contactgegevensuitwisseling met gebruikers"
 
 msgid "Users are encouraged to donate real money, e.g. using Patreon"
-msgstr "Users are encouraged to donate real money, e.g. using Patreon"
+msgstr "Gebruikers worden aangemoedigd om geld te doneren, bijv. via Patreon"
 
 msgid ""
 "Ability to spend real money in-app, e.g. buying new content or new levels"
 msgstr ""
-"Ability to spend real money in-app, e.g. buying new content or new levels"
+"Mogelijkheid om geld uit te geven binnen de app, bijv. voor nieuwe inhoud of "
+"levels"
 
 msgid "Product placement, e.g. billboards in a football game"
-msgstr "Product placement, e.g. billboards in a football game"
+msgstr "Productvertoning, bijv. billboards in een voetbalspel"
 
 msgid "Explicit references to specific brands or trademarked products"
-msgstr "Explicit references to specific brands or trademarked products"
+msgstr "Expliciete verwijzingen naar bepaalde (auteursrechtbeschermde) merken"
 
 msgid "Users are encouraged to purchase specific real-world items"
-msgstr "Users are encouraged to purchase specific real-world items"
+msgstr "Gebruikers worden aangemoedigd om bepaalde aankopen te doen"
 
 msgid "Gambling on random events using tokens or credits"
-msgstr "Gambling on random events using tokens or credits"
+msgstr "Gokken op evenementen met behulp van fiches of tegoeden"
 
 msgid "Gambling using fictional money"
-msgstr "Gambling using fictional money"
+msgstr "Gokken met behulp van nepgeld"
 
 msgid "Gambling using real money"
-msgstr "Gambling using real money"
+msgstr "Gokken met behulp van echt geld"
 
 msgid "Mild"
 msgstr "Mild"
 
 msgid "Moderate"
-msgstr "Moderate"
+msgstr "Gemiddeld"
 
 msgid "Intense"
-msgstr "Intense"
+msgstr "Intens"
 
-#, fuzzy
-#| msgid "Content Exchange"
 msgid "Content Rating"
-msgstr "Inhoudsuitwisseling"
+msgstr "Inhoudsbeoordeling"
 
 msgid "This app has not been rated"
-msgstr "This app has not been rated"
+msgstr "Deze app is nog niet beoordeeld"
 
-#, fuzzy
-#| msgid "All Types"
 msgid "All Ages"
-msgstr "Alle soorten"
+msgstr "Alle leeftijden"
 
 msgid "No concerning content"
-msgstr "No concerning content"
+msgstr "Er is geen zorgelijke inhoud aangetroffen"
 
 msgid "Self reported rating using Open Age Rating Service"
-msgstr "Self reported rating using Open Age Rating Service"
+msgstr "Zelf beoordeeld met behulp van de Open Age Rating Service"
 
 msgid "Reviewed %{date} for version %{version}"
-msgstr "Reviewed %{date} for version %{version}"
+msgstr "Versie %{version} is op %{date} beoordeeld"
 
-#, fuzzy
-#| msgid "Older Versions"
 msgid "(older version)"
-msgstr "Oudere versies"
+msgstr "(oudere versie)"
 
 msgid "The open source app store for Ubuntu Touch"
-msgstr "The open source app store for Ubuntu Touch"
+msgstr "De opensource appwinkel voor Ubuntu Touch"
 
-#, fuzzy
-#| msgid "Page Not Found"
 msgid "Not Found"
-msgstr "Pagina niet gevonden"
+msgstr "Niet gevonden"
 
 msgid ""
 "The app or page you are looking for could not be found. Try using the search "
 "bar."
-msgstr ""
-"The app or page you are looking for could not be found. Try using the search "
-"bar."
+msgstr "De gevraagde app of pagina bestaat niet. Voer een zoekopdracht in."
 
-#, fuzzy
-#| msgid "Download the OpenStore App"
 msgid "About the OpenStore"
-msgstr "Download de OpenStore-app"
+msgstr "Over de OpenStore"
 
-#, fuzzy
-#| msgid ""
-#| "The OpenStore is the official app store for Ubuntu Touch. It is an open "
-#| "source project run by a team of volunteers with help from the community. "
-#| "You can discover and install new apps on your Ubuntu Touch device. You "
-#| "can also upload and manage your own apps for publication. The OpenStore "
-#| "encourages the apps published within to be open source, but also accepts "
-#| "proprietary apps."
 msgid ""
 "The OpenStore is the official app repository for Ubuntu Touch. It is an open "
 "source project run by a team of volunteers with help from the community. You "
@@ -425,12 +384,13 @@ msgid ""
 "software manager for any Debian based Linux distribution. It is an open "
 "source project run by a team of volunteers with help from the community."
 msgstr ""
-"The OpenStore is the official app repository for Ubuntu Touch and also a "
-"software manager for any Debian based Linux distribution. It is an open "
-"source project run by a team of volunteers with help from the community."
+"OpenStore is de officiële appwinkel van Ubuntu Touch, alsmede een "
+"softwarebeheerder voor op Debian gebaseerde Linuxdistributies. Het is een "
+"opensourceproject dat wordt gerund door een team van vrijwilligers, met hulp "
+"van de gemeenschap."
 
 msgid "Learn more about Ubuntu Touch"
-msgstr "Learn more about Ubuntu Touch"
+msgstr "Meer informatie over Ubuntu Touch"
 
 msgid "Badges"
 msgstr "Emblemen"
@@ -455,10 +415,8 @@ msgstr ""
 msgid "Download the OpenStore App"
 msgstr "Download de OpenStore-app"
 
-#, fuzzy
-#| msgid "Open the terminal app"
 msgid "Open the terminal app on your Ubuntu Touch device"
-msgstr "Terminalapp openen"
+msgstr "Open de terminalapp op je Ubuntu Touch-apparaat"
 
 msgid "Navigate to the downloads folder"
 msgstr "Ga naar de downloadsmap"
@@ -486,24 +444,18 @@ msgstr "Bugtracker"
 msgid "License"
 msgstr "Licentie"
 
-#, fuzzy
-#| msgid ""
-#| "The source code for OpenStore related projects is available under the GPL "
-#| "v3. You can find the code on the OpenStore GitLab page."
 msgid ""
 "The source code for OpenStore related projects is available under the GPL v3 "
 "and AGPL. You can find the code on the OpenStore GitLab page."
 msgstr ""
 "De broncode voor OpenStore-gerelateerde projecten is beschikbaar onder de "
-"GPLv3-licentie. De code is te vinden op de OpenStore GitLab-pagina."
+"GPLv3- en AGPL-licentie. De code is te vinden op de OpenStore GitLab-pagina."
 
 msgid "GPL v3 License"
 msgstr "GPLv3-licentie"
 
-#, fuzzy
-#| msgid "GPL v3 License"
 msgid "AGPL License"
-msgstr "GPLv3-licentie"
+msgstr "AGPL-licentie"
 
 msgid "OpenStore source on GitLab"
 msgstr "OpenStore-broncode op GitLab"
@@ -540,20 +492,9 @@ msgid ""
 "do not need an account to download and install apps and we do not track your "
 "downloads."
 msgstr ""
-"The OpenStore respects your privacy. We don't track you or your device. You "
-"do not need an account to download and install apps and we do not track your "
-"downloads."
+"OpenStore respecteert je privacy: we volgen jou en je apparaat niet, en je "
+"hebt geen account nodig om apps te downloaden en installeren."
 
-#, fuzzy
-#| msgid ""
-#| "The OpenStore respects your privacy. We don't track you or your device. "
-#| "You do not need an account to download and install apps and we do not "
-#| "track your downloads. For developer information we count the number of "
-#| "downloads per app revision. Information about your device (the cpu "
-#| "architecture, framework versions, OS version, and OS language) are sent "
-#| "to the server to allow it to filter apps to only what you can install and "
-#| "present your native language where possible. This information is not "
-#| "logged or stored and cannot be used to uniquely identify you."
 msgid ""
 "For developer information we count the number of downloads per app revision. "
 "Information about your device (the cpu architecture, framework versions, OS "
@@ -562,24 +503,13 @@ msgid ""
 "possible. This information is not logged or stored and cannot be used to "
 "uniquely identify you."
 msgstr ""
-"OpenStore respecteert je privacy. We volgen jou en je apparaat niet. Je hebt "
-"geen account nodig om apps te downloaden en te installeren, en we houden "
-"niet bij wat je zoal downloadt. Voor ontwikkelingsdoeleinden tellen we het "
-"aantal downloads per apprevisie. Informatie over je apparaat (de cpu-"
-"architectuur, frameworkversies, besturingssysteemversie en -taal) worden "
-"geüpload naar de server zodat apps kunnen worden gefilterd op "
-"installatiemogelijkheid en je moedertaal (waar mogelijk). Deze informatie "
-"wordt niet vastgelegd of opgeslagen en kan niet worden gebruikt om je op "
-"unieke wijze te identificeren."
+"Voor ontwikkelingsdoeleinden tellen we het aantal downloads per apprevisie. "
+"Informatie over je apparaat (de cpu-architectuur, frameworkversies, "
+"besturingssysteemversie en -taal) worden geüpload naar de server zodat apps "
+"kunnen worden gefilterd op installatiemogelijkheid en je moedertaal (waar "
+"mogelijk). Deze informatie wordt niet vastgelegd of opgeslagen en kan niet "
+"worden gebruikt om je op unieke wijze te identificeren."
 
-#, fuzzy
-#| msgid ""
-#| "Any personal data you decide to give us (e.g. your email address when "
-#| "registering for an account to upload your apps) goes no further than us, "
-#| "and will not be used for anything other than allowing you to maintain "
-#| "your apps and, in rare cases, contact you in the event there is an issue "
-#| "with your app. Additionally, this site uses cookies to keep you logged in "
-#| "to your account."
 msgid ""
 "Any personal data you decide to give us (e.g. your email address when "
 "registering for an account to upload your apps or leave a review) goes no "
@@ -589,28 +519,18 @@ msgid ""
 "logged in to your account."
 msgstr ""
 "Alle persoonlijke gegevens die je met ons deelt (zoals je e-mailadres bij "
-"het registreren van een account), gaan niet verder dan ons. Ze worden niet "
-"gebruikt voor iets anders dan om je apps te onderhouden en contact met je op "
-"te nemen als er een probleem is met je app. Daarnaast gebruikt deze site "
-"cookies zodat je ingelogd blijft op je account."
+"het registreren van een account), blijven bij ons. Ze worden louter gebruikt "
+"om je apps te onderhouden en contact met je op te nemen als er een probleem "
+"is met je app. Verder gebruikt deze site cookies zodat je ingelogd blijft op "
+"je account."
 
-#, fuzzy
-#| msgid ""
-#| "Any personal data you decide to give us (e.g. your email address when "
-#| "registering for an account to upload your apps) goes no further than us, "
-#| "and will not be used for anything other than allowing you to maintain "
-#| "your apps and, in rare cases, contact you in the event there is an issue "
-#| "with your app. Additionally, this site uses cookies to keep you logged in "
-#| "to your account."
 msgid ""
 "Any personal data you decide to give us (e.g. your email address when "
 "registering for an account to leave a review) goes no further than us. "
 "Additionally, this site uses cookies to keep you logged in to your account."
 msgstr ""
 "Alle persoonlijke gegevens die je met ons deelt (zoals je e-mailadres bij "
-"het registreren van een account), gaan niet verder dan ons. Ze worden niet "
-"gebruikt voor iets anders dan om je apps te onderhouden en contact met je op "
-"te nemen als er een probleem is met je app. Daarnaast gebruikt deze site "
+"het registreren van een account), blijven bij ons. Verder gebruikt deze site "
 "cookies zodat je ingelogd blijft op je account."
 
 msgid ""
@@ -626,7 +546,7 @@ msgid "Submit your app"
 msgstr "Dien je app in"
 
 msgid "UBports Code of Conduct"
-msgstr "UBports Code of Conduct"
+msgstr "UBports-gedragscode"
 
 msgid "App Submission Tutorial"
 msgstr "App indienen - Uitleg"
@@ -745,24 +665,22 @@ msgstr "Webweergave"
 msgid "Full System Access"
 msgstr "Onbeperkte systeemtoegang"
 
-#, fuzzy
-#| msgid "Permissions"
 msgid "Unknown Permissions"
-msgstr "Bevoegdheden"
+msgstr "Onbekende bevoegdheden"
 
 msgid "Contains AI-generated content and/or code (reported by publisher)."
-msgstr "Contains AI-generated content and/or code (reported by publisher)."
+msgstr "Bevat AI-gegenereerde inhoud en/of code (gemeld door de ontwikkelaar)."
 
 msgid ""
 "Does not contain AI-generated content and/or code (reported by publisher)."
 msgstr ""
-"Does not contain AI-generated content and/or code (reported by publisher)."
+"Bevat geen AI-gegenereerde inhoud en/of code (gemeld door de ontwikkelaar)."
 
 msgid "Not reported by the publisher."
-msgstr "Not reported by the publisher."
+msgstr "Niet gemeld door de ontwikkelaar."
 
 msgid "New!"
-msgstr "New!"
+msgstr "Nieuw!"
 
 msgid "App"
 msgstr "App"
@@ -776,13 +694,9 @@ msgstr "Webapp"
 msgid "Download"
 msgstr "Downloaden"
 
-#, fuzzy
-#| msgid "Download"
 msgid "Download %{app}"
-msgstr "Downloaden"
+msgstr "%{app} downloaden"
 
-#, fuzzy
-#| msgid "Older Versions"
 msgid "Older versions"
 msgstr "Oudere versies"
 
@@ -790,26 +704,18 @@ msgid "Install via the OpenStore app"
 msgstr "Installeren via de OpenStore-app"
 
 msgid "AI usage"
-msgstr "AI usage"
+msgstr "AI-gebruik"
 
-#, fuzzy
-#| msgid ""
-#| "*This app contains NSFW content, to view the description and screenshots, "
-#| "click the above button."
 msgid "This app contains NSFW content, to click to reveal the screenshots."
 msgstr ""
-"* Deze app bevat inhoud voor volwassenen. Klik op bovenstaande knop om de "
-"omschrijving en schermfoto's te tonen."
+"Deze app bevat inhoud voor volwassenen. Klik op bovenstaande knop om de "
+"schermfoto's te tonen."
 
-#, fuzzy
-#| msgid "About Us"
 msgid "About %{app}"
-msgstr "Over ons"
+msgstr "Over %{app}"
 
-#, fuzzy
-#| msgid "Content Exchange"
 msgid "Recent Changes"
-msgstr "Inhoudsuitwisseling"
+msgstr "Recente wijzigingen"
 
 msgid "Permissions"
 msgstr "Bevoegdheden"
@@ -820,55 +726,53 @@ msgstr "Onbeperkte schrijftoegang tot:"
 msgid "Unrestricted read access to:"
 msgstr "Onbeperkte leestoegang tot:"
 
-#, fuzzy
-#| msgid "Permissions"
 msgid "No permissions needed"
-msgstr "Bevoegdheden"
+msgstr "Geen bevoegdheden benodigd"
 
 msgid "Proprietary"
-msgstr "Proprietary"
+msgstr "Propriëtair"
 
 msgid ""
 "This app's source code is not available and has not been reviewed by the "
 "community. There is no accountability for what this app does or how it is "
 "developed. Please install at your own risk"
 msgstr ""
-"This app's source code is not available and has not been reviewed by the "
-"community. There is no accountability for what this app does or how it is "
-"developed. Please install at your own risk"
+"De broncode van deze app is niet beschikbaar en dus niet ingezien door de "
+"gemeenschap. De ontwikkelaar legt geen verantwoording af voor hoe deze app "
+"werkt of ontwikkeld wordt. Installatie is op eigen risico."
 
 msgid "Proprietary, Source Available"
-msgstr "Proprietary, Source Available"
+msgstr "Propriëtair; broncode beschikbaar"
 
 msgid ""
 "This app's source code is available for transparent viewing. However, the "
 "license may restrict modification and redistribution unlike open source "
 "software."
 msgstr ""
-"This app's source code is available for transparent viewing. However, the "
-"license may restrict modification and redistribution unlike open source "
-"software."
+"De broncode van deze app kan worden ingezien, maar de licentie kan "
+"beperkingen leggen op het aanpassen en heruitgeven ervan, dit in "
+"tegenstelling tot opensourcesoftware."
 
 msgid ""
 "This app's source code may be available for transparent viewing. However, "
 "the license may restrict modification and redistribution unlike open source "
 "software."
 msgstr ""
-"This app's source code may be available for transparent viewing. However, "
-"the license may restrict modification and redistribution unlike open source "
-"software."
+"De broncode van deze app kan mogelijk worden ingezien, maar de licentie kan "
+"beperkingen leggen op het aanpassen en heruitgeven ervan, dit in "
+"tegenstelling tot opensourcesoftware."
 
 msgid "View source"
 msgstr "View source"
 
 msgid "Community Built"
-msgstr "Community Built"
+msgstr "Van de gemeenschap"
 
 msgid "This app has been released under the %{license} license."
-msgstr "This app has been released under the %{license} license."
+msgstr "Deze app is uitgebracht onder de %{license}-licentie."
 
 msgid "It is developed in the open and you can review the source code."
-msgstr "It is developed in the open and you can review the source code."
+msgstr "De app wordt transparant ontwikkeld en de broncode kan worden ingezien."
 
 msgid "Get involved"
 msgstr "Get involved"
@@ -882,23 +786,17 @@ msgstr "Publicatiedatum"
 msgid "Updated Date"
 msgstr "Bijgewerkt op"
 
-#, fuzzy
-#| msgid "Version"
 msgid "Current Version"
-msgstr "Versie"
+msgstr "Huidige versie"
 
-#, fuzzy
-#| msgid "Total downloads"
 msgid "Total Downloads"
 msgstr "Totaalaantal downloads"
 
 msgid "Latest Version Downloads"
-msgstr "Latest Version Downloads"
+msgstr "Aantal downloads van recentste versie"
 
-#, fuzzy
-#| msgid "Architecture"
 msgid "Supported Architectures"
-msgstr "Architectuur"
+msgstr "Ondersteunde architecturen"
 
 msgid "Translation Languages"
 msgstr "Vertaald naar"
@@ -922,12 +820,10 @@ msgid "Reviews"
 msgstr "Recensies"
 
 msgid "No reviews yet!"
-msgstr "No reviews yet!"
+msgstr "Er zijn nog geen recensies!"
 
-#, fuzzy
-#| msgid "Version"
 msgid "Versions"
-msgstr "Versie"
+msgstr "Versies"
 
 msgid "All Types"
 msgstr "Alle soorten"
@@ -944,15 +840,11 @@ msgstr "Webapps"
 msgid "Filters"
 msgstr "Filters"
 
-#, fuzzy
-#| msgid "Show NSFW Content"
 msgid "Show NSFW Apps"
-msgstr "Inhoud voor volwassenen tonen"
+msgstr "Apps voor volwassenen tonen"
 
-#, fuzzy
-#| msgid "No apps found."
 msgid "No apps found"
-msgstr "Er zijn geen apps gevonden."
+msgstr "Er zijn geen apps gevonden"
 
 msgid "Go back a page"
 msgstr "Ga naar de vorige pagina"
@@ -960,25 +852,19 @@ msgstr "Ga naar de vorige pagina"
 msgid "Go to the next page"
 msgstr "Ga naar de volgende pagina"
 
-#, fuzzy
-#| msgid ""
-#| "There was an error trying to load the app list, please refresh and try "
-#| "again."
 msgid "There was an error loading the app list. Please try again later."
 msgstr ""
-"Er is een fout opgetreden bij het laden van de applijst. Herlaad de pagina "
-"en probeer het opnieuw."
+"Er is een fout opgetreden tijdens het laden van de applijst. Probeer het "
+"opnieuw."
 
 msgid "Search"
 msgstr "Zoeken"
 
-#, fuzzy
-#| msgid "Sort By"
 msgid "Sort by:"
-msgstr "Sorteren op"
+msgstr "Sorteren op:"
 
 msgid "Sort Options"
-msgstr "Sort Options"
+msgstr "Sorteeropties"
 
 msgid "Relevance"
 msgstr "Relevantie"
@@ -1008,7 +894,7 @@ msgid "Oldest Update"
 msgstr "Oudste update"
 
 msgid "This feature requires JavaScript"
-msgstr "This feature requires JavaScript"
+msgstr "Voor deze functie is JavaScript vereist"
 
 msgid "Badge"
 msgstr "Embleem"
@@ -1043,31 +929,21 @@ msgstr "Bewerken"
 msgid "New Revision"
 msgstr "Nieuwe revisie"
 
-#, fuzzy
-#| msgid "The app you are looking for has been removed or does not exist"
 msgid "The app you are looking for does not exist"
-msgstr "De app die je zoekt is verwijderd of bestaat niet"
+msgstr "De app die je zoekt bestaat niet"
 
-#, fuzzy
-#| msgid "You are not allowed to impersonate someone else or another app."
 msgid "You are not allowed to access this app"
-msgstr ""
-"Je bent niet bevoegd om je voor te doen als iemand anders of als een andere "
-"app."
+msgstr "Je bent niet bevoegd om deze app te bekijken"
 
 msgid "You must be logged in to see this app"
-msgstr "You must be logged in to see this app"
+msgstr "Log in om deze app te kunnen bekijken"
 
-#, fuzzy
-#| msgid ""
-#| "There was an error trying to load the stats, please refresh and try again."
 msgid "There was an issue with you request, please try again later"
 msgstr ""
-"Er is een fout opgetreden bij het laden van de statistieken. Herlaad de "
-"pagina en probeer het opnieuw."
+"Er is een fout opgetreden tijdens je verzoek. Probeer het later opnieuw."
 
 msgid "There was an issue with our server, please try again later"
-msgstr "There was an issue with our server, please try again later"
+msgstr "Er is een probleem aan onze kant. Probeer het later opnieuw."
 
 msgid "Package Details"
 msgstr "Package Details"
@@ -1075,18 +951,14 @@ msgstr "Package Details"
 msgid "ID"
 msgstr "ID"
 
-#, fuzzy
-#| msgid "Package Info"
 msgid "Package Type"
-msgstr "Pakketinformatie"
+msgstr "Soort pakket"
 
 msgid "Publisher"
 msgstr "Gepubliceerd door"
 
-#, fuzzy
-#| msgid "Architecture"
 msgid "Architectures"
-msgstr "Architectuur"
+msgstr "Architecturen"
 
 msgid "Architecture"
 msgstr "Architectuur"
@@ -1094,81 +966,75 @@ msgstr "Architectuur"
 msgid "None"
 msgstr "Geen"
 
-#, fuzzy
-#| msgid "Delete"
 msgid "Delete App"
-msgstr "Verwijderen"
+msgstr "App verwijderen"
 
 msgid "Delete Application"
-msgstr "Delete Application"
+msgstr "App verwijderen"
 
 msgid "Cancel"
 msgstr "Annuleren"
 
-#, fuzzy
-#| msgid "Completed"
 msgid "Confirm Delete"
-msgstr "Voltooid"
+msgstr "Verwijderen bevestigen"
 
 msgid "Deleting..."
-msgstr "Deleting..."
+msgstr "Bezig met verwijderen…"
 
 msgid "Are you sure you want to delete this app?"
-msgstr "Are you sure you want to delete this app?"
+msgstr "Weet je zeker dat je deze app wilt verwijderen?"
 
 msgid ""
 "This app has revisions which will also be deleted. This action cannot be "
 "undone."
 msgstr ""
-"This app has revisions which will also be deleted. This action cannot be "
-"undone."
+"Let op: deze app bevat revisies die eveneens worden verwijderd. Nadien "
+"herstellen is niet mogelijk."
 
 msgid "This action cannot be undone."
-msgstr "This action cannot be undone."
+msgstr "Nadien herstellen is niet mogelijk."
 
 msgid "Error"
 msgstr "Foutmelding"
 
 msgid "Failed to delete app"
-msgstr "Failed to delete app"
+msgstr "De app kan niet worden verwijderd"
 
-#, fuzzy
-#| msgid "An error occured loading your app data"
 msgid "An error occurred while deleting the app"
-msgstr "Er is een fout opgetreden tijdens het laden van je appgegevens"
+msgstr "Er is een fout opgetreden tijdens het verwijderen van je app"
 
 msgid "%{current} / %{max} characters"
-msgstr "%{current} / %{max} characters"
+msgstr "%{current}/%{max} tekens"
 
 msgid "Description must be 3072 characters or less"
-msgstr "Description must be 3072 characters or less"
+msgstr "De beschrijving mag maximaal 3072 tekens bevatten"
 
 msgid "Keywords must be 10 items or less"
-msgstr "Keywords must be 10 items or less"
+msgstr "Er mogen maximaal tien trefwoorden zijn"
 
 msgid "Maximum 10 keywords"
-msgstr "Maximum 10 keywords"
+msgstr "Maximaal 10 trefwoorden"
 
 msgid "AI Usage Disclosure"
-msgstr "AI Usage Disclosure"
+msgstr "Verantwoording omtrent AI-gebruik"
 
 msgid "Contains AI generated content and/or code"
-msgstr "Contains AI generated content and/or code"
+msgstr "Bevat AI-gegenereerde inhoud en/of code"
 
 msgid "Does not contain AI generated content and/or code"
-msgstr "Does not contain AI generated content and/or code"
+msgstr "Bevat geen AI-gegenereerde inhoud en/of code"
 
 msgid "Not yet reported"
-msgstr "Not yet reported"
+msgstr "Nog niet gemeld"
 
 msgid "Revision"
 msgstr "Revisie"
 
 msgid "AppStream Metainfo"
-msgstr "AppStream Metainfo"
+msgstr "AppStream-metainformatie"
 
 msgid "AppStream Docs"
-msgstr "AppStream Docs"
+msgstr "AppStream-documentatie"
 
 msgid ""
 "If your click package includes an AppStream metainfo file (usr/share/"
@@ -1177,27 +1043,23 @@ msgid ""
 "the values currently saved for this app. Manage those fields in your "
 "metainfo file rather than through the OpenStore."
 msgstr ""
-"If your click package includes an AppStream metainfo file (usr/share/"
-"metainfo/*.metainfo.xml), the metadata it contains (name, description, "
-"keywords, screenshots, changelogs, URLs, license, category) will overwrite "
-"the values currently saved for this app. Manage those fields in your "
-"metainfo file rather than through the OpenStore."
+"Als je click-pakket AppStream-metainformatie bevat (usr/share/metainfo/"
+"*.metainfo.xml), dan overschrijven de bijbehorende metagegevens (naam, "
+"beschrijving, trefwoorden, schermfoto's, wijzigingslogs, url's, licentie, "
+"categorie) de huidige opgeslagen gegevens van de app. Beheer deze velden in "
+"het metainformatiebestand in plaats van via de OpenStore."
 
-#, fuzzy
-#| msgid "Music Files"
 msgid "Click Files"
-msgstr "Muziekbestanden"
+msgstr "Click-bestanden"
 
 msgid "More than one file can be uploaded at a time"
-msgstr "More than one file can be uploaded at a time"
+msgstr "Er kan meer dan één bestand tegelijk worden geüpload"
 
 msgid "Changelog"
 msgstr "Wijzigingslog"
 
-#, fuzzy
-#| msgid "File Upload"
 msgid "Upload"
-msgstr "Bestandsupload"
+msgstr "Uploaden"
 
 msgid "Return"
 msgstr "Return"
@@ -1205,13 +1067,11 @@ msgstr "Return"
 msgid "An unknown error has occurred"
 msgstr "Er is een onbekende fout opgetreden"
 
-#, fuzzy
-#| msgid "Networking"
 msgid "Network Error"
-msgstr "Netwerk en internet"
+msgstr "Verbindingsfout"
 
 msgid "Upload Aborted"
-msgstr "Upload Aborted"
+msgstr "Het uploaden is afgebroken"
 
 msgid "Download Stats"
 msgstr "Statistieken downloaden"
@@ -1237,37 +1097,29 @@ msgstr "Totaal"
 msgid "Filter by Type"
 msgstr "Filter by Type"
 
-#, fuzzy
-#| msgid "Site Status"
 msgid "Filter by Status"
-msgstr "Sitestatus"
+msgstr "Filteren op status"
 
-#, fuzzy
-#| msgid "All Types"
 msgid "All Apps"
-msgstr "Alle soorten"
+msgstr "Alle apps"
 
 msgid "Published"
 msgstr "Gepubliceerd"
 
-#, fuzzy
-#| msgid "Not published"
 msgid "Not Published"
 msgstr "Niet gepubliceerd"
 
 msgid "Filter by Owner"
-msgstr "Filter by Owner"
+msgstr "Filteren op eigenaar"
 
 msgid "My Apps Only"
-msgstr "My Apps Only"
+msgstr "Alleen mijn apps"
 
 msgid "Filter by Package Type"
 msgstr "Filter by Package Type"
 
-#, fuzzy
-#| msgid "All Types"
 msgid "All Package Types"
-msgstr "Alle soorten"
+msgstr "Alle soorten pakketten"
 
 msgid "Click"
 msgstr "Click"
@@ -1275,104 +1127,86 @@ msgstr "Click"
 msgid "Snap"
 msgstr "Snap"
 
-#, fuzzy
-#| msgid "Package Info"
 msgid "PackageKit"
-msgstr "Pakketinformatie"
+msgstr "PackageKit"
 
-#, fuzzy
-#| msgid "Sort By"
 msgid "Sort by: "
-msgstr "Sorteren op"
+msgstr "Sorteren op: "
 
 msgid "Switch to list view"
-msgstr "Switch to list view"
+msgstr "Lijstweergave"
 
 msgid "Switch to grid view"
-msgstr "Switch to grid view"
+msgstr "Roosterweergave"
 
-#, fuzzy
-#| msgid "Total downloads"
 msgid "Total Downloads:"
-msgstr "Totaalaantal downloads"
+msgstr "Totaalaantal downloads:"
 
-#, fuzzy
-#| msgid "Latest Update"
 msgid "Latest:"
-msgstr "Recentste update"
+msgstr "Recentste versie:"
 
 msgid "Manage your OpenStore profile information"
-msgstr "Manage your OpenStore profile information"
+msgstr "OpenStore-profielinformatie beheren"
 
 msgid "View public profile"
-msgstr "View public profile"
+msgstr "Openbaar profiel bekijken"
 
-#, fuzzy
-#| msgid "An error occured loading your app data"
 msgid "An error occurred while saving your profile"
-msgstr "Er is een fout opgetreden tijdens het laden van je appgegevens"
+msgstr "Er is een fout opgetreden tijdens het opslaan van je profiel"
 
 msgid "Username"
-msgstr "Username"
+msgstr "Gebruikersnaam"
 
 msgid "Username cannot be changed"
-msgstr "Username cannot be changed"
+msgstr "De gebruikersnaam kan niet worden gewijzigd"
 
 msgid "Email"
 msgstr "Email"
 
 msgid "Email is managed by your login provider"
-msgstr "Email is managed by your login provider"
+msgstr "Je e-mailadres wordt beheerd door je inlogdienst"
 
 msgid "Avatar"
 msgstr "Avatar"
 
 msgid "Upload new avatar"
-msgstr "Upload new avatar"
+msgstr "Nieuwe profielfoto uploaden"
 
 msgid "Profile picture"
-msgstr "Profile picture"
+msgstr "Profielfoto"
 
 msgid "JPG or PNG, max 2MB"
 msgstr "JPG or PNG, max 2MB"
 
 msgid "Biography"
-msgstr "Biography"
+msgstr "Biografie"
 
-#, fuzzy
-#| msgid "Sort By"
 msgid "Short bio"
-msgstr "Sorteren op"
+msgstr "Korte biografie"
 
 msgid "Description must be 200 characters or less"
-msgstr "Description must be 200 characters or less"
+msgstr "De beschrijving mag maximaal 200 tekens bevatten"
 
-#, fuzzy
-#| msgid "Contacts"
 msgid "Contact Links"
-msgstr "Contactpersonen"
+msgstr "Contactlinks"
 
-#, fuzzy
-#| msgid "Video URL"
 msgid "Website URL"
-msgstr "Video-url"
+msgstr "Website-url"
 
 msgid "GitHub Profile URL"
-msgstr "GitHub Profile URL"
+msgstr "GitHub-profiel-url"
 
 msgid "GitLab Profile URL"
-msgstr "GitLab Profile URL"
+msgstr "GitLab-profiel-url"
 
 msgid "UBports Forum Username"
-msgstr "UBports Forum Username"
+msgstr "UBports Forum-gebruikersnaam"
 
-#, fuzzy
-#| msgid "Donate URL"
 msgid "Donation URL"
-msgstr "Doneerlink"
+msgstr "Donatie-url"
 
 msgid "Saving..."
-msgstr "Saving..."
+msgstr "Bezig met opslaan…"
 
 msgid "Save"
 msgstr "Opslaan"
@@ -1380,72 +1214,51 @@ msgstr "Opslaan"
 msgid "API Key"
 msgstr "Api-sleutel"
 
-#, fuzzy
-#| msgid "API Key"
 msgid "Your API Key"
-msgstr "Api-sleutel"
+msgstr "Mijn api-sleutel"
 
-#, fuzzy
-#| msgid "API Key"
 msgid "Show API Key"
-msgstr "Api-sleutel"
+msgstr "Api-sleutel tonen"
 
-#, fuzzy
-#| msgid "API Key"
 msgid "Hide API Key"
-msgstr "Api-sleutel"
+msgstr "Api-sleutel verbergen"
 
 msgid "Copy to clipboard"
 msgstr "Kopiëren naar klembord"
 
 msgid "Copied!"
-msgstr "Copied!"
+msgstr "Gekopieerd!"
 
 msgid "Keep your API key secure and do not share it with others"
-msgstr "Keep your API key secure and do not share it with others"
+msgstr ""
+"Bewaar je api-sleutel op een veilige plaats en deel hem niet met anderen"
 
 msgid "This key allows access to your account"
-msgstr "This key allows access to your account"
+msgstr "Deze sleutel geeft toegang tot je account"
 
-#, fuzzy
-#| msgid "OpenStore Badges"
 msgid "OpenStore statistics"
-msgstr "OpenStore-emblemen"
+msgstr "OpenStore-statistieken"
 
-#, fuzzy
-#| msgid "OpenStore Badges"
 msgid "OpenStore Statistics"
-msgstr "OpenStore-emblemen"
+msgstr "OpenStore-statistieken"
 
-#, fuzzy
-#| msgid "Total"
 msgid "Total Apps"
-msgstr "Totaal"
+msgstr "Totaalaantal apps"
 
-#, fuzzy
-#| msgid "App Type"
 msgid "Apps by Type"
-msgstr "Soort app"
+msgstr "Apps op type"
 
-#, fuzzy
-#| msgid "Architecture"
 msgid "Apps by Architecture"
-msgstr "Architectuur"
+msgstr "Apps op architectuur"
 
-#, fuzzy
-#| msgid "Category"
 msgid "Apps by Category"
-msgstr "Categorie"
+msgstr "Apps op categorie"
 
-#, fuzzy
-#| msgid "Framework"
 msgid "Apps by Framework"
-msgstr "Framework"
+msgstr "Apps op framework"
 
-#, fuzzy
-#| msgid "Promote your app on the OpenStore!"
 msgid "Submit Your App to the OpenStore"
-msgstr "Promoot je OpenStore-app!"
+msgstr "Publiceer je app in de OpenStore"
 
 msgid "Rules for Submission"
 msgstr "Regels omtrent publicatie"
@@ -1479,7 +1292,7 @@ msgstr ""
 msgid ""
 "Users using the OpenStore are expected to follow the UBports Code of Conduct."
 msgstr ""
-"Users using the OpenStore are expected to follow the UBports Code of Conduct."
+"Gebruikers van de OpenStore dienen zich aan de UBports-gedragscode te houden."
 
 msgid ""
 "Apps requiring manual review must be submitted by contacting an admin in our "
@@ -1501,12 +1314,6 @@ msgstr ""
 "Deel een link van de repo van je app in onze telegramgroep, tezamen met "
 "instructies hoe de app gecompileerd kan worden."
 
-#, fuzzy
-#| msgid ""
-#| "Give a short explanation why you can’t publish the app without extra "
-#| "privileges. No need to go into details, a one liner like \"needs to run a "
-#| "daemon in the background\" will do. List all the special features you "
-#| "have, if there are more."
 msgid ""
 "Give a short explanation why you can\\'t publish the app without extra "
 "privileges. No need to go into details, a one liner like \"needs to run a "
@@ -1514,15 +1321,10 @@ msgid ""
 "if there are more."
 msgstr ""
 "Geef in het kort aan waarom de app niet zonder extra bevoegdheden kan worden "
-"gepubliceerd. Je hoeft niet in details te treden; een uitleg als “er moet "
-"een achtergronddienst worden uitgevoerd” is voldoende. Stel, zonodig, een "
+"gepubliceerd. Je hoeft niet in details te treden; een uitleg als ‘er moet "
+"een achtergronddienst worden uitgevoerd’ is voldoende. Stel, zonodig, een "
 "lijst op met alle speciale functies die de app nodig heeft."
 
-#, fuzzy
-#| msgid ""
-#| "If an application could be published without manual review if it wouldn’t "
-#| "be for that one cool feature, publish a stripped down version! Not "
-#| "everyone will want to install apps with less confinement."
 msgid ""
 "If an application could be published without manual review if it wouldn't be "
 "for that one cool feature, publish a stripped down version! Not everyone "
@@ -1639,13 +1441,6 @@ msgstr "App publiceren"
 msgid "App Name"
 msgstr "Appnaam"
 
-#, fuzzy
-#| msgid ""
-#| "This is the unique identifier for your app. It must match exactly the "
-#| "\"name\" field in your click's manifest.json and must be all lowercase "
-#| "letters. For example: \"openstore.openstore-team\", where \"openstore\" "
-#| "is the app and \"openstore-team\" is the group or individual authoring "
-#| "the app."
 msgid ""
 "This is the unique identifier for your app. It must match exactly the "
 "\"name\" field in your click\\'s manifest.json and must be all lowercase "
@@ -1664,22 +1459,16 @@ msgid "Source URL"
 msgstr "Bron-url"
 
 msgid "AI Usage"
-msgstr "AI Usage"
+msgstr "AI-gebruik"
 
-#, fuzzy
-#| msgid "Login to submit your app"
 msgid "Failed to update your app:"
-msgstr "Log in om je app in te dienen"
+msgstr "Je app kan niet worden bijgewerkt:"
 
-#, fuzzy
-#| msgid "Login to submit your app"
 msgid "You must be logged in to submit your app."
-msgstr "Log in om je app in te dienen"
+msgstr "Log in om je app te publiceren."
 
-#, fuzzy
-#| msgid "Promote your app on the OpenStore!"
 msgid "User profile on the OpenStore"
-msgstr "Promoot je OpenStore-app!"
+msgstr "Gebruikersprofiel in de OpenStore"
 
 msgid "Website"
 msgstr "Website"
@@ -1691,26 +1480,22 @@ msgid "GitLab"
 msgstr "GitLab"
 
 msgid "UBports Forum"
-msgstr "UBports Forum"
+msgstr "UBports-forum"
 
 msgid "new"
-msgstr "new"
+msgstr "nieuw"
 
-#, fuzzy
-#| msgid "App"
 msgid "app"
-msgstr "App"
+msgstr "app"
 
-#, fuzzy
-#| msgid "Bookmark"
 msgid "bookmark"
-msgstr "Bladwijzer"
+msgstr "bladwijzer"
 
 msgid "webapp"
 msgstr "webapp"
 
 msgid "View all apps by this user"
-msgstr "View all apps by this user"
+msgstr "Alle apps van gebruiker bekijken"
 
 msgid "Accessibility"
 msgstr "Toegankelijkheid"
