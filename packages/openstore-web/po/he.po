@@ -11,10 +11,10 @@ msgstr ""
 "Translator: tamer dab <dabsantamer@yahoo.com> Language-Team: Hebrew <https://"
 "translate.ubports.com/projects/openstore/open-storeio/he/> Language: he MIME-"
 "Version: 1.0 Content-Type: text/plain; charset=UTF-8 Content-Transfer-"
-"Encoding: 8bit Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? "
-"1 : ((n > 10 && n % 10 == 0) ? 2 : 3)); X-Generator: Weblate 3.11.3\n"
+"Encoding: 8bit Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 "
+": ((n > 10 && n % 10 == 0) ? 2 : 3)); X-Generator: Weblate 3.11.3\n"
 "POT-Creation-Date: 2026-12-16T04:34:51.742Z\n"
-"PO-Revision-Date: 2026-12-14 15:50+0000\n"
+"PO-Revision-Date: 2026-12-31 09:11+0000\n"
 "Last-Translator: Yaron Shahrabani <yaron@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/open-store-io/"
 "openstore-web-next/he/>\n"
@@ -40,10 +40,8 @@ msgstr "סטטוס אתר"
 msgid "Stats"
 msgstr "סטטיסטיקה"
 
-#, fuzzy
-#| msgid "Search"
 msgid "Search..."
-msgstr "חיפוש"
+msgstr "חיפוש…"
 
 msgid "Submit"
 msgstr "שלח"
@@ -51,10 +49,8 @@ msgstr "שלח"
 msgid "Browse"
 msgstr "עיין"
 
-#, fuzzy
-#| msgid "All Categories"
 msgid "Categories"
-msgstr "כל הקטגוריות"
+msgstr "קטגוריות"
 
 msgid "About"
 msgstr "אודות"
@@ -71,33 +67,23 @@ msgstr "Logout"
 msgid "Login"
 msgstr "התחברות"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Cartoon Violence"
-msgstr "אלימות"
+msgstr "אלימות מצויירת"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Fantasy Violence"
-msgstr "אלימות"
+msgstr "אלימות דמיונית"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Realistic Violence"
-msgstr "אלימות"
+msgstr "אלימות מציאותית"
 
 msgid "Bloodshed"
 msgstr "Bloodshed"
 
-#, fuzzy
-#| msgid "Violence"
 msgid "Sexual Violence"
-msgstr "אלימות"
+msgstr "אלימות מינית"
 
-#, fuzzy
-#| msgid "Description"
 msgid "Desecration"
-msgstr "תיאור"
+msgstr "חילול קודש"
 
 msgid "Human Slavery"
 msgstr "Human Slavery"
@@ -123,10 +109,8 @@ msgstr "Profanity"
 msgid "Humor"
 msgstr "Humor"
 
-#, fuzzy
-#| msgid "Description"
 msgid "Discrimination"
-msgstr "תיאור"
+msgstr "אפליה"
 
 msgid "Online Text Messaging"
 msgstr "Online Text Messaging"
@@ -139,20 +123,14 @@ msgstr "Information Sharing"
 msgid "Audio & Video Chat"
 msgstr "מדיה ווידאו"
 
-#, fuzzy
-#| msgid "Location"
 msgid "Location Sharing"
-msgstr "מיקום"
+msgstr "שיתוף מקום"
 
-#, fuzzy
-#| msgid "Content Exchange"
 msgid "Contact Sharing"
-msgstr "חילופי תוכן"
+msgstr "שיתוף אנשי קשר"
 
-#, fuzzy
-#| msgid "In App Purchases"
 msgid "In-App Purchases"
-msgstr "רכישות באפליקציות"
+msgstr "רכישות ביישומונים"
 
 msgid "Advertising"
 msgstr "Advertising"
@@ -351,18 +329,14 @@ msgstr "Moderate"
 msgid "Intense"
 msgstr "Intense"
 
-#, fuzzy
-#| msgid "Content Exchange"
 msgid "Content Rating"
-msgstr "חילופי תוכן"
+msgstr "דירוג תוכן"
 
 msgid "This app has not been rated"
 msgstr "This app has not been rated"
 
-#, fuzzy
-#| msgid "All Types"
 msgid "All Ages"
-msgstr "כל הסוגים"
+msgstr "כל הגילים"
 
 msgid "No concerning content"
 msgstr "No concerning content"
@@ -373,18 +347,14 @@ msgstr "Self reported rating using Open Age Rating Service"
 msgid "Reviewed %{date} for version %{version}"
 msgstr "Reviewed %{date} for version %{version}"
 
-#, fuzzy
-#| msgid "Version"
 msgid "(older version)"
-msgstr "גרסה"
+msgstr "(גרסה קודמת)"
 
 msgid "The open source app store for Ubuntu Touch"
 msgstr "The open source app store for Ubuntu Touch"
 
-#, fuzzy
-#| msgid "Page Not Found"
 msgid "Not Found"
-msgstr "הדף לא נמצא"
+msgstr "לא נמצא"
 
 msgid ""
 "The app or page you are looking for could not be found. Try using the search "
@@ -393,10 +363,8 @@ msgstr ""
 "The app or page you are looking for could not be found. Try using the search "
 "bar."
 
-#, fuzzy
-#| msgid "Download the OpenStore App"
 msgid "About the OpenStore"
-msgstr "הורד את אפליקציית OpenStore"
+msgstr "על OpenStore"
 
 #, fuzzy
 #| msgid ""
@@ -495,24 +463,18 @@ msgstr "מעקב אחר באגים"
 msgid "License"
 msgstr "רשיון"
 
-#, fuzzy
-#| msgid ""
-#| "The source code for OpenStore related projects is available under the GPL "
-#| "v3. You can find the code on the OpenStore GitLab page."
 msgid ""
 "The source code for OpenStore related projects is available under the GPL v3 "
 "and AGPL. You can find the code on the OpenStore GitLab page."
 msgstr ""
-"קוד המקור לפרויקטים הקשורים ל- OpenStore זמין תחת GPL v3. אתה יכול למצוא את "
-"הקוד בדף OpenStore GitLab."
+"קוד המקור למיזמים שקשורים ל־OpenStore זמין תחת GPL v3 ו־AGPL. אפשר למצוא את "
+"הקוד בעמוד של OpenStore ב־GitLab."
 
 msgid "GPL v3 License"
 msgstr "רישיון GPL v3"
 
-#, fuzzy
-#| msgid "GPL v3 License"
 msgid "AGPL License"
-msgstr "רישיון GPL v3"
+msgstr "רישיון AGPL"
 
 msgid "OpenStore source on GitLab"
 msgstr "מקור OpenStore ב- GitLab"
